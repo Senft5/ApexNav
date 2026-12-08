@@ -1,0 +1,3 @@
+{"outcome": "confirmed", "cause": "k816_high 0.0837 vs forecast 0.083. e_rosseland 111 vs 110 for pure CHR40: hematite gives about the same extinction per kg as chromite; the small gain came from slightly higher porosity (0.890).",
+ "lessons": [{"text": "FE (1 um hematite, k=0 optics) ~= CHR per kg in this model (e 111 vs 110 at 40% opacifier) but costs ~2.8x; keep chromite as the opacifier. ATG60/CHR25/FE15 loose 330: 0.0837, 0.89 $/L.", "scope": "BENCH", "confidence": "medium", "supersedes": []}],
+ "next": "Add 5% fumed silica (loose 50, BET 200) to lower mix loose density and raise BET, allowing ~255 kg/m3."}

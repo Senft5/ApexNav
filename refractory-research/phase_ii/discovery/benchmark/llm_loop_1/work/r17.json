@@ -1,0 +1,3 @@
+{"outcome": "refuted", "cause": "Forecast 0.0805 (no D1 effect expected) but got 0.0778: at the same porosity (0.914) raising FS 5->10% cut D1 489->394 nm and conduction 0.0542->0.0502. D1 does matter when porosity is held fixed; earlier comparisons confounded D1 with porosity.",
+ "lessons": [{"text": "At fixed porosity ~0.914, D1 489->394 nm (FS 5->10%) cut conduction 0.0542->0.0502 and k816_high 0.0814->0.0778 (AT20/ATG30/FS10/CHR40 loose 250, 0.98 $/L). Fumed silica BET is the best lever per gram; cost is the binding constraint, so spend budget on FS and use the cheapest matrix (AT).", "scope": "BENCH", "confidence": "medium", "supersedes": ["L014"]}],
+ "next": "Replace ATG with cheap AT entirely and push FS to 12% at 250 kg/m3."}

@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG55 FS5 CHR25 FE15 loose 250", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-013-cd703d", "BENCH-012-1ca007"],
+   "material": {"solids": {"ATG": 0.55, "FS": 0.05, "CHR": 0.25, "FE": 0.15}, "bulk_density": 250, "bond": "loose"}},
+ "operator": "merge_mechanisms",
+ "hypothesis": "Combining the FS5 light matrix with the CHR/FE opacifier (which gave ~0.001 gain via slightly higher porosity) should give ~0.0805.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.0645, "k816_low": 0.049, "k816_high": 0.0805, "cost_per_L": 0.93, "expected_failure_mode": "gain within noise; cost close to the limit", "confidence": "medium"},
+ "retrieved_lessons": ["L015", "L016", "L017", "L018"]}

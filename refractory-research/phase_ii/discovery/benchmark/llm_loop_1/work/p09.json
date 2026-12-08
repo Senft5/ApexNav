@@ -1,0 +1,8 @@
+{"candidate": {"name": "DE45 AT35 CHR20 loose 300", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-001-a29ec3", "BENCH-006-b972eb"],
+   "material": {"solids": {"DE": 0.45, "AT": 0.35, "CHR": 0.20}, "bulk_density": 300, "bond": "loose"}},
+ "operator": "merge_mechanisms",
+ "hypothesis": "Porous diatomite grains keep density low while attapulgite fines (BET 60) fill inter-grain space and raise mix BET, so pores shrink without the agglomerate-void penalty.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.075, "k816_low": 0.06, "k816_high": 0.09, "cost_per_L": 0.44, "expected_failure_mode": "mix BET (~37) too low; radiation rises at low density", "confidence": "low"},
+ "retrieved_lessons": ["L003", "L007", "L010"]}

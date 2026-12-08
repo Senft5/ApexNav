@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG80 CHR20 loose 480", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "tap pack"], "unknowns": [], "parents": ["BENCH-005-738305"],
+   "material": {"solids": {"ATG": 0.80, "CHR": 0.20}, "bulk_density": 480, "bond": "loose"}},
+ "operator": "change_density",
+ "hypothesis": "At compaction ratio 1.58 agglomerate voids fall to ~17%, so more gas sits in ~250 nm Knudsen pores; should beat AT80/CHR20 at similar density (0.094).",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.068, "k816_low": 0.052, "k816_high": 0.084, "cost_per_L": 0.96, "expected_failure_mode": "agglomerate voids not the gas path; result ~0.095", "confidence": "low"},
+ "retrieved_lessons": ["L008", "L009"]}

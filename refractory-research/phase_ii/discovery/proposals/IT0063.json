@@ -1,0 +1,43 @@
+{
+ "candidate": {
+  "name": "Attapulgite + 30 % red iron oxide, pigment size 0.3 um",
+  "lineage": "RAD",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "hematite absorption below 8 um taken as zero (conservative)"
+  ],
+  "parents": [
+   "CLAY-015-cfe6ab"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.7,
+    "FE": 0.3
+   },
+   "bulk_density": 480,
+   "bond": "loose",
+   "optics_override": {
+    "FE": "mie:Fe2O3_k0:0.3"
+   }
+  }
+ },
+ "operator": "change_grade",
+ "hypothesis": "Pigment-grade iron oxide is often 0.2-0.5 um. A non-absorbing 0.3 um sphere scatters 3 um light weakly (size parameter ~0.3): expect extinction to fall ~3x and k to rise to 0.092 [0.073-0.112].",
+ "forecast": {
+  "k816_mid": 0.092,
+  "k816_low": 0.073,
+  "k816_high": 0.112,
+  "cost_per_L": 1.03,
+  "expected_failure_mode": "opacifier too fine",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L043"
+ ]
+}

@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT20 ATG30 FS10 CHR40 loose 250", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-013-cd703d", "BENCH-014-c83d75"],
+   "material": {"solids": {"AT": 0.20, "ATG": 0.30, "FS": 0.10, "CHR": 0.40}, "bulk_density": 250, "bond": "loose"}},
+ "operator": "adjust_blend",
+ "hypothesis": "Cheap AT pays for 10% fumed silica: at 250 kg/m3 the mix BET rises to ~51 (smaller D1) at the same porosity and radiation as the 255 FS5 body, trimming gas conduction.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.0645, "k816_low": 0.049, "k816_high": 0.0805, "cost_per_L": 0.98, "expected_failure_mode": "D1 barely matters; no gain; cost near limit", "confidence": "low"},
+ "retrieved_lessons": ["L016", "L017", "L019"]}

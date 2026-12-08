@@ -1,0 +1,68 @@
+iteration,candidate,forecast,model,error_pct,outcome,policy
+IT0001,REF-001-a0bf22,0.27,0.1573,-41.7,partly,PI: LLM with history and reflection
+IT0002,REF-002-86e3bf,0.2,0.2092,4.6,confirmed,PI: LLM with history and reflection
+IT0003,REF-003-64a1c5,0.065,0.0524,-19.4,partly,PI: LLM with history and reflection
+IT0004,DE-001-8a659f,0.137,0.1343,-2.0,confirmed,PI: LLM with history and reflection
+IT0005,CLAY-001-911f4d,0.085,0.0915,7.6,confirmed,PI: LLM with history and reflection
+IT0006,CLAY-002-87e48d,0.07,0.0813,16.1,confirmed,PI: LLM with history and reflection
+IT0007,RAD-001-2f04d6,0.185,0.1512,-18.3,confirmed,PI: LLM with history and reflection
+IT0008,CSH-001-d24c47,0.09,0.0808,-10.2,refuted,PI: LLM with history and reflection
+IT0009,OXD-001-b2dae8,0.12,0.1157,-3.6,confirmed,PI: LLM with history and reflection
+IT0010,DE-002-4f9c74,0.11,0.1088,-1.1,confirmed,PI: LLM with history and reflection
+IT0011,DE-003-65e949,0.12,0.1152,-4.0,confirmed,PI: LLM with history and reflection
+IT0012,DE-004-e158a3,0.088,0.096,9.1,partly,PI: LLM with history and reflection
+IT0013,CLAY-003-76cd4e,0.075,0.0877,16.9,partly,PI: LLM with history and reflection
+IT0014,CLAY-004-e35c52,0.074,0.0841,13.6,confirmed,PI: LLM with history and reflection
+IT0015,CLAY-005-7df930,0.08,0.0861,7.6,confirmed,PI: LLM with history and reflection
+IT0016,CLAY-006-7868e9,0.063,0.0635,0.8,confirmed,PI: LLM with history and reflection
+IT0017,RAD-002-ba517f,0.135,0.1193,-11.6,confirmed,PI: LLM with history and reflection
+IT0018,RAD-003-eb402e,0.21,0.1442,-31.3,inconclusive,PI: LLM with history and reflection
+IT0019,RAD-004-8b6bb5,0.105,0.1114,6.1,confirmed,PI: LLM with history and reflection
+IT0020,FS-001-737637,0.055,0.047,-14.5,refuted,PI: LLM with history and reflection
+IT0021,FS-002-3ef8f2,0.06,0.0602,0.3,confirmed,PI: LLM with history and reflection
+IT0022,CLAY-007-ca6c57,0.078,0.0827,6.0,partly,PI: LLM with history and reflection
+IT0023,CLAY-008-54f7c2,0.07,0.0683,-2.4,confirmed,PI: LLM with history and reflection
+IT0024,CLAY-009-32db96,0.115,0.093,-19.1,refuted,PI: LLM with history and reflection
+IT0025,FS-003-c6497e,0.054,0.0568,5.2,partly,PI: LLM with history and reflection
+IT0026,FS-004-c0730e,0.059,0.0588,-0.3,confirmed,PI: LLM with history and reflection
+IT0028,CLAY-010-830762,0.076,0.0743,-2.2,confirmed,PI: LLM with history and reflection
+IT0029,CLAY-011-198789,0.064,0.0665,3.9,confirmed,PI: LLM with history and reflection
+IT0030,FS-005-09cfd9,0.054,0.0563,4.3,confirmed,PI: LLM with history and reflection
+IT0031,NONAIR-001-487c70,0.065,0.0596,-8.3,confirmed,PI: LLM with history and reflection
+IT0032,NONAIR-002-f0529c,0.05,0.0471,-5.8,confirmed,PI: LLM with history and reflection
+IT0033,NONAIR-003-7d478c,0.05,0.0483,-3.4,confirmed,PI: LLM with history and reflection
+IT0034,SYS-001-c3ec81,600,601.224,0.2,confirmed,PI: LLM with history and reflection
+IT0035,SYS-002-8dbcbc,600,607.076,1.2,confirmed,PI: LLM with history and reflection
+IT0036,SYS-003-037c93,520,548.379,5.5,confirmed,PI: LLM with history and reflection
+IT0037,SYS-004-a97696,620,625.026,0.8,confirmed,PI: LLM with history and reflection
+IT0038,SYS-005-c6f589,500,505.105,1.0,confirmed,PI: LLM with history and reflection
+IT0039,SYS-006-90c44a,520,513.983,-1.2,refuted,PI: LLM with history and reflection
+IT0040,SYS-007-1d0cae,480,531.114,10.6,refuted,PI: LLM with history and reflection
+IT0041,SYS-008-a51b2e,480,568.991,18.5,refuted,PI: LLM with history and reflection
+IT0042,SYS-009-d5b343,450,430.238,-4.4,partly,PI: LLM with history and reflection
+IT0043,SYS-010-6b8511,500,441.045,-11.8,refuted,PI: LLM with history and reflection
+IT0044,SYS-011-1f88d1,470,470.979,0.2,confirmed,PI: LLM with history and reflection
+IT0045,SYS-012-08c728,1100,1068.444,-2.9,confirmed,PI: LLM with history and reflection
+IT0046,SYS-013-338dde,2050,1975.907,-3.6,confirmed,PI: LLM with history and reflection
+IT0047,DE-005-62f00e,0.088,0.092,4.5,confirmed,PI: LLM with history and reflection (prompted by benchmark random-search result)
+IT0048,DE-006-604759,0.086,0.0887,3.1,confirmed,PI: LLM with history and reflection (prompted by benchmark random-search result)
+IT0049,CLAY-012-acabf1,0.074,0.0753,1.8,confirmed,PI: LLM with history and reflection (prompted by benchmark random-search result)
+IT0050,CLAY-013-34349e,0.072,0.0724,0.6,confirmed,PI: LLM with history and reflection (prompted by benchmark random-search result)
+IT0051,SYS-014-212628,460,480.127,4.4,confirmed,PI: LLM with history and reflection
+IT0052,SYS-015-becdfc,490,510.35,4.2,confirmed,PI: LLM with history and reflection
+IT0053,SYS-016-215cfe,960,993.632,3.5,confirmed,PI: LLM with history and reflection
+IT0054,FS-006-731c57,0.05,0.0462,-7.6,partly,PI: LLM with history and reflection
+IT0055,FS-007-85f1f7,0.06,0.0533,-11.2,confirmed,PI: LLM with history and reflection
+IT0056,CLAY-014-e42050,0.064,0.0586,-8.4,confirmed,PI: LLM with history and reflection
+IT0057,CLAY-015-cfe6ab,0.078,0.0761,-2.4,confirmed,PI: LLM with history and reflection
+IT0058,DE-007-994340,0.094,0.0944,0.4,confirmed,PI: LLM with history and reflection
+IT0059,RAD-005-aa172e,0.098,0.0959,-2.1,confirmed,PI: LLM with history and reflection
+IT0060,RAD-006-79dce8,0.085,0.0852,0.2,confirmed,PI: LLM with history and reflection
+IT0061,RAD-007-e7d9ca,0.125,0.1204,-3.7,confirmed,PI: LLM with history and reflection
+IT0062,RAD-008-f711cb,0.075,0.0765,2.0,confirmed,PI: LLM with history and reflection
+IT0063,RAD-009-230736,0.092,0.0968,5.2,partly,PI: LLM with history and reflection
+IT0064,RAD-010-5bb2b4,0.079,0.0776,-1.8,confirmed,PI: LLM with history and reflection
+IT0065,FS-008-82730a,0.048,0.0485,1.0,confirmed,PI: LLM with history and reflection
+IT0066,FS-009-4eb725,0.053,0.0532,0.4,confirmed,PI: LLM with history and reflection
+IT0067,CLAY-016-821d8c,0.062,0.0623,0.5,confirmed,PI: LLM with history and reflection (taking a lesson from benchmark arm llm_loop_2)
+IT0068,CLAY-017-8362eb,0.064,0.0663,3.6,confirmed,PI: LLM with history and reflection (taking a lesson from benchmark arm llm_loop_2)

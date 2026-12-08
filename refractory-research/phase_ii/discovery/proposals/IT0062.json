@@ -1,0 +1,45 @@
+{
+ "candidate": {
+  "name": "FS-006 with chromite at 10 um",
+  "lineage": "RAD",
+  "category": "bonded_body",
+  "form": "dry-pressed tile",
+  "processing": [
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "chromite optics (proxy)"
+  ],
+  "parents": [
+   "FS-006-731c57"
+  ],
+  "material": {
+   "solids": {
+    "FS": 0.2,
+    "AT": 0.47,
+    "CHR": 0.3,
+    "GF": 0.03
+   },
+   "bulk_density": 430,
+   "bond": "pressed",
+   "optics_override": {
+    "CHR": "mie:Fe3O4:10.0"
+   }
+  }
+ },
+ "operator": "change_grade",
+ "hypothesis": "Radiation 0.010 -> ~0.04: expect 0.075 [0.058-0.095]; the conservative pass disappears.",
+ "forecast": {
+  "k816_mid": 0.075,
+  "k816_low": 0.058,
+  "k816_high": 0.095,
+  "cost_per_L": 2.46,
+  "expected_failure_mode": "coarse opacifier",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L042"
+ ]
+}

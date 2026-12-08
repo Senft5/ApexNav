@@ -64,3 +64,24 @@ Two economic regimes follow:
   before writing results (execution boundary, not a scientific one).
 - 17:45: baseline re-run confirmed identical; branches relaunched on another model with tasks in
   `research/BRANCH_TASKS.md`.
+- 18:00-19:30: branches A-H and L returned (`research/notes/`); evaluator written and validated by family;
+  discovery engine written with tests.
+- 19:30-22:00: discovery loop run. Evaluator revised 1.1 -> 1.5, each time because use exposed a fault
+  (DECISIONS.md P2-D5). 68 iterations, 48 lessons, 16 whole-wall studies, three non-air candidates.
+- Search-policy benchmark run: three numerical policies (20 runs each) and two LLM policies (2 runs each, isolated
+  agents). It changed the science: the opacifier optimum moved from 10-15 % to about 30 %, and a loose-fill
+  fumed-silica/clay blend entered the leads.
+- Opacifier particle-size sensitivity run after a result beat its forecast: all leads are conditional on 1-3 um grains.
+- Independent audit commissioned (`INDEPENDENT_AUDIT.md`); deliverables of protocol section 9 written.
+
+## Status of the work packages (2026-12-08, end of session)
+1. Research branches: done.
+2. Models: done to the extent used. Not built: cylindrical wall (the Phase I flat-wall solver was reused), a
+   laminate/foil-stack model with spacer conduction (the engine returns `not_evaluable`), a foam/pore-former model.
+3. Discovery engine: done and used; benchmark done at small n.
+4. Audit and deliverables: done; see REPORT.md section 9.
+
+## What would reopen the plan
+A measurement. In order: the kiln hold-power comparison, the opacifier settling test, the shrinkage test, the
+chromate strip test (EXPERIMENTS.md 1-4). With one measured k for the attapulgite family the clay lineage can be
+calibrated or closed, and the engine's fidelity ladder gains a real top rung.

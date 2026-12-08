@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG-rich + 30% CHR pressed 460", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-004-7c1f73"],
+   "material": {"solids": {"ATG": 0.65, "AT": 0.05, "CHR": 0.3}, "bulk_density": 460, "bond": "pressed"}},
+ "operator": "adjust_blend",
+ "hypothesis": "CHR at $2/kg is cheaper than ATG and occupies little volume, so raising it to 30% cuts radiation (~0.008) while keeping ATG fine pores; cost ~0.97.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.071, "k816_low": 0.05, "k816_high": 0.096, "cost_per_L": 0.97, "expected_failure_mode": "compaction ratio only 1.32 so 27% agglomerate voids raise gas conduction", "confidence": "low"},
+ "retrieved_lessons": ["L005", "L006", "L008", "L010"]}

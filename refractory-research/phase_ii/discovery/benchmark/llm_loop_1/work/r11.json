@@ -1,0 +1,3 @@
+{"outcome": "confirmed", "cause": "k816_high 0.0846 vs forecast 0.085: conduction 0.0612 (porosity 0.888), radiation 0.0081 as predicted by scaling rad ~ 1/(e*density).",
+ "lessons": [{"text": "ATG60/CHR40 loose 330: k816_high 0.0846, 0.71 $/L (best). Radiation scales ~1/(e_rosseland*density): 0.016 (e65, 300) -> 0.008 (e110, 330). Conduction depends mainly on porosity, weakly on D1 (0.060 at D1 401 vs 0.061 at 477).", "scope": "BENCH", "confidence": "medium", "supersedes": []}],
+ "next": "Test whether red iron oxide (FE) gives more extinction per kg than chromite by swapping 15% CHR for FE."}

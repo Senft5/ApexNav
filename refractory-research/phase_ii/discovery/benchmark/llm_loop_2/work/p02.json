@@ -1,0 +1,8 @@
+{"candidate": {"name": "diatomite + chromite pressed 2x loose", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": [],
+   "material": {"solids": {"DE": 0.8, "CHR": 0.2}, "bulk_density": 368, "bond": "pressed"}},
+ "operator": "restart_family",
+ "hypothesis": "DE has low loose density and cheap price, so it can be pressed to 2x loose density (removing agglomerate voids) for ~$0.65/L; its intra-grain pores may be small.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.10, "k816_low": 0.07, "k816_high": 0.13, "cost_per_L": 0.65, "expected_failure_mode": "DE intragrain pores are micron-scale so gas conduction stays near free-gas; DE t_limit 871 C close to service", "confidence": "low"},
+ "retrieved_lessons": ["L001", "L002"]}

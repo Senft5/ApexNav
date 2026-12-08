@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT + 11% FS + 40% CHR loose 272", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pour"], "unknowns": [], "parents": ["BENCH-019-683c29"],
+   "material": {"solids": {"AT": 0.49, "FS": 0.11, "CHR": 0.4}, "bulk_density": 272, "bond": "loose"}},
+ "operator": "adjust_blend",
+ "hypothesis": "Between FS 0.10@288 (0.0759) and FS 0.12@255 (0.0766), FS 0.11@272 with CHR at its limit should be at or marginally below the optimum.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.0603, "k816_low": 0.0455, "k816_high": 0.0758, "cost_per_L": 0.993, "expected_failure_mode": "flat optimum; difference within 0.0005", "confidence": "medium"},
+ "retrieved_lessons": ["L022", "L026"]}

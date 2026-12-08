@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG80 CHR20 loose 300", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-003-f123a5"],
+   "material": {"solids": {"ATG": 0.80, "CHR": 0.20}, "bulk_density": 300, "bond": "loose"}},
+ "operator": "change_grade",
+ "hypothesis": "Gel-grade attapulgite keeps BET 60 but packs looser, so a 300 kg/m3 body has less solid conduction; D1 rises to ~400 nm, so a trade-off.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.075, "k816_low": 0.06, "k816_high": 0.09, "cost_per_L": 0.60, "expected_failure_mode": "larger pores raise gas conduction and radiation at lower density", "confidence": "low"},
+ "retrieved_lessons": ["L004", "L005"]}

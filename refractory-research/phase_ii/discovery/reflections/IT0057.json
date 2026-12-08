@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.076 [0.059-0.091] at $1.03/L vs forecast 0.078. Red iron oxide gives the same k as chromite in the model at about twice the cost per litre, with no chromium.",
+ "lessons": [
+  {
+   "text": "Red iron oxide (30 %) in attapulgite gives 0.076 [0.059-0.091] at $1.03/L: the chromium-free equivalent of CLAY-012 ($0.54/L). Pigment-grade iron oxide is sold sub-micron, so its particle size is less of a gamble than chromite flour's.",
+   "scope": "CLAY",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "size sensitivity for hematite too"
+}

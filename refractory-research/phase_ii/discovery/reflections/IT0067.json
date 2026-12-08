@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.062 [0.045-0.080] at $0.99/L as forecast. The conservative case is exactly 0.080: 'at the target within error' (L027), not a pass. What it shows is that the cost of a ~0.06 material has come down from $4.18/L (Phase I T1) to about $1/L in the model, by replacing most fumed silica with milled attapulgite and using a loose fill instead of a pressed board. The untested assumptions are the mixing intimacy of fumed silica with clay, the stability of a loose fill, and a 1-3 um opacifier.",
+ "lessons": [
+  {
+   "text": "A loose blend of milled attapulgite 60 / fumed silica 10 / 2 um chromite 30 at ~300 kg/m3 models at 0.062 [0.045-0.080] for ~$1/L ($0.7-1.9). The idea of running loose at fill density with ~10 % fumed silica came from the closed-loop benchmark agent, not from the investigator's lineages.",
+   "scope": "CLAY",
+   "confidence": "low",
+   "supersedes": []
+  }
+ ],
+ "next": "Lead formulation B; needs a measurement."
+}

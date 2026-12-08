@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.076 [0.058-0.099] vs forecast 0.075: the fumed-silica lead loses its conservative pass if the chromite is 10 um. The strict-k claim for FS-006 is conditional on a 1-3 um opacifier.",
+ "lessons": [
+  {
+   "text": "FS-006 (20 % fumed silica, 30 % opacifier) is 0.046 [0.031-0.066] with a 2 um opacifier and 0.076 [0.058-0.099] with a 10 um one. A purchased 1-3 um opacifier (zircon opacifier, SiC F1000-F1200, fine iron oxide) removes the milling risk at a higher price.",
+   "scope": "FS",
+   "confidence": "high",
+   "supersedes": []
+  }
+ ],
+ "next": "Price FS-006 with purchased fine opacifiers."
+}

@@ -1,0 +1,3 @@
+{"outcome": "confirmed", "cause": "k816_high 0.0767 vs forecast 0.0768: radiation 0.0084, conduction 0.0532 (porosity 0.891, D1 321). Ridge is flat; 280 kg/m3 (0.0763) is marginally the best point.",
+ "lessons": [{"text": "Budget-line scan AT/FS/CHR40 at ~0.96 $/L: 250/FS12 0.0765, 280/FS10 0.0763, 320/FS8 0.0767. Optimum near 270-290 kg/m3; remaining gains are <0.0005 by spending the last few cents on FS.", "scope": "BENCH", "confidence": "high", "supersedes": ["L022"]}],
+ "next": "Spend the remaining budget (to ~0.99 $/L) on FS at 270 kg/m3."}

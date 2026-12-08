@@ -1,0 +1,222 @@
+{
+ "fronts": {
+  "bonded_body": {
+   "front": [
+    {
+     "id": "FS-007-85f1f7",
+     "name": "Fumed silica 10 / attapulgite 57 / chromite 30 / fibre 3, pressed 470",
+     "x": 1.643,
+     "y": 0.0773,
+     "k816_mid": 0.0533,
+     "acceptable": true,
+     "n_flags": 3
+    },
+    {
+     "id": "FS-006-731c57",
+     "name": "Fumed silica 20 / attapulgite 47 / chromite 30 / fibre 3, pressed 430",
+     "x": 2.456,
+     "y": 0.0655,
+     "k816_mid": 0.0462,
+     "acceptable": true,
+     "n_flags": 1
+    }
+   ],
+   "n_evaluated": 11,
+   "n_acceptable": 10
+  },
+  "dry_body": {
+   "front": [
+    {
+     "id": "REF-001-a0bf22",
+     "name": "Loose coarse perlite 128 (reference)",
+     "x": 0.194,
+     "y": 0.1888,
+     "k816_mid": 0.1573,
+     "acceptable": true,
+     "n_flags": 0
+    },
+    {
+     "id": "RAD-003-eb402e",
+     "name": "Loose exfoliated vermiculite 100 kg/m3",
+     "x": 0.268,
+     "y": 0.173,
+     "k816_mid": 0.1442,
+     "acceptable": true,
+     "n_flags": 2
+    },
+    {
+     "id": "DE-001-8a659f",
+     "name": "Loose natural diatomite 150 (measured anchor, NBS 1963)",
+     "x": 0.27,
+     "y": 0.1611,
+     "k816_mid": 0.1343,
+     "acceptable": true,
+     "n_flags": 1
+    },
+    {
+     "id": "DE-002-4f9c74",
+     "name": "Loose DE + 10 % chromite flour (absorbing spinel), 170 kg/m3",
+     "x": 0.309,
+     "y": 0.1306,
+     "k816_mid": 0.1088,
+     "acceptable": true,
+     "n_flags": 3
+    },
+    {
+     "id": "CLAY-004-e35c52",
+     "name": "Milled attapulgite 90 / chromite 10, pressed 450 kg/m3",
+     "x": 0.369,
+     "y": 0.1055,
+     "k816_mid": 0.0841,
+     "acceptable": true,
+     "n_flags": 3
+    },
+    {
+     "id": "CLAY-012-acabf1",
+     "name": "Loose attapulgite + 30 % chromite at fill density",
+     "x": 0.541,
+     "y": 0.0913,
+     "k816_mid": 0.0753,
+     "acceptable": true,
+     "n_flags": 3
+    },
+    {
+     "id": "CLAY-013-34349e",
+     "name": "Attapulgite 45 / gel attapulgite 25 / chromite 30, loose",
+     "x": 0.591,
+     "y": 0.0885,
+     "k816_mid": 0.0724,
+     "acceptable": true,
+     "n_flags": 4
+    },
+    {
+     "id": "CLAY-016-821d8c",
+     "name": "Attapulgite 60 / fumed silica 10 / chromite 30, loose at fill density 300",
+     "x": 0.989,
+     "y": 0.0798,
+     "k816_mid": 0.0623,
+     "acceptable": true,
+     "n_flags": 3
+    }
+   ],
+   "n_evaluated": 37,
+   "n_acceptable": 35
+  },
+  "whole_wall": {
+   "front": [
+    {
+     "id": "SYS-003-037c93",
+     "name": "Opacified loose DE, single layer 100 mm",
+     "x": 33.84,
+     "y": 109.372,
+     "q_mid": 548.379,
+     "acceptable": true,
+     "n_flags": 3
+    },
+    {
+     "id": "SYS-012-08c728",
+     "name": "Opacified loose DE 50 mm (user's 2-inch gap)",
+     "x": 33.84,
+     "y": 109.372,
+     "q_mid": 1068.444,
+     "acceptable": true,
+     "n_flags": 3
+    },
+    {
+     "id": "SYS-005-c6f589",
+     "name": "Graded: 40 mm attapulgite/chromite hot + 60 mm opacified DE",
+     "x": 33.973,
+     "y": 101.947,
+     "q_mid": 505.105,
+     "acceptable": true,
+     "n_flags": 7
+    },
+    {
+     "id": "SYS-011-1f88d1",
+     "name": "Graded three-layer: 30 mm clay + 40 mm DE + 30 mm C-S-H floc",
+     "x": 34.569,
+     "y": 94.662,
+     "q_mid": 470.979,
+     "acceptable": true,
+     "n_flags": 11
+    },
+    {
+     "id": "SYS-010-6b8511",
+     "name": "55 mm attapulgite/chromite hot + 45 mm C-S-H floc",
+     "x": 35.511,
+     "y": 88.991,
+     "q_mid": 441.045,
+     "acceptable": true,
+     "n_flags": 8
+    },
+    {
+     "id": "SYS-009-d5b343",
+     "name": "30 mm attapulgite/chromite hot + 70 mm C-S-H floc (cool zone)",
+     "x": 36.203,
+     "y": 87.085,
+     "q_mid": 430.238,
+     "acceptable": true,
+     "n_flags": 8
+    }
+   ],
+   "n_evaluated": 16,
+   "n_acceptable": 14
+  },
+  "non_air": {
+   "front": [
+    {
+     "id": "NONAIR-003-7d478c",
+     "name": "Loose DE + 10 % chromite at 10 hPa",
+     "x": 0.309,
+     "y": 0.058,
+     "k816_mid": 0.0483,
+     "acceptable": true,
+     "n_flags": 4
+    },
+    {
+     "id": "NONAIR-002-f0529c",
+     "name": "Fine perlite 75 / chromite 25 at 240 kg/m3 at 10 hPa (evacuated double wall)",
+     "x": 0.447,
+     "y": 0.0565,
+     "k816_mid": 0.0471,
+     "acceptable": true,
+     "n_flags": 3
+    }
+   ],
+   "n_evaluated": 3,
+   "n_acceptable": 3
+  }
+ },
+ "threshold_table": [
+  {
+   "k816_conservative_max": 0.05,
+   "cheapest_id": null,
+   "cost_per_L": null
+  },
+  {
+   "k816_conservative_max": 0.08,
+   "cheapest_id": "CLAY-016-821d8c",
+   "cost_per_L": 0.989
+  },
+  {
+   "k816_conservative_max": 0.1,
+   "cheapest_id": "CLAY-012-acabf1",
+   "cost_per_L": 0.541
+  },
+  {
+   "k816_conservative_max": 0.12,
+   "cheapest_id": "CLAY-004-e35c52",
+   "cost_per_L": 0.369
+  },
+  {
+   "k816_conservative_max": 0.15,
+   "cheapest_id": "DE-002-4f9c74",
+   "cost_per_L": 0.309
+  },
+  {
+   "k816_conservative_max": 0.2,
+   "cheapest_id": "REF-001-a0bf22",
+   "cost_per_L": 0.194
+  }
+ ]
+}

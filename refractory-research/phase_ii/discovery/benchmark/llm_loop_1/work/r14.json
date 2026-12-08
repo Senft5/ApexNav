@@ -1,0 +1,3 @@
+{"outcome": "partly", "cause": "mid fell as forecast (0.0652->0.0638, conduction 0.0499) but k816_high rose slightly 0.0814->0.082: radiation 0.0139 is weighted more in the high scenario (high/mid 1.285 vs 1.248).",
+ "lessons": [{"text": "Empirical score fit: k816_high ~= 1.18*conduction + ~1.6*radiation. So radiation costs ~35% more in the score than conduction; optimum density for ATG/FS/CHR40 is ~250 kg/m3 (205 gave 0.0820 vs 255 0.0814).", "scope": "BENCH", "confidence": "medium", "supersedes": []}],
+ "next": "Try glass fibre as the cheaper light additive at ~225 kg/m3 to see if fibres also cut conduction."}

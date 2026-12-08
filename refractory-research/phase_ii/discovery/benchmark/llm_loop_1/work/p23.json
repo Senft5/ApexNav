@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT49.2 FS10.8 CHR40 loose 275", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-021-ae53f3"],
+   "material": {"solids": {"AT": 0.492, "FS": 0.108, "CHR": 0.40}, "bulk_density": 275, "bond": "loose"}},
+ "operator": "change_density",
+ "hypothesis": "Between the 270 and 280 points at the full cost cap; expected equal to the 270 best within 0.0002.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.0602, "k816_low": 0.0456, "k816_high": 0.076, "cost_per_L": 0.992, "expected_failure_mode": "no gain (flat ridge)", "confidence": "high"},
+ "retrieved_lessons": ["L024", "L025"]}

@@ -1,0 +1,4 @@
+{"outcome": "confirmed", "cause": "k816_high 0.1135 vs forecast 0.12; conduction 0.0775 dominates (gas, D1 824 nm), radiation only 0.017 with 20% CHR (e 83 m2/kg); 36 vol% open inter-grain voids flagged.",
+ "lessons": [{"text": "DE80/CHR20 loose 250 kg/m3: k816_high 0.1135, cost 0.46 $/L; radiation 0.017 is small, gas conduction in ~0.8 um pores and 36% open inter-grain voids dominates. Reduce pore size, not radiation.", "scope": "BENCH", "confidence": "medium", "supersedes": []},
+              {"text": "high/mid ratio is ~1.2 (0.1135/0.0946), so the score tracks mid k.", "scope": "BENCH", "confidence": "medium", "supersedes": []}],
+ "next": "Add silica fume fines to fill the inter-grain voids and cut pore size."}

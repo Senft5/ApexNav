@@ -1,0 +1,3 @@
+{"outcome": "confirmed", "cause": "k816_high 0.0765 vs forecast 0.0763: ATG behaved like AT at equal BET; losing 0.8% FS raised D1 340->352 nm and conduction 0.0501->0.0507.",
+ "lessons": [{"text": "Clay grade (ATG d50 1 um vs AT 3 um) has no effect beyond BET and cost; in the cost-capped body every cent should go to fumed silica. AT39.2/ATG10/FS10/CHR40 at 275 gave 0.0765 vs 0.0759 for AT49.2/FS10.8/CHR40.", "scope": "BENCH", "confidence": "high", "supersedes": []}],
+ "next": "Budget exhausted; best counting body is BENCH-023-b1f85a (0.0759)."}

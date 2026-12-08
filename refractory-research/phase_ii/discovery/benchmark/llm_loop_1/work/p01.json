@@ -1,0 +1,8 @@
+{"candidate": {"name": "DE 80 + chromite 20 loose 250", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": [],
+   "material": {"solids": {"DE": 0.80, "CHR": 0.20}, "bulk_density": 250, "bond": "loose"}},
+ "operator": "seed",
+ "hypothesis": "Diatomite gives fine intragranular porosity at low density and cheap chromite opacifies radiation at 816 C.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.10, "k816_low": 0.085, "k816_high": 0.12, "cost_per_L": 0.44, "expected_failure_mode": "radiation still large if chromite extinction weak", "confidence": "low"},
+ "retrieved_lessons": []}

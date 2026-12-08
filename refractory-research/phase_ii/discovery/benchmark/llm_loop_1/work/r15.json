@@ -1,0 +1,3 @@
+{"outcome": "refuted", "cause": "k816_high 0.0979, much worse than forecast 0.081. The model treats 10% fibre as a framework only 63% filled by powders; the rest conducts as plain fibre felt (large pores), so conduction jumped to 0.066 and radiation to 0.015.",
+ "lessons": [{"text": "Glass fibre is harmful: ATG50/GF10/CHR40 loose 230 gave 0.0979 vs 0.0814 for the FS5 analogue; the model adds an unfilled fibre-felt path. Use fumed silica, not fibre, as the light additive.", "scope": "BENCH", "confidence": "high", "supersedes": []}],
+ "next": "Back to ATG/FS5/CHR40 family; combine with partial FE substitution at ~245 kg/m3."}

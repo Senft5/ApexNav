@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG50 FS10 CHR40 loose 205", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-013-cd703d"],
+   "material": {"solids": {"ATG": 0.50, "FS": 0.10, "CHR": 0.40}, "bulk_density": 205, "bond": "loose"}},
+ "operator": "adjust_blend",
+ "hypothesis": "10% fumed silica drops loose density to ~238, so 205 kg/m3 gives porosity ~0.93 and conduction ~0.049; radiation rises to ~0.014.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.063, "k816_low": 0.048, "k816_high": 0.078, "cost_per_L": 0.87, "expected_failure_mode": "radiation overtakes the conduction gain", "confidence": "medium"},
+ "retrieved_lessons": ["L016"]}

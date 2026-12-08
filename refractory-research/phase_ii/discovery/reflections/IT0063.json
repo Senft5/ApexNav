@@ -1,0 +1,13 @@
+{
+ "outcome": "partly",
+ "cause": "0.097 [0.077-0.116] vs forecast 0.092: a non-absorbing 0.3 um pigment is too fine to scatter 2-5 um radiation. Real hematite pigment absorbs somewhat and agglomerates, so this is the pessimistic end; branch E found 0.51 um hematite as effective as rutile and SiC in a calcium silicate up to 350 C (measured), which the k=0 assumption would under-predict.",
+ "lessons": [
+  {
+   "text": "In the model a 0.3 um red iron oxide pigment is a poor opacifier at 816 C (0.097 vs 0.076 at 1 um) because hematite is treated as non-absorbing below 8 um. That assumption is conservative and untested above 350 C; the true value for pigment-grade iron oxide lies between.",
+   "scope": "RAD",
+   "confidence": "low",
+   "supersedes": []
+  }
+ ],
+ "next": "A measurement would settle this cheaply (EXPERIMENTS)."
+}

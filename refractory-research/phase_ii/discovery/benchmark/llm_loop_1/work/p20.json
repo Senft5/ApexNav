@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT52 FS8 CHR40 loose 320", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-019-b49c2d"],
+   "material": {"solids": {"AT": 0.52, "FS": 0.08, "CHR": 0.40}, "bulk_density": 320, "bond": "loose"}},
+ "operator": "change_density",
+ "hypothesis": "Continue along the budget line: radiation drops to ~0.0086, D1 ~340 nm, conduction ~0.053; expected roughly flat, locating the ridge maximum.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.0616, "k816_low": 0.047, "k816_high": 0.0768, "cost_per_L": 0.955, "expected_failure_mode": "conduction rise from lower porosity dominates", "confidence": "medium"},
+ "retrieved_lessons": ["L021", "L022"]}

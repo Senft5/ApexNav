@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT80 CHR20 loose 420", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-001-a29ec3"],
+   "material": {"solids": {"AT": 0.80, "CHR": 0.20}, "bulk_density": 420, "bond": "loose"}},
+ "operator": "restart_family",
+ "hypothesis": "Attapulgite BET 60 at porosity ~0.84 gives D1 ~170 nm, cutting gas conduction by Knudsen; higher density raises contact conduction but cost stays low.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.07, "k816_low": 0.056, "k816_high": 0.084, "cost_per_L": 0.38, "expected_failure_mode": "solid/contact conduction at 420 kg/m3 offsets gas gain", "confidence": "low"},
+ "retrieved_lessons": ["L001", "L003"]}

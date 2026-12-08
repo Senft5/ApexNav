@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG + 39% CHR pressed 455", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-008-ce7ca8"],
+   "material": {"solids": {"ATG": 0.61, "CHR": 0.39}, "bulk_density": 455, "bond": "pressed"}},
+ "operator": "adjust_blend",
+ "hypothesis": "Pushing CHR to 0.39 (under 40% limit) further cuts radiation to ~0.006 while ATG pores stay ~350 nm; cost ~0.985.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.069, "k816_low": 0.046, "k816_high": 0.09, "cost_per_L": 0.985, "expected_failure_mode": "lower ATG volume and 1.2x compaction enlarge pores; CHR contact conduction", "confidence": "low"},
+ "retrieved_lessons": ["L011", "L008", "L006"]}

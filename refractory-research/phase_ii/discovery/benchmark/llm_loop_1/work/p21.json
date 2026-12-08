@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT49 FS11 CHR40 loose 270", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-019-b49c2d"],
+   "material": {"solids": {"AT": 0.49, "FS": 0.11, "CHR": 0.40}, "bulk_density": 270, "bond": "loose"}},
+ "operator": "adjust_blend",
+ "hypothesis": "At the ridge maximum (~270 kg/m3) use the full 1 $/L budget for fumed silica (11%), trimming D1 to ~345 nm while radiation stays ~0.0104.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.0602, "k816_low": 0.0455, "k816_high": 0.0759, "cost_per_L": 0.986, "expected_failure_mode": "gain below 0.0005, within ridge flatness", "confidence": "medium"},
+ "retrieved_lessons": ["L021", "L023"]}

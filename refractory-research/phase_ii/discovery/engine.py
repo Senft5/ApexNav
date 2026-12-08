@@ -8,7 +8,8 @@ Ledgers (JSON lines, append-only, hash-chained; never edited by hand):
                     evaluation (model output), reflection (comparison, cause, lessons)
   lessons.jsonl     lessons with scope, evidence iteration and supersession
 
-Commands: propose, evaluate, reflect, next-context, frontier, resume, verify, replay, show.
+Commands: propose, evaluate, run, reflect, next-context, frontier, benchmark, resume, verify, replay,
+reevaluate-stale, show.
 The engine never calls an LLM.  Proposals and reflections are written by the investigator
 (or by an isolated search-policy agent) as JSON and passed in; the engine enforces order,
 immutability, schema, exclusions and the fidelity ladder, and returns `not_evaluable`

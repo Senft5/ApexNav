@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT50 FS10 CHR40 loose 280", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-018-1dc3f2"],
+   "material": {"solids": {"AT": 0.50, "FS": 0.10, "CHR": 0.40}, "bulk_density": 280, "bond": "loose"}},
+ "operator": "change_density",
+ "hypothesis": "At the cost limit, a denser body with slightly less FS has lower radiation (~0.010) and D1 ~350 nm from lower porosity, offsetting the porosity penalty on conduction.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.0605, "k816_low": 0.046, "k816_high": 0.0765, "cost_per_L": 0.96, "expected_failure_mode": "porosity penalty on conduction outweighs radiation gain", "confidence": "low"},
+ "retrieved_lessons": ["L016", "L017", "L021"]}

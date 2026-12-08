@@ -1,0 +1,13 @@
+basis,k816_max,cheapest,name,cost_per_L,cost_band
+conservative,0.05,none,,,
+conservative,0.08,CLAY-016-821d8c,"Attapulgite 60 / fumed silica 10 / chromite 30, loose at fill density 300",0.989,<= $1.0/L
+conservative,0.1,CLAY-012-acabf1,Loose attapulgite + 30 % chromite at fill density,0.541,<= $1.0/L
+conservative,0.12,CLAY-004-e35c52,"Milled attapulgite 90 / chromite 10, pressed 450 kg/m3",0.369,<= $0.5/L
+conservative,0.15,DE-002-4f9c74,"Loose DE + 10 % chromite flour (absorbing spinel), 170 kg/m3",0.309,<= $0.5/L
+conservative,0.2,REF-001-a0bf22,Loose coarse perlite 128 (reference),0.194,<= $0.25/L
+central,0.05,FS-006-731c57,"Fumed silica 20 / attapulgite 47 / chromite 30 / fibre 3, pressed 430",2.456,<= $4.0/L
+central,0.08,CLAY-012-acabf1,Loose attapulgite + 30 % chromite at fill density,0.541,<= $1.0/L
+central,0.1,CLAY-004-e35c52,"Milled attapulgite 90 / chromite 10, pressed 450 kg/m3",0.369,<= $0.5/L
+central,0.12,DE-002-4f9c74,"Loose DE + 10 % chromite flour (absorbing spinel), 170 kg/m3",0.309,<= $0.5/L
+central,0.15,RAD-003-eb402e,Loose exfoliated vermiculite 100 kg/m3,0.268,<= $0.5/L
+central,0.2,REF-001-a0bf22,Loose coarse perlite 128 (reference),0.194,<= $0.25/L

@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG + 39% CHR loose fill 390", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pour", "tap"], "unknowns": [], "parents": ["BENCH-011-e0e20b"],
+   "material": {"solids": {"ATG": 0.61, "CHR": 0.39}, "bulk_density": 390, "bond": "loose"}},
+ "operator": "change_processing",
+ "hypothesis": "At 1.03x loose density the body is effectively loose-filled; declaring a loose bond may lower contact conduction and the high-scenario spread.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.068, "k816_low": 0.05, "k816_high": 0.085, "cost_per_L": 0.845, "expected_failure_mode": "loose bond may assume larger agglomerate voids or settling, raising gas conduction", "confidence": "low"},
+ "retrieved_lessons": ["L014"]}

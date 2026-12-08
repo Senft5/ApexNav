@@ -1,0 +1,3 @@
+{"outcome": "refuted", "cause": "k816_high 0.1059, worse than both parents. With DE present the model uses the porous-grain model: D1 stayed 824 nm (same as DE80/CHR20), contact 0.017 (DE anchor), 23 vol% open inter-grain voids; AT fines did not shrink pores.",
+ "lessons": [{"text": "Any substantial DE switches the body to the porous-grain model with D1 ~824 nm and contact ~0.017-0.023: DE45/AT35/CHR20 loose 300 gave 0.1059. Diatomite is a dead end; stay in the attapulgite (clay) family.", "scope": "BENCH", "confidence": "medium", "supersedes": []}],
+ "next": "Push chromite to the 40% limit on AT matrix at the minimum loose density."}

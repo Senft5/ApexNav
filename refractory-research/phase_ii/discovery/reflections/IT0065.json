@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.049 [0.033-0.067] at $2.92/L vs forecast 0.048: the chromium-free strict-k lead. Conservative case 0.067, 16 % under the target - the same size as the model's held-out error.",
+ "lessons": [
+  {
+   "text": "Strict-k lead without chromium: fumed silica 20 / attapulgite 47 / red iron oxide 30 / fibre 3 at 430 kg/m3 models at 0.049 [0.033-0.067], $2.9/L ($2.4-5.2). Against Phase I's T1 (0.052 [0.037-0.090], $4.18/L): same centre, tighter conservative case, 30 % cheaper, no silica fume, no lime.",
+   "scope": "FS",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "Lead formulation A."
+}

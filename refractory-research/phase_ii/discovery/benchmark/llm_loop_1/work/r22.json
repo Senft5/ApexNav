@@ -1,0 +1,3 @@
+{"outcome": "confirmed", "cause": "k816_high 0.0761 vs forecast 0.0761: conduction 0.0493 (D1 352, porosity 0.911) and radiation 0.0108 traded exactly as predicted; ridge flat between 260 and 280.",
+ "lessons": [{"text": "At the 1 $/L cap the AT/FS/CHR40 ridge is flat to +-0.0002 for 260-280 kg/m3 (0.0761, 0.0760, 0.0763); further density tuning is not worth evaluations. The remaining barrier is the price of fumed silica.", "scope": "BENCH", "confidence": "high", "supersedes": []}],
+ "next": "One last cap-limited point at 275 kg/m3 to close the scan."}

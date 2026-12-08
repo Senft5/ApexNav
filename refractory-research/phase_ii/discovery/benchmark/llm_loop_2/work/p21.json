@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT + FS + 5% GF + 40% CHR loose 263", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pour"], "unknowns": [], "parents": ["BENCH-019-683c29"],
+   "material": {"solids": {"AT": 0.45, "FS": 0.1, "GF": 0.05, "CHR": 0.4}, "bulk_density": 263, "bond": "loose"}},
+ "operator": "add_precursor",
+ "hypothesis": "A few % refractory fibre lowers loose density and may interrupt clay contacts; at 263 kg/m3 (1.09x loose 240) cost ~0.99.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.062, "k816_low": 0.046, "k816_high": 0.078, "cost_per_L": 0.988, "expected_failure_mode": "lower density raises radiation; fibre adds no fine pores", "confidence": "low"},
+ "retrieved_lessons": ["L022", "L023", "L021"]}

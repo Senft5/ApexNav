@@ -1,0 +1,3 @@
+{"outcome": "refuted", "cause": "k816_high 0.1133 unchanged. Filling voids did not shrink pores: D1 rose 824->1444 nm because SF BET (20) is lower than DE (25) and density rose; the model appears to derive pore size from mix specific surface vs porosity, not from void filling.",
+ "lessons": [{"text": "Pore size D1 tracks mix BET surface area and porosity (D1 ~ 4*porosity/(rho_solid*BET)): replacing 30% DE with SF (BET 20) raised D1 824->1444 nm and gave no gain (0.1133). To get Knudsen benefit raise mix BET (AT/ATG 60, FS 200), not just add fines.", "scope": "BENCH", "confidence": "medium", "supersedes": []}],
+ "next": "Use attapulgite (BET 60, $0.62/kg) as the high-surface matrix with CHR opacifier."}

@@ -1,0 +1,45 @@
+{
+ "candidate": {
+  "name": "Fumed silica 20 / attapulgite 47 / red iron oxide 30 / fibre 3, pressed 430",
+  "lineage": "FS",
+  "category": "bonded_body",
+  "form": "dry-pressed tile or rammed fill",
+  "processing": [
+   "mill clay",
+   "dry blend with fibre opening",
+   "press"
+  ],
+  "unknowns": [
+   "hematite size (assumed 1 um)",
+   "dispersion"
+  ],
+  "parents": [
+   "FS-006-731c57"
+  ],
+  "material": {
+   "solids": {
+    "FS": 0.2,
+    "AT": 0.47,
+    "FE": 0.3,
+    "GF": 0.03
+   },
+   "bulk_density": 430,
+   "bond": "pressed"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "Chromium-free FS-006 with an opacifier that is sold fine. Expect 0.048 [0.033-0.068] at ~$2.9/L.",
+ "forecast": {
+  "k816_mid": 0.048,
+  "k816_low": 0.033,
+  "k816_high": 0.068,
+  "cost_per_L": 2.86,
+  "expected_failure_mode": "hematite size",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L045",
+  "L043"
+ ]
+}

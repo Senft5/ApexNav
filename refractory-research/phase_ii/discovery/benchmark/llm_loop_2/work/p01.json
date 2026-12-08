@@ -1,0 +1,8 @@
+{"candidate": {"name": "silica fume + chromite opacified pressed", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": [],
+   "material": {"solids": {"SF": 0.8, "CHR": 0.2}, "bulk_density": 350, "bond": "pressed"}},
+ "operator": "seed",
+ "hypothesis": "Silica fume gives sub-micron pores (Knudsen suppression of gas conduction) and cheap chromite opacifies radiation at 816 C; cost stays under $1/L.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.075, "k816_low": 0.06, "k816_high": 0.095, "cost_per_L": 0.91, "expected_failure_mode": "pressed contacts raise solid conduction; SF pore size may not be fully Knudsen", "confidence": "low"},
+ "retrieved_lessons": []}

@@ -1,0 +1,3 @@
+{"outcome": "confirmed", "cause": "k816_high 0.0760 vs forecast 0.0759: using the last 3 cents on FS (10->11%) at 270 cut D1 to 345 nm and conduction to 0.0499; radiation 0.0103.",
+ "lessons": [{"text": "AT49/FS11/CHR40 loose 270: k816_high 0.0760, 0.986 $/L (best). Spending budget up to the 1 $/L cap on FS is worth ~0.0003-0.0005; the forecast model (rad ~1/(e*rho), conduction from porosity and D1, high ~1.18 cond + 1.6 rad) now predicts within 0.001.", "scope": "BENCH", "confidence": "high", "supersedes": []}],
+ "next": "Check 260 kg/m3 with FS11.6 at the cap to confirm the ridge maximum."}

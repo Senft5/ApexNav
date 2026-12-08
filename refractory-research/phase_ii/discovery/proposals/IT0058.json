@@ -1,0 +1,41 @@
+{
+ "candidate": {
+  "name": "Loose DE + 30 % red iron oxide at fill density",
+  "lineage": "DE",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "hematite particle size (assumed 1 um)"
+  ],
+  "parents": [
+   "DE-005-62f00e"
+  ],
+  "material": {
+   "solids": {
+    "DE": 0.7,
+    "FE": 0.3
+   },
+   "bulk_density": 200,
+   "bond": "loose"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "Chromium-free version of DE-005: expect 0.094 [0.075-0.113] at ~$0.57/L.",
+ "forecast": {
+  "k816_mid": 0.094,
+  "k816_low": 0.075,
+  "k816_high": 0.113,
+  "cost_per_L": 0.57,
+  "expected_failure_mode": "cost",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L038",
+  "L017"
+ ]
+}

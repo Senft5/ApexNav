@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT60 CHR40 loose 505", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-006-b972eb"],
+   "material": {"solids": {"AT": 0.60, "CHR": 0.40}, "bulk_density": 505, "bond": "loose"}},
+ "operator": "adjust_blend",
+ "hypothesis": "Chromite at the 40% domain limit cuts radiation from 0.006 to ~0.005; conduction roughly unchanged at r~0.86.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.0725, "k816_low": 0.056, "k816_high": 0.088, "cost_per_L": 0.6, "expected_failure_mode": "diminishing radiation return, lower mix BET raises gas conduction", "confidence": "medium"},
+ "retrieved_lessons": ["L007", "L009", "L010"]}
