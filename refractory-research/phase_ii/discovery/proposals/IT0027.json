@@ -1,0 +1,37 @@
+{
+ "candidate": {
+  "name": "Mica/vermiculite-paper laminate, sheets perpendicular to heat flow, with dimple spacers",
+  "lineage": "LAM",
+  "category": "dry_body",
+  "form": "stack of thin opaque mineral sheets",
+  "processing": [
+   "stack sheets with 0.1-0.5 mm spacing"
+  ],
+  "unknowns": [
+   "everything: no k data for such a stack hot"
+  ],
+  "parents": [],
+  "material": {
+   "solids": {
+    "VM": 1.0
+   },
+   "bulk_density": 300,
+   "bond": "loose"
+  },
+  "architecture": "anisotropic_laminate"
+ },
+ "operator": "restart_family",
+ "hypothesis": "Radical alternative: an anisotropic stack of opaque sheets kills radiation with few layers and puts solid conduction across cleavage planes (mica ~0.8 W/mK across, D17). But the gaps hold continuum air, so I expect the engine to say it cannot evaluate this and that the bound is still air, 0.071: no route under 0.08 in air.",
+ "forecast": {
+  "k816_mid": 0.1,
+  "k816_low": 0.075,
+  "k816_high": 0.15,
+  "cost_per_L": 0.5,
+  "expected_failure_mode": "gas conduction in the gaps; no model",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L001"
+ ]
+}

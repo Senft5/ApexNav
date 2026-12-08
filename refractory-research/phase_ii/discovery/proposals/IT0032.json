@@ -1,0 +1,41 @@
+{
+ "candidate": {
+  "name": "Fine perlite 75 / chromite 25 at 240 kg/m3 at 10 hPa (evacuated double wall)",
+  "lineage": "NONAIR",
+  "category": "non_air",
+  "form": "powder-filled evacuated steel jacket",
+  "processing": [
+   "fill a welded double wall",
+   "pump to 10 hPa"
+  ],
+  "unknowns": [
+   "hermeticity at 800 C; outgassing; hydrogen permeation (G13)"
+  ],
+  "parents": [
+   "RAD-002-ba517f"
+  ],
+  "material": {
+   "solids": {
+    "PF": 0.75,
+    "CHR": 0.25
+   },
+   "bulk_density": 240,
+   "bond": "loose",
+   "pressure_Pa": 1000.0
+  }
+ },
+ "operator": "change_atmosphere",
+ "hypothesis": "Rottmann's model gives 0.045 at 10 hPa for perlite + 40 % SiC. With chromite at 25 % and my coupling model I expect ~0.05. Non-air control.",
+ "forecast": {
+  "k816_mid": 0.05,
+  "k816_low": 0.035,
+  "k816_high": 0.07,
+  "cost_per_L": 0.45,
+  "expected_failure_mode": "hot vacuum jacket is not a hobby build",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L015"
+ ]
+}

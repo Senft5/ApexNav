@@ -26,6 +26,13 @@ COMPONENTS = {
     "PERLITE_LOOSE_128": dict(name="Loose expanded perlite ~128 kg/m3 (vendor chart)",
                               k=[(93, .053), (316, .092), (538, .156), (760, .241), (816, .264)], limit_C=850,
                               usd_per_L=0.19, basis="PhI A36 chart; price PhI wall table; sinter 850-900 C (G03)"),
+    # DERIVED (not vendor): parallel aluminium foils 5 mm apart, emissivity 0.10 (handbook class value for
+    # lightly oxidised foil; 0.05-0.2 possible), still air in the gaps (no convection: gaps <= 5 mm),
+    # k = k_air(T) + 4 sigma T^3 s / (2/eps - 1); spacer/edge conduction NOT included (lower bound).
+    "ALFOIL_STACK_5MM": dict(name="Aluminium-foil stack, 5 mm gaps (derived model, cool zone only)",
+                             k=[(50, .0298), (100, .0345), (200, .0452), (300, .0572), (400, .0711), (500, .0872)],
+                             limit_C=450, usd_per_L=0.09, basis="derived; price B20 ($0.445/m2 per sheet, one sheet per 5 mm); "
+                             "limit 450 C ASSUMED (Al melts 660 C; emissivity rises as the oxide thickens)"),
 }
 
 

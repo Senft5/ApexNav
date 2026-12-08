@@ -1,0 +1,39 @@
+{
+ "candidate": {
+  "name": "Milled attapulgite (calcined litter granules) pressed 450 kg/m3 + 15 % hematite",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "dry powder pressed in the cavity",
+  "processing": [
+   "ball-mill granules to <10 um",
+   "dry blend with red iron oxide",
+   "pack/press to 450 kg/m3"
+  ],
+  "unknowns": [
+   "whether calcined granules mill back to needles",
+   "identity of the litter mineral",
+   "solid conduction"
+  ],
+  "parents": [],
+  "material": {
+   "solids": {
+    "AT": 0.85,
+    "FE": 0.15
+   },
+   "bulk_density": 450,
+   "bond": "pressed"
+  }
+ },
+ "operator": "seed",
+ "hypothesis": "Attapulgite needles keep 60 m2/g to 750 C (A07). At 450 kg/m3 the hydraulic pore is ~130 nm (effective ~0.4 um): gas ~0.02. Expect ~0.07 if the needles really are dispersed; this would be the first non-silica body under 0.08. Cost ~$0.5/L.",
+ "forecast": {
+  "k816_mid": 0.07,
+  "k816_low": 0.052,
+  "k816_high": 0.1,
+  "cost_per_L": 0.55,
+  "expected_failure_mode": "granules do not mill to free needles: pores stay micron-size",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": []
+}

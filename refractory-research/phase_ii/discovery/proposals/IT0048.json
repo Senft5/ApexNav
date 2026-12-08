@@ -1,0 +1,42 @@
+{
+ "candidate": {
+  "name": "Loose DE + 40 % chromite (edge of validated loading)",
+  "lineage": "DE",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "chromite hot optics (proxy)",
+   "segregation"
+  ],
+  "parents": [
+   "DE-002-4f9c74"
+  ],
+  "material": {
+   "solids": {
+    "DE": 0.6,
+    "CHR": 0.4
+   },
+   "bulk_density": 240,
+   "bond": "loose"
+  }
+ },
+ "operator": "adjust_blend",
+ "hypothesis": "Rottmann's optimum for perlite was 40 % SiC. At 40 % chromite radiation should be ~0.008 but the denser fill adds contact: expect 0.086 [0.069-0.103], $0.44/L - little better than 30 %.",
+ "forecast": {
+  "k816_mid": 0.086,
+  "k816_low": 0.069,
+  "k816_high": 0.103,
+  "cost_per_L": 0.44,
+  "expected_failure_mode": "diminishing return",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (prompted by benchmark random-search result)",
+ "retrieved_lessons": [
+  "L012",
+  "L010"
+ ]
+}

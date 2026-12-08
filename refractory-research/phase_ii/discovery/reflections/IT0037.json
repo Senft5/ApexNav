@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "625 [487-756] W/m2 at 80 mm vs forecast 620. Conservative 102 mm, $38/m2: no better than DE as a wall, because the clay compact is 2.6x denser and DE is the better insulator below 500 C.",
+ "lessons": [
+  {
+   "text": "A single-layer attapulgite/chromite wall is not better than opacified DE (102 mm/$38 vs 109 mm/$34 per m2): its advantage is only at the hot face, where it is flatter in temperature and more refractory.",
+   "scope": "SYS",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "Use clay only as the hot layer."
+}

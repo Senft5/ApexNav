@@ -1,0 +1,13 @@
+{
+ "outcome": "partly",
+ "cause": "0.094 vs forecast 0.088: the engine reports the fines fill only part of the inter-frustule space, so grain-scale voids remain and conduction stays at 0.072. The merged body is better than either DE variant but worse than attapulgite alone (0.077): DE is a diluent here, not a helper.",
+ "lessons": [
+  {
+   "text": "Adding DE to a fine clay compact does not improve it: DE frustules keep their voids unless the fines exceed ~50 % of the mix. DE is useful as a cheap stand-alone fill (0.11 opacified), not as a component of the Knudsen body.",
+   "scope": "DE",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "Keep DE and clay as separate layers."
+}

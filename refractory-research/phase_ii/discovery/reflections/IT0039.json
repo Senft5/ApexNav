@@ -1,0 +1,13 @@
+{
+ "outcome": "refuted",
+ "cause": "514 W/m2 as forecast, but the batt hot side is 405 C against a 400 C limit, and per millimetre the batt is no better than DE. Nothing gained.",
+ "lessons": [
+  {
+   "text": "Low-density stone-wool batts outside a DE layer add thickness without lowering cost or flux and sit at their binder limit; not worth including.",
+   "scope": "SYS",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "closed"
+}

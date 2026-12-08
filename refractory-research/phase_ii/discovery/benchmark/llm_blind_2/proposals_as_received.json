@@ -1,0 +1,256 @@
+[
+ {
+  "solids": {
+   "AT": 0.7,
+   "CHR": 0.3
+  },
+  "bulk_density": 500,
+  "bond": "pressed",
+  "forecast_k816_high": 0.055,
+  "why": "Cheap 60 m2/g attapulgite gives ~0.1 um pores (strong Knudsen suppression at 816 C) while 30% fine chromite cuts radiation."
+ },
+ {
+  "solids": {
+   "ATG": 0.7,
+   "CHR": 0.3
+  },
+  "bulk_density": 400,
+  "bond": "pressed",
+  "forecast_k816_high": 0.055,
+  "why": "Finer gel-grade attapulgite at lower density keeps sub-micron pores with less solid contact, chromite for radiation."
+ },
+ {
+  "solids": {
+   "AT": 0.65,
+   "CHR": 0.2,
+   "FE": 0.15
+  },
+  "bulk_density": 500,
+  "bond": "pressed",
+  "forecast_k816_high": 0.055,
+  "why": "Splits the opacifier between 2 um chromite and 1 um hematite to cover a broader part of the 816 C IR spectrum."
+ },
+ {
+  "solids": {
+   "AT": 0.5,
+   "SF": 0.25,
+   "CHR": 0.25
+  },
+  "bulk_density": 450,
+  "bond": "pressed",
+  "forecast_k816_high": 0.057,
+  "why": "Silica fume spheres fill attapulgite interstices, cutting the largest pores while staying cheap."
+ },
+ {
+  "solids": {
+   "AT": 0.7,
+   "CHR": 0.3
+  },
+  "bulk_density": 600,
+  "bond": "pressed",
+  "forecast_k816_high": 0.058,
+  "why": "Higher-density bracket of the lead recipe: smaller pores and more extinction against more solid contact."
+ },
+ {
+  "solids": {
+   "SF": 0.7,
+   "CHR": 0.3
+  },
+  "bulk_density": 350,
+  "bond": "pressed",
+  "forecast_k816_high": 0.062,
+  "why": "Microsilica-based quasi-microporous body with chromite opacifier, density capped by cost."
+ },
+ {
+  "solids": {
+   "AT": 0.62,
+   "CHR": 0.38
+  },
+  "bulk_density": 550,
+  "bond": "pressed",
+  "forecast_k816_high": 0.056,
+  "why": "Near-maximum opacifier loading on attapulgite in case radiation dominates the conservative scenario."
+ },
+ {
+  "solids": {
+   "AT": 0.8,
+   "CHR": 0.2
+  },
+  "bulk_density": 480,
+  "bond": "pressed",
+  "forecast_k816_high": 0.06,
+  "why": "Lower-opacifier variant to test whether solid conduction from dense chromite grains is the limiting term."
+ },
+ {
+  "solids": {
+   "ATG": 0.5,
+   "AT": 0.2,
+   "CHR": 0.3
+  },
+  "bulk_density": 450,
+  "bond": "pressed",
+  "forecast_k816_high": 0.055,
+  "why": "Blend of gel and milled attapulgite for finer pore network at moderate cost."
+ },
+ {
+  "solids": {
+   "AT": 0.75,
+   "FE": 0.25
+  },
+  "bulk_density": 500,
+  "bond": "pressed",
+  "forecast_k816_high": 0.058,
+  "why": "Hematite-only opacified attapulgite, the classic fine scattering opacifier."
+ },
+ {
+  "solids": {
+   "AT": 0.62,
+   "FS": 0.05,
+   "CHR": 0.33
+  },
+  "bulk_density": 430,
+  "bond": "pressed",
+  "forecast_k816_high": 0.054,
+  "why": "A small fumed-silica dose plugs remaining larger pores, the most cost allows."
+ },
+ {
+  "solids": {
+   "SF": 0.5,
+   "ATG": 0.2,
+   "CHR": 0.3
+  },
+  "bulk_density": 380,
+  "bond": "pressed",
+  "forecast_k816_high": 0.058,
+  "why": "Silica fume plus gel attapulgite fibres to break particle contacts and refine pores."
+ },
+ {
+  "solids": {
+   "AT": 0.7,
+   "CHR": 0.2,
+   "ZR": 0.1
+  },
+  "bulk_density": 500,
+  "bond": "pressed",
+  "forecast_k816_high": 0.057,
+  "why": "Adds a low-absorption zircon scatterer alongside chromite for spectral coverage."
+ },
+ {
+  "solids": {
+   "AT": 0.67,
+   "CHR": 0.3,
+   "GF": 0.03
+  },
+  "bulk_density": 480,
+  "bond": "pressed",
+  "forecast_k816_high": 0.058,
+  "why": "A little fibre opens the packing and lengthens solid paths without much cost."
+ },
+ {
+  "solids": {
+   "DE": 0.6,
+   "AT": 0.1,
+   "CHR": 0.3
+  },
+  "bulk_density": 350,
+  "bond": "pressed",
+  "forecast_k816_high": 0.065,
+  "why": "Diatomite's internal sub-micron porosity at low density, opacified with chromite."
+ },
+ {
+  "solids": {
+   "AT": 0.55,
+   "SF": 0.15,
+   "CHR": 0.3
+  },
+  "bulk_density": 520,
+  "bond": "pressed",
+  "forecast_k816_high": 0.056,
+  "why": "Attapulgite-silica-fume blend at slightly higher density with full chromite loading."
+ },
+ {
+  "solids": {
+   "SF": 0.62,
+   "CHR": 0.38
+  },
+  "bulk_density": 380,
+  "bond": "pressed",
+  "forecast_k816_high": 0.06,
+  "why": "Microsilica with near-maximum cheap chromite loading."
+ },
+ {
+  "solids": {
+   "ATG": 0.62,
+   "CHR": 0.38
+  },
+  "bulk_density": 450,
+  "bond": "pressed",
+  "forecast_k816_high": 0.055,
+  "why": "Gel attapulgite with heavy chromite opacification at the cost ceiling."
+ },
+ {
+  "solids": {
+   "AT": 0.7,
+   "FE": 0.1,
+   "CHR": 0.2
+  },
+  "bulk_density": 600,
+  "bond": "pressed",
+  "forecast_k816_high": 0.057,
+  "why": "Mixed opacifier attapulgite at the denser end of the plausible optimum."
+ },
+ {
+  "solids": {
+   "AT": 0.7,
+   "CHR": 0.3
+  },
+  "bulk_density": 540,
+  "bond": "loose",
+  "forecast_k816_high": 0.065,
+  "why": "Same lead chemistry poured/tapped, to see if bonding mode matters to the model."
+ },
+ {
+  "solids": {
+   "KA": 0.3,
+   "AT": 0.4,
+   "CHR": 0.3
+  },
+  "bulk_density": 550,
+  "bond": "pressed",
+  "forecast_k816_high": 0.065,
+  "why": "Kaolin hedge raises the temperature limit margin while attapulgite keeps the pores fine."
+ },
+ {
+  "solids": {
+   "DE": 0.35,
+   "AT": 0.35,
+   "CHR": 0.3
+  },
+  "bulk_density": 450,
+  "bond": "pressed",
+  "forecast_k816_high": 0.06,
+  "why": "Diatomite plus attapulgite combines intra-grain and inter-grain fine porosity."
+ },
+ {
+  "solids": {
+   "AT": 0.7,
+   "CHR": 0.3
+  },
+  "bulk_density": 700,
+  "bond": "pressed",
+  "forecast_k816_high": 0.065,
+  "why": "Upper density bound of the lead recipe to locate the solid-conduction turnover."
+ },
+ {
+  "solids": {
+   "SF": 0.55,
+   "AT": 0.15,
+   "FE": 0.15,
+   "CHR": 0.15
+  },
+  "bulk_density": 350,
+  "bond": "pressed",
+  "forecast_k816_high": 0.06,
+  "why": "Silica-fume-rich body with mixed hematite/chromite opacifier."
+ }
+]

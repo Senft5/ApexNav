@@ -1,0 +1,36 @@
+{
+ "candidate": {
+  "name": "Loose coarse perlite 128 (reference)",
+  "lineage": "REF",
+  "category": "dry_body",
+  "form": "loose fill",
+  "processing": [
+   "pour dry into the cavity"
+  ],
+  "unknowns": [],
+  "parents": [],
+  "material": {
+   "solids": {
+    "PL": 1.0
+   },
+   "bulk_density": 128,
+   "bond": "loose",
+   "macro": {
+    "void_frac": 0.4,
+    "grain_d_um": 400
+   }
+  }
+ },
+ "operator": "seed",
+ "hypothesis": "Reference. Coarse perlite is radiation-dominated; the model should return the vendor-chart value (0.264).",
+ "forecast": {
+  "k816_mid": 0.27,
+  "k816_low": 0.24,
+  "k816_high": 0.31,
+  "cost_per_L": 0.19,
+  "expected_failure_mode": "radiation through 0.2-1 mm grains",
+  "confidence": "high"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": []
+}

@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "505 [399-612] W/m2 at 100 mm vs forecast 500; conservative 102 mm, $34/m2, interface 555 C. The graded wall equals the best single layer on thickness and cost and takes DE out of the hottest 260 C, where its sintering margin was thin.",
+ "lessons": [
+  {
+   "text": "Graded wall (40 mm attapulgite/chromite hot, 60 mm opacified DE cold) gives 505 W/m2 at 100 mm for $33/m2 with the DE below 560 C. Grading buys durability margin, not flux.",
+   "scope": "SYS",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "none"
+}

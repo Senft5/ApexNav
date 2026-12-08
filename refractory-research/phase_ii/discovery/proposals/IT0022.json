@@ -1,0 +1,42 @@
+{
+ "candidate": {
+  "name": "Attapulgite 90 / chromite 10, pressed 600 kg/m3",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "dry-pressed powder",
+  "processing": [
+   "mill",
+   "blend",
+   "press hard"
+  ],
+  "unknowns": [
+   "contact conduction of a 25 vol% needle compact"
+  ],
+  "parents": [
+   "CLAY-004-e35c52"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.9,
+    "CHR": 0.1
+   },
+   "bulk_density": 600,
+   "bond": "pressed"
+  }
+ },
+ "operator": "change_density",
+ "hypothesis": "L013: test whether more compaction helps. Pores shrink (~0.4 -> ~0.27 um) so gas falls ~0.006, but the solid fraction rises from 18 to 24 vol% and contact conduction grows ~x1.7. I expect a wash: ~0.078, at $0.49/L. If so, 450 kg/m3 (near loose) is the right density and no press is needed.",
+ "forecast": {
+  "k816_mid": 0.078,
+  "k816_low": 0.055,
+  "k816_high": 0.104,
+  "cost_per_L": 0.49,
+  "expected_failure_mode": "solid conduction",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L005",
+  "L013"
+ ]
+}

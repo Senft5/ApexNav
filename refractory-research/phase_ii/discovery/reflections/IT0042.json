@@ -1,0 +1,13 @@
+{
+ "outcome": "partly",
+ "cause": "430 [336-524] W/m2 vs forecast 450 - the best flux of the batch (conservative 87 mm, $36/m2). But the interface is 654 C, not the 560 C I forecast, only 46 C under the 700 C exclusion from L007 and above the 600 C I would trust for a dehydrating C-S-H. I under-estimated how little temperature a 30 mm clay layer drops when the layer behind it is the better insulator.",
+ "lessons": [
+  {
+   "text": "A better insulator behind a hot-face layer raises the interface temperature: 30 mm of clay in front of C-S-H floc leaves the interface at 654 C. A temperature-limited cool-zone material needs a hot layer sized on the interface temperature, not on flux.",
+   "scope": "SYS",
+   "confidence": "high",
+   "supersedes": []
+  }
+ ],
+ "next": "Resize: thicker clay hot layer so the C-S-H interface is below 550 C."
+}

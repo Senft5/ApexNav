@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.074 [0.053-0.102] vs forecast 0.076: a light-when-loose clay pressed to 2x removes agglomerate voids, worth ~0.01 over the litter-grade powder. Price and loose density are assumptions (flagged).",
+ "lessons": [
+  {
+   "text": "Gel-grade attapulgite at 2x loose density (500 kg/m3) models at 0.074 [0.053-0.102]; the gain over milled litter clay is ~0.01 and depends on an assumed loose density of 250 kg/m3 and an assumed price.",
+   "scope": "CLAY",
+   "confidence": "low",
+   "supersedes": []
+  }
+ ],
+ "next": "none"
+}

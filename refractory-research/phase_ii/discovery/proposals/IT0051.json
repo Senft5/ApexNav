@@ -1,0 +1,59 @@
+{
+ "candidate": {
+  "name": "Graded: 40 mm attapulgite/30 % chromite hot + 60 mm DE/30 % chromite",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "pour clay mix against the liner behind a thin separator",
+   "pour DE mix outside"
+  ],
+  "unknowns": [
+   "layer mixing",
+   "chromite optics (proxy)"
+  ],
+  "parents": [
+   "SYS-005-c6f589",
+   "CLAY-012-acabf1",
+   "DE-005-62f00e"
+  ],
+  "layers": [
+   {
+    "name": "AT+30CHR",
+    "thickness_mm": 40,
+    "material": {
+     "solids": {
+      "AT": 0.7,
+      "CHR": 0.3
+     },
+     "bulk_density": 500,
+     "bond": "loose"
+    }
+   },
+   {
+    "name": "DE+30CHR",
+    "thickness_mm": 60,
+    "material": {
+     "solids": {
+      "DE": 0.7,
+      "CHR": 0.3
+     },
+     "bulk_density": 210,
+     "bond": "loose"
+    }
+   }
+  ]
+ },
+ "operator": "adjust_blend",
+ "hypothesis": "SYS-005 with the 30 % chromite fills. Both layers are ~10-15 % better at the hot end, less at the cool end where radiation matters little: expect ~460 W/m2 at 100 mm (was 505), ~$46/m2.",
+ "forecast": {
+  "q_W_m2": 460,
+  "usd_per_m2": 46,
+  "expected_failure_mode": "cost rises faster than flux falls",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L031"
+ ]
+}

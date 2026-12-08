@@ -1,0 +1,45 @@
+{
+ "candidate": {
+  "name": "Fine perlite 45 / attapulgite 40 / chromite 15, packed 330 kg/m3",
+  "lineage": "RAD",
+  "category": "dry_body",
+  "form": "packed dry blend",
+  "processing": [
+   "mill attapulgite",
+   "blend",
+   "pack"
+  ],
+  "unknowns": [
+   "fill of inter-grain voids"
+  ],
+  "parents": [
+   "RAD-001-2f04d6",
+   "CLAY-002-87e48d"
+  ],
+  "material": {
+   "solids": {
+    "PF": 0.45,
+    "AT": 0.4,
+    "CHR": 0.15
+   },
+   "bulk_density": 330,
+   "bond": "pressed"
+  }
+ },
+ "operator": "merge_mechanisms",
+ "hypothesis": "L009: give the perlite voids a sub-micron filler. Perlite grains themselves still hold 100-um closed cells with continuum air, so the composite is bounded by the grains (k ~0.09). Expect ~0.105 at $0.45/L: better than opacified perlite, worse than pure attapulgite.",
+ "forecast": {
+  "k816_mid": 0.105,
+  "k816_low": 0.085,
+  "k816_high": 0.13,
+  "cost_per_L": 0.45,
+  "expected_failure_mode": "perlite grains are the conductive phase",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L001",
+  "L006",
+  "L009"
+ ]
+}

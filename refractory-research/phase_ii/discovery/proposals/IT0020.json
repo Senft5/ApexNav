@@ -1,0 +1,47 @@
+{
+ "candidate": {
+  "name": "Cheaper T1: 45 SF / 25 FS / 15 hematite / 10 chromite / 3 fibre / 2 lime, 400 kg/m3",
+  "lineage": "FS",
+  "category": "bonded_body",
+  "form": "dry-pressed tile, humid-cured",
+  "processing": [
+   "dry blend",
+   "press",
+   "humid cure 24 h"
+  ],
+  "unknowns": [
+   "fume necks above 650 C",
+   "chromite + lime at 816 C: hexavalent chromium risk"
+  ],
+  "parents": [
+   "REF-003-64a1c5"
+  ],
+  "material": {
+   "solids": {
+    "SF": 0.45,
+    "FS": 0.25,
+    "FE": 0.15,
+    "CHR": 0.1,
+    "GF": 0.03,
+    "HL": 0.02
+   },
+   "bulk_density": 400,
+   "bond": "pressed"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "Replace $9/kg zircon with hematite + chromite. I expect about the same k (0.055) at ~$3.1/L - and I expect the engine to veto chromite with lime.",
+ "forecast": {
+  "k816_mid": 0.055,
+  "k816_low": 0.04,
+  "k816_high": 0.095,
+  "cost_per_L": 3.1,
+  "expected_failure_mode": "veto: chromite with lime; fume necks",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L002",
+  "L005"
+ ]
+}

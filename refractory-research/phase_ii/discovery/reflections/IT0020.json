@@ -1,0 +1,13 @@
+{
+ "outcome": "refuted",
+ "cause": "Thermally 0.047 [0.032-0.084] (better than forecast 0.055) but vetoed as predicted: chromite + lime in hot air can form hexavalent chromium. The cheap-opacifier swap is only allowed in lime-free, alkali-free bodies.",
+ "lessons": [
+  {
+   "text": "Chromite is only admissible in lime-free and alkali-free bodies (dry-pressed, no hydrated lime, no sodium silicate). Bodies that need lime must use hematite/zircon/rutile.",
+   "scope": "global",
+   "confidence": "high",
+   "supersedes": []
+  }
+ ],
+ "next": "Lime-free variant."
+}

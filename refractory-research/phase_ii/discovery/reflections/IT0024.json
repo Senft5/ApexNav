@@ -1,0 +1,13 @@
+{
+ "outcome": "refuted",
+ "cause": "Forecast 0.115; model 1.1 said 0.079, model 1.4 says 0.093. My forecast was too pessimistic about solid conduction and the first model too optimistic about pores. Dense cheap clay is mediocre (0.093 at $0.59/L), dominated by attapulgite.",
+ "lessons": [
+  {
+   "text": "When the surrogate beats the forecast by a wide margin, check the surrogate first: the bentonite surprise exposed the missing agglomerate-void physics.",
+   "scope": "global",
+   "confidence": "high",
+   "supersedes": []
+  }
+ ],
+ "next": "none"
+}

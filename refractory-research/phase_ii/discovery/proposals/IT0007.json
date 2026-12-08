@@ -1,0 +1,38 @@
+{
+ "candidate": {
+  "name": "Loose fine perlite 180 (filter-aid grade)",
+  "lineage": "RAD",
+  "category": "dry_body",
+  "form": "loose fill",
+  "processing": [
+   "pour dry"
+  ],
+  "unknowns": [
+   "grade/particle size at retail"
+  ],
+  "parents": [],
+  "material": {
+   "solids": {
+    "PF": 1.0
+   },
+   "bulk_density": 180,
+   "bond": "loose",
+   "macro": {
+    "void_frac": 0.4,
+    "grain_d_um": 100
+   }
+  }
+ },
+ "operator": "seed",
+ "hypothesis": "Seed of the radiation lineage. Rottmann's model gives 0.153 at 816 C; my evaluator ran 22 % above that in validation.",
+ "forecast": {
+  "k816_mid": 0.185,
+  "k816_low": 0.15,
+  "k816_high": 0.22,
+  "cost_per_L": 0.32,
+  "expected_failure_mode": "radiation 0.085 + coupled gas 0.10",
+  "confidence": "high"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": []
+}

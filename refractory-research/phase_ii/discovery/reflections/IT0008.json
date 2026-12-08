@@ -1,0 +1,13 @@
+{
+ "outcome": "refuted",
+ "cause": "Thermally 0.084 as forecast (0.090), but vetoed: C-S-H(I) shrinks >11 % linear between 715 and 815 C (E05) and is above its 700 C limit. The hypothesis 'non-autoclaved C-S-H as an 816 C matrix' is rejected; it survives only as a cool-zone (<700 C) material.",
+ "lessons": [
+  {
+   "text": "Non-autoclaved lime-silica (C-S-H) bodies are excluded from any layer above 700 C: >11 % linear shrinkage at 715-815 C (E05, measured). Thermal model result (0.084 at 150 kg/m3 with 30 % hematite) is only relevant below 700 C.",
+   "scope": "CSH",
+   "confidence": "high",
+   "supersedes": []
+  }
+ ],
+ "next": "Evaluate C-S-H as a mid-zone layer in a wall, at its own mean temperature."
+}

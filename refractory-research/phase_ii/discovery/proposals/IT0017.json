@@ -1,0 +1,42 @@
+{
+ "candidate": {
+  "name": "Fine perlite 75 / chromite 25, loose 240 kg/m3",
+  "lineage": "RAD",
+  "category": "dry_body",
+  "form": "loose fill",
+  "processing": [
+   "dry blend",
+   "pour"
+  ],
+  "unknowns": [
+   "segregation of dense chromite from light perlite",
+   "chromite optics"
+  ],
+  "parents": [
+   "RAD-001-2f04d6"
+  ],
+  "material": {
+   "solids": {
+    "PF": 0.75,
+    "CHR": 0.25
+   },
+   "bulk_density": 240,
+   "bond": "loose"
+  }
+ },
+ "operator": "add_precursor",
+ "hypothesis": "L001: perlite's conduction (~0.10) cannot be opacified away; radiation 0.085 can. Rottmann measured the SiC version (0.117 by his model). Expect ~0.135 with chromite at 1/6 the price of SiC.",
+ "forecast": {
+  "k816_mid": 0.135,
+  "k816_low": 0.11,
+  "k816_high": 0.16,
+  "cost_per_L": 0.45,
+  "expected_failure_mode": "conduction floor; segregation",
+  "confidence": "high"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L001",
+  "L009"
+ ]
+}

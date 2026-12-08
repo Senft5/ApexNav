@@ -16,7 +16,7 @@ from . import material as M
 
 ROOT = Path(__file__).resolve().parents[1]
 C = 273.15
-PERL = dict(bond="loose", macro=dict(void_frac=0.4, grain_d_um=400))
+PERL = dict(bond="loose")
 CASES = [
     # family, role, label, material, [(T_C, k)], source
     ("nano_aggregate", "cal", "Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)",
@@ -35,6 +35,14 @@ CASES = [
     ("nano_aggregate", "test", "Jo 2016 s5 96/2/2",
      dict(solids={"FS": .96, "SC": .02, "GF": .02}, bulk_density=350, bet_override={"FS": 312},
           optics_override={"SC": "mie:SiC_crystal:4.4"}), [(400, .054), (600, .092)], "PhI D01 measured"),
+    ("nano_granulate", "test", "Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/30 ZR/5 fibre ASSUMED)",
+     dict(solids={"FS": .65, "ZR": .30, "GF": .05}, bulk_density=240, macro=dict(void_frac=0.4, grain_d_um=1000)),
+     [(200, .026), (400, .036), (600, .049), (800, .064)], "PhI A01 vendor"),
+    ("dry_soil_RT", "test", "Dry mineral soil 850 kg/m3, Johansen 1975 correlation (kaolin parameters, 20 um pores)",
+     dict(solids={"KA": 1.0}, bulk_density=850, pore=dict(d_nm=20000, basis="measured")), [(27, .095)],
+     "Johansen 1975 as quoted in SGEM 2020 (secondary); +-20 %"),
+    ("dry_soil_RT", "test", "Dry mineral soil 1300 kg/m3, Johansen",
+     dict(solids={"KA": 1.0}, bulk_density=1300, pore=dict(d_nm=20000, basis="measured")), [(27, .164)], "as above"),
     ("fume_bimodal", "test", "E44 Ex5 21 FS/63 SF/16 ZR 1um, 580",
      dict(solids={"FS": .21, "SF": .63, "ZR": .16}, bulk_density=580, optics_override={"ZR": "mie:zircon_assumed:1.0"}),
      [(30, .0275), (800, .0851)], "PhI E44 patent"),

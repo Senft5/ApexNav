@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "name": "Attapulgite 45 / gel attapulgite 25 / chromite 30, loose",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "mill",
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "gel-grade price and loose density are assumed",
+   "chromite optics (proxy)"
+  ],
+  "parents": [
+   "CLAY-010-830762"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.45,
+    "ATG": 0.25,
+    "CHR": 0.3
+   },
+   "bulk_density": 400,
+   "bond": "loose"
+  }
+ },
+ "operator": "merge_mechanisms",
+ "hypothesis": "The best random-search point (AT42/ATG25/CHR28/ZR5 at 394 kg/m3, 0.072 [..0.088]) without the zircon. Expect 0.072 [0.057-0.089] at ~$0.70/L. Its density is 0.9 x the assumed loose density, so the result leans on assumed loose densities.",
+ "forecast": {
+  "k816_mid": 0.072,
+  "k816_low": 0.057,
+  "k816_high": 0.089,
+  "cost_per_L": 0.7,
+  "expected_failure_mode": "assumed loose density of gel-grade clay",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (prompted by benchmark random-search result)",
+ "retrieved_lessons": [
+  "L012",
+  "L023"
+ ]
+}

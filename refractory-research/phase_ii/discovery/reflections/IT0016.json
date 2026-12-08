@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.064 [0.045-0.088] at $1.74/L vs forecast 0.063/$1.7. 15 % fumed silica is worth -0.013 W/mK and +$1.4/L: $105 per litre per W/mK - a poor trade against simply using a thicker layer of the plain clay body.",
+ "lessons": [
+  {
+   "text": "Fumed silica added to a clay compact buys ~0.001 W/mK per 1 wt% at ~$0.09/L per 1 wt%: use it only where thickness is constrained.",
+   "scope": "CLAY",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "Find the dose where the conservative case reaches 0.08."
+}

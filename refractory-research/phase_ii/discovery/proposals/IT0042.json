@@ -1,0 +1,59 @@
+{
+ "candidate": {
+  "name": "30 mm attapulgite/chromite hot + 70 mm C-S-H floc (cool zone)",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "pack clay",
+   "pack dried C-S-H floc powder behind"
+  ],
+  "unknowns": [
+   "C-S-H floc drying shrinkage"
+  ],
+  "parents": [
+   "CLAY-004-e35c52",
+   "CSH-001-d24c47"
+  ],
+  "layers": [
+   {
+    "name": "AT+chromite",
+    "thickness_mm": 30,
+    "material": {
+     "solids": {
+      "AT": 0.9,
+      "CHR": 0.1
+     },
+     "bulk_density": 450,
+     "bond": "pressed"
+    }
+   },
+   {
+    "name": "C-S-H + hematite",
+    "thickness_mm": 70,
+    "material": {
+     "solids": {
+      "CSI": 0.7,
+      "FE": 0.3
+     },
+     "bulk_density": 150,
+     "bond": "pressed",
+     "service_C": 600
+    }
+   }
+  ]
+ },
+ "operator": "localise_function",
+ "hypothesis": "L007 confines C-S-H below 700 C. 30 mm of clay drops only ~250 K, so I expect the interface near 560 C - inside the limit - and ~450 W/m2 at 100 mm for ~$42/m2.",
+ "forecast": {
+  "q_W_m2": 450,
+  "usd_per_m2": 42,
+  "expected_failure_mode": "interface temperature margin",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L007",
+  "L020"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.135 exactly as forecast. Conduction 0.106 is now 78 % of the total: opacified perlite is finished as a route below ~0.13.",
+ "lessons": [
+  {
+   "text": "Opacified fine perlite bottoms out at ~0.13 at 816 C in air (conduction 0.10): supersedes any hope of 0.10 from the radiation lineage in air.",
+   "scope": "RAD",
+   "confidence": "high",
+   "supersedes": []
+  }
+ ],
+ "next": "Only non-air variants remain interesting."
+}

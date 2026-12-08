@@ -1,0 +1,13 @@
+{
+ "outcome": "partly",
+ "cause": "Model 1.4 gives 0.157 for coarse perlite against the vendor chart 0.264 (Rottmann's measured extinction implies ~0.19). The new radiation treatment fits granulated microporous silica and fine perlite but under-predicts the coarse-perlite chart by 27-50 %. Coarse perlite is therefore represented by its vendor table in all wall calculations, not by the model.",
+ "lessons": [
+  {
+   "text": "Coarse (mm) grain beds are under-predicted by model 1.4 (perlite chart -27 to -50 %): use vendor tables for coarse perlite and treat model values for mm-size grains as optimistic.",
+   "scope": "global",
+   "confidence": "high",
+   "supersedes": []
+  }
+ ],
+ "next": "none"
+}

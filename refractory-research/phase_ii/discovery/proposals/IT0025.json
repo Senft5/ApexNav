@@ -1,0 +1,46 @@
+{
+ "candidate": {
+  "name": "Fumed silica 30 / attapulgite 55 / hematite 12 / fibre 3, pressed 380 kg/m3",
+  "lineage": "FS",
+  "category": "bonded_body",
+  "form": "dry-pressed tile",
+  "processing": [
+   "mill",
+   "blend",
+   "press"
+  ],
+  "unknowns": [
+   "dispersion",
+   "attapulgite amorphisation at 750 C"
+  ],
+  "parents": [
+   "FS-002-3ef8f2"
+  ],
+  "material": {
+   "solids": {
+    "FS": 0.3,
+    "AT": 0.55,
+    "FE": 0.12,
+    "GF": 0.03
+   },
+   "bulk_density": 380,
+   "bond": "pressed"
+  }
+ },
+ "operator": "adjust_blend",
+ "hypothesis": "L018: FS-002's conservative case was 0.083. 10 % more fumed silica should move centre to ~0.054 and the conservative case to ~0.076: the first candidate that passes 0.08 conservatively without silica fume, at ~$3.1/L.",
+ "forecast": {
+  "k816_mid": 0.054,
+  "k816_low": 0.039,
+  "k816_high": 0.076,
+  "cost_per_L": 3.1,
+  "expected_failure_mode": "cost; milling",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L002",
+  "L014",
+  "L018"
+ ]
+}

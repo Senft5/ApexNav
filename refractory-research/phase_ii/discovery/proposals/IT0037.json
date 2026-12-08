@@ -1,0 +1,46 @@
+{
+ "candidate": {
+  "name": "Attapulgite/chromite compact, single layer 80 mm",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "mill",
+   "blend",
+   "pack"
+  ],
+  "unknowns": [
+   "milling",
+   "contact conduction"
+  ],
+  "parents": [
+   "CLAY-004-e35c52"
+  ],
+  "layers": [
+   {
+    "name": "AT+chromite",
+    "thickness_mm": 80,
+    "material": {
+     "solids": {
+      "AT": 0.9,
+      "CHR": 0.1
+     },
+     "bulk_density": 450,
+     "bond": "pressed"
+    }
+   }
+  ]
+ },
+ "operator": "change_architecture",
+ "hypothesis": "The clay body is flatter in T (0.064 at 400 C, 0.084 at 816 C). Expect ~620 W/m2 at 80 mm for ~$30/m2.",
+ "forecast": {
+  "q_W_m2": 620,
+  "usd_per_m2": 30,
+  "expected_failure_mode": "unmeasured body",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L020"
+ ]
+}

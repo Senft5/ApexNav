@@ -10,8 +10,10 @@
 * contact: k_s(T) * C * f_s^n * bond_factor  (family parameters C, n).
 * two-level structure (granules / porous grains / loose fill): level-1 body inside the
   grain, level-2 ZBS bed of grains with macro-voids of size ~ grain size.
-* radiation: Rosseland diffusion with a spectral sum of per-precursor extinction, saturated
-  at the geometric limit when grains are optically thick, plus transparent-gap limit.
+* radiation: Rosseland diffusion with a spectral sum of per-precursor extinction when grains
+  are optically thin (photons cross many grains); when grains are optically thick the voids
+  between them are radiative shorts (conductance 4 sigma T^3 d) in an effective medium with
+  the grains.  The two pictures are blended by the optical thickness of one grain.
 
 Every assumption that is not anchored on a measurement of the same family raises an
 out-of-domain flag; flags are returned with the numbers and are part of the result.
@@ -64,6 +66,14 @@ ZBS_CONTACT = {"loose": 0.0, "pressed": 0.005, "bonded": 0.03, "cast": 0.06, "si
 SCEN = {  # scenario -> (opacifier efficiency, pore-factor multiplier, bond index, accommodation)
     "low": (1.0, 0.7, 0, 0.8), "mid": (0.75, 1.0, 1, 1.0), "high": (0.4, 1.6, 2, 1.0),
 }
+# Agglomerate voids in fine cohesive powders (model 1.3).  A fine powder at its loose density is a
+# packing of agglomerates with ~40 % inter-agglomerate voids; pressing removes them.  The voids are
+# taken to vanish at a compaction ratio rho/rho_loose = R_C (low, mid, high).  ASSUMED: commercial
+# fumed-silica boards sit at 4-6 x loose density, pressed fume (E44) at ~3 x; no direct porosimetry
+# was opened for clay powders.  Agglomerate size 30 um ASSUMED (10-100 um typical of air-floated clay).
+AGGL_VOID0 = 0.40
+AGGL_RC = {"low": 1.5, "mid": 2.0, "high": 3.0}
+AGGL_D_UM = 30.0
 # Fired penalty for silica-fume-dominated bodies (branch H re-read of US 6,921,506 / Phase I E03):
 # 30 min at 700 C added +0.020 to +0.031 W/mK at 200-400 C to all-fume discs.  Applied additively
 # (low, mid, high) when silica fume is >= 90 % of the silica and the body is used above 650 C; a
@@ -123,8 +133,8 @@ def validate_material(m: dict):
     if m.get("gas", "air") not in gases.GASES:
         raise ValueError("gas must be air or argon")
     mac = m.get("macro")
-    if mac and not (0 < mac.get("void_frac", 0) < 0.9 and mac.get("grain_d_um", 0) > 0):
-        raise ValueError("macro needs void_frac in (0,0.9) and grain_d_um > 0")
+    if mac and not (mac.get("grain_d_um", 0) > 0 and 0 <= mac.get("void_frac", 0.4) < 0.9):
+        raise ValueError("macro needs grain_d_um > 0 (and void_frac in [0,0.9) for granulated fine bodies)")
 
 
 def k_solid(pid_fracs: dict, T):
@@ -153,8 +163,58 @@ def e_rosseland(m: dict, T, efficiency=0.75):
     return float(e)
 
 
+GRAIN_FAMILIES = ("porous_grain", "expanded_grain")
+FIBRE_FRAME_MIN = 0.10   # mass fraction of fibre above which the body is a fibre framework
+OPACIFIER_MAX_VALIDATED = 0.40  # largest opacifier mass fraction in the validation set (Rottmann SiC, fumed boards)
+
+
+def _level1(sol, rho_app, T, gas, press, alpha, pore_mult, bond, bidx, m, flags):
+    """Conduction of a single-texture body of solids `sol` at apparent density rho_app."""
+    p = precursors()
+    tot = sum(sol.values())
+    sol = {i: w / tot for i, w in sol.items()}
+    rho_s = 1.0 / sum(w / p[i]["rho_true"] for i, w in sol.items())
+    if rho_app >= rho_s:
+        raise ValueError("apparent density exceeds true density")
+    phi = 1.0 - rho_app / rho_s
+    bov = m.get("bet_override") or {}
+    area = {i: w * float(bov.get(i, p[i]["bet_transport_m2_g"])) * 1e3 for i, w in sol.items()}
+    S = sum(area.values())
+    fam = {k: sum(w * FAMILY[p[i]["family"]][k] for i, w in sol.items()) for k in ("C", "n", "shape")}
+    cD = sum(a * FAMILY[p[i]["family"]]["cD"] for i, a in area.items()) / S
+    ks = k_solid(sol, T)
+    pore = m.get("pore") or {}
+    if pore.get("d_nm"):
+        D = pore["d_nm"] * 1e-9 * (pore_mult if pore.get("basis", "assumed") != "measured" else 1.0)
+        if not any("pore size supplied" in f for f in flags):
+            flags.append("pore size supplied, not derived (" + pore.get("basis", "assumed") + ")")
+    else:
+        D = cD * pore_mult * 4.0 * (1.0 / rho_app - 1.0 / rho_s) / S
+    kg = float(gases.k_pore(gas, T, D, press, alpha))
+    fs = 1.0 - phi
+    k_contact = ks * fs * (fam["C"] * fs ** (fam["n"] - 1.0) + BOND[bond][bidx])
+    lo, hi = structure.hs_bounds(ks, kg, phi)
+    k_cpl = max(structure.zbs(kg, ks, phi, fam["shape"]), lo) if phi > 0.02 else ks
+    return dict(k=min(k_contact + k_cpl, hi), contact=k_contact, D=D, kg=kg, ks=ks, phi=phi)
+
+
+def _emt3(ks, vs):
+    """Symmetric effective-medium conductivity of several phases (volume fractions vs)."""
+    from scipy.optimize import brentq
+    f = lambda k: sum(v * (ki - k) / (ki + 2 * k) for ki, v in zip(ks, vs))
+    return brentq(f, min(ks) * 0.999, max(ks) * 1.001)
+
+
 def evaluate(m: dict, T, scenario="mid"):
-    """Return dict(solid, gas, rad, total, porosity, D_eff_nm, e, flags) at temperature T (K)."""
+    """Return dict(contact, conduction, rad, total, porosity, D1_nm, e, flags) at temperature T (K).
+
+    Structure is derived from the ingredients, not asserted by the proposer:
+      * fines only                         -> one texture (optional declared granulation: m["macro"])
+      * grains only (perlite, DE, ...)     -> porous grains + inter-grain voids from the bulk density
+      * grains + fines                     -> grains, fines at no less than ~their loose density, and
+                                              whatever inter-grain volume the fines cannot fill stays
+                                              as open voids of grain scale (three-phase effective medium)
+    """
     validate_material(m)
     p = precursors()
     eff, pore_mult, bidx, alpha = SCEN[scenario]
@@ -162,60 +222,138 @@ def evaluate(m: dict, T, scenario="mid"):
     rho = float(m["bulk_density"])
     gas = m.get("gas", "air")
     press = float(m.get("pressure_Pa", 101325.0))
+    bond = m.get("bond", "pressed")
     flags = []
     rho_s = 1.0 / sum(w / p[i]["rho_true"] for i, w in sol.items())
     if rho >= rho_s:
         raise ValueError("bulk density exceeds true density")
     phi_tot = 1.0 - rho / rho_s
+    G = {i: w for i, w in sol.items() if p[i]["family"] in GRAIN_FAMILIES and w > 0}
+    F = {i: w for i, w in sol.items() if i not in G and w > 0}
+    wG, wF = sum(G.values()), sum(F.values())
     mac = m.get("macro")
-    phi2 = mac["void_frac"] if mac else 0.0
-    rho_grain = rho / (1.0 - phi2)
-    if rho_grain >= rho_s:
-        raise ValueError("macro void fraction inconsistent with bulk density")
-    phi1 = 1.0 - rho_grain / rho_s
-    # family parameters, mass-weighted for contact, surface-weighted for the pore factor
-    bov = m.get("bet_override") or {}
-    area = {i: w * float(bov.get(i, p[i]["bet_transport_m2_g"])) * 1e3 for i, w in sol.items()}
-    S = sum(area.values())  # m2 per kg of solids
-    fam = {k: sum(w * FAMILY[p[i]["family"]][k] for i, w in sol.items()) for k in ("C", "n", "shape")}
-    cD = sum(a * FAMILY[p[i]["family"]]["cD"] for i, a in area.items()) / S
-    ks = k_solid(sol, T)
-    # level 1 pore size
-    pore = m.get("pore") or {}
-    if pore.get("d_nm"):
-        D1 = pore["d_nm"] * 1e-9 * (pore_mult if pore.get("basis", "assumed") != "measured" else 1.0)
-        flags.append("pore size supplied, not derived (" + pore.get("basis", "assumed") + ")")
-    else:
-        D1 = cD * pore_mult * 4.0 * (1.0 / rho_grain - 1.0 / rho_s) / S
-    kg1 = float(gases.k_pore(gas, T, D1, press, alpha))
-    bond = m.get("bond", "pressed")
-    fs1 = 1.0 - phi1
-    k_contact = ks * fs1 * (fam["C"] * fs1 ** (fam["n"] - 1.0) + BOND[bond][bidx])
-    if phi1 > 0.02:
-        k_cpl = max(structure.zbs(kg1, ks, phi1, fam["shape"]), structure.hs_bounds(ks, kg1, phi1)[0])
-    else:
-        k_cpl = ks
-    k1 = min(k_contact + k_cpl, structure.hs_bounds(ks, kg1, phi1)[1])
-    k_cond, D2 = k1, None
-    if mac:
-        d_g = mac["grain_d_um"] * 1e-6
-        D2 = mac.get("void_d_um", 0.4 * mac["grain_d_um"] * phi2 / max(1 - phi2, 0.1)) * 1e-6
-        kg2 = float(gases.k_pore(gas, T, D2, press, alpha))
-        k_cond = max(structure.zbs(kg2, k1, phi2, 1.4, ZBS_CONTACT[bond]), structure.hs_bounds(k1, kg2, phi2)[0])
-    # radiation
+    L1 = lambda s_, r_: _level1(s_, r_, T, gas, press, alpha, pore_mult, bond, bidx, m, flags)
     e = e_rosseland(m, T, eff)
-    beta = e * rho
-    if mac:
-        d_g = mac["grain_d_um"] * 1e-6
-        tau_g = (2.0 / 3.0) * e * rho_grain * d_g
-        beta = 1.5 * (1 - phi2) / d_g * (1.0 - math.exp(-tau_g))
-        if tau_g > 1.0:
-            flags.append("grains optically thick: radiation set by grain size, not opacifier dose")
+    rosse = lambda rho_zone: 16.0 * SIGMA * T ** 3 / (3.0 * e * rho_zone)
+    gap_rad = lambda d: 4.0 * SIGMA * T ** 3 * d  # radiative conductance of a void between opaque faces
+    kgas = lambda d: float(gases.k_pore(gas, T, max(d, 1e-9), press, alpha))
+
+    def Lz(s_, r_):
+        """A powder zone inside a coarser framework: same agglomerate-void rule as a powder body."""
+        z = L1(s_, r_)
+        tot_ = sum(s_.values())
+        loose_ = 1.0 / sum(w / tot_ / p[i]["rho_loose"] for i, w in s_.items())
+        rc_ = AGGL_RC[scenario]
+        pv = AGGL_VOID0 * min(1.0, max(0.0, (rc_ - r_ / loose_) / (rc_ - 1.0)))
+        if pv > 0.02:
+            z = L1(s_, r_ / (1.0 - pv))
+            d_ = AGGL_D_UM * 1e-6
+            z = dict(z, k=bed(z["k"], kgas(0.4 * d_ * pv / (1.0 - pv)), pv), contact=z["contact"] * (1.0 - pv))
+        return z
+
+    def bed(k_grain, k_void, v_void):  # grains in a void phase
+        if k_grain > 3.0 * k_void:
+            return max(structure.zbs(k_void, k_grain, v_void, 1.4, ZBS_CONTACT[bond]), structure.hs_bounds(k_grain, k_void, v_void)[0])
+        return _emt3([k_grain, k_void], [1 - v_void, v_void])
+
+    # ---- structure: zones = (conductivity without radiation, apparent density, volume fraction), plus voids
+    D2, phi2, grain_d, tau_g = None, 0.0, None, 0.0
+    if not G:
+        if mac:  # declared granulation of a fine body
+            phi2, grain_d = mac["void_frac"], mac["grain_d_um"] * 1e-6
+            D2 = mac.get("void_d_um", 0.4 * mac["grain_d_um"] * phi2 / max(1 - phi2, 0.1)) * 1e-6
+        else:
+            ratio = rho / loose_density(m)
+            rc = AGGL_RC[scenario]
+            phi2 = AGGL_VOID0 * min(1.0, max(0.0, (rc - ratio) / (rc - 1.0)))
+            if phi2 > 0.02:
+                grain_d = AGGL_D_UM * 1e-6
+                D2 = 0.4 * grain_d * phi2 / (1 - phi2)
+                flags.append(f"compaction ratio {ratio:.2f} x loose density: {100 * phi2:.0f} vol% agglomerate voids assumed "
+                             f"(vanish at {rc:.1f} x)")
+            else:
+                phi2 = 0.0
+        # A fibre framework (>= 10 wt% fibre) is held open by the fibres.  Powders mixed into it
+        # subdivide its pores only where they are present at no less than ~0.8 x their own loose
+        # density; otherwise they sit as filled patches and the rest stays a plain fibre felt.
+        FR = {i: w for i, w in F.items() if p[i]["family"] == "fibre"}
+        FP = {i: w for i, w in F.items() if i not in FR}
+        fill = 1.0
+        if FP and sum(FR.values()) >= FIBRE_FRAME_MIN:
+            wP, wR = sum(FP.values()), sum(FR.values())
+            rho_P_loose = 1.0 / sum(w / wP / p[i]["rho_loose"] for i, w in FP.items())
+            fill = min(1.0, rho * wP / (0.8 * rho_P_loose))
+        if fill < 0.98:
+            pz = Lz(FP, rho * wP / fill)
+            fz_ = L1(FR, rho * wR / (1.0 - fill))
+            zones = [(pz["k"], rho * wP / fill, fill), (fz_["k"], rho * wR / (1.0 - fill), 1.0 - fill)]
+            one = pz if fill >= 0.5 else fz_
+            contact = pz["contact"] * fill + fz_["contact"] * (1.0 - fill)
+            phi2, D2, grain_d = 0.0, None, None
+            flags.append(f"powders fill only {100 * fill:.0f} % of the fibre framework: the rest conducts as plain fibre felt")
+        else:
+            one = L1(F, rho / (1 - phi2))
+            zones = [(one["k"], rho / (1 - phi2), 1 - phi2)]
+            contact = one["contact"] * (1 - phi2)
+    else:
+        rho_env = {i: p[i]["rho_true"] * (1 - p[i]["grain_porosity"]) for i in G}
+        vG = sum(rho * w / rho_env[i] for i, w in G.items())
+        d_g = (mac or {}).get("grain_d_um") or sum(w * p[i]["d50_um"] for i, w in G.items()) / wG
+        grain_d = d_g * 1e-6
+        if vG > 0.74:
+            flags.append("bulk density above the packing limit of intact grains: grains treated as crushed/denser")
+            vG = 0.70
+        if not F and vG < 0.45:  # a lighter loose fill of grains means lighter grains, not more voids
+            vG = 0.45
+        rho_grain = sum(rho * w for w in G.values()) / vG
+        gr = L1(G, rho_grain)
+        inter = 1.0 - vG
+        zones = [(gr["k"], rho_grain, vG)]
+        fz = None
+        if wF > 0:
+            rho_F_loose = 1.0 / sum(w / wF / p[i]["rho_loose"] for i, w in F.items())
+            fill = min(1.0, (rho * wF / inter) / (0.8 * rho_F_loose))  # fines cannot span voids below ~0.8 x loose density
+            vFz = inter * fill
+            fz = Lz(F, rho * wF / vFz)
+            zones.append((fz["k"], rho * wF / vFz, vFz))
+            phi2 = inter - vFz
+            if phi2 > 0.1 * inter:
+                flags.append(f"fines fill only {100 * fill:.0f} % of the inter-grain space: {100 * phi2:.0f} vol% stays as open voids")
+        else:
+            phi2 = inter
+        if phi2 > 1e-6:
+            D2 = 0.4 * grain_d * (phi2 / max(vG, 0.1))
+        one = fz if (fz and zones[1][2] >= vG) else gr
+        contact = gr["contact"] * vG + (fz["contact"] * zones[1][2] if fz else 0.0)
+
+    def combine(with_rad):
+        ks_, vs_ = [], []
+        for kz, rz, vz in zones:
+            add = min(rosse(rz), gap_rad(grain_d) if grain_d else 1e9) if with_rad else 0.0
+            ks_.append(kz + add); vs_.append(vz)
+        if phi2 > 1e-6:
+            kv = kgas(D2) + (gap_rad(D2) if with_rad else 0.0)
+            if len(ks_) == 1:
+                return bed(ks_[0], kv, phi2)
+            return _emt3(ks_ + [kv], vs_ + [phi2])
+        return _emt3(ks_, vs_) if len(ks_) > 1 else ks_[0]
+
+    k_cond = combine(False)
+    k_hom = k_cond + rosse(rho)           # photons cross many grains: homogeneous Rosseland medium
+    if grain_d and phi2 > 0.02:
+        # optical thickness of one grain decides which radiation picture applies
+        tau_g = e * zones[0][1] * grain_d
+        w_thin = math.exp(-tau_g / 3.0)
+        k_tot = w_thin * k_hom + (1.0 - w_thin) * combine(True)
+        if tau_g > 3.0:
+            flags.append("grains optically thick: voids act as radiative shorts between grain faces")
+    else:
+        k_tot = k_hom
     gap = m.get("transparent_gap_um")
-    if gap:  # cracks / joints / spacer gaps in series with the body
-        beta = min(beta, 4.0 / (3.0 * gap * 1e-6))
-        flags.append("transparent gap limits extinction")
-    k_rad = 16.0 * SIGMA * T ** 3 / (3.0 * beta)
+    if gap:
+        k_tot += gap_rad(gap * 1e-6) * 0.0  # gaps in series are handled at wall level; flagged only
+        flags.append("transparent gap declared: not included in the body k (treat as a wall-level air gap)")
+    k_rad = k_tot - k_cond
     w_sf, w_fs = sol.get("SF", 0.0), sol.get("FS", 0.0) + sol.get("PS", 0.0)
     service_C = float(m.get("service_C", 816.0))
     if w_sf >= 0.3 and service_C > 650.0 and bond != "loose":
@@ -225,12 +363,9 @@ def evaluate(m: dict, T, scenario="mid"):
         elif scenario == "high":
             k_cond += FIRED_PENALTY[2] * w_sf
             flags.append("fume/fumed blend above 650 C: neck growth possible (E03 vs E08 disagree)")
-    # split for reporting: gas share = what remains if the solid had zero conductivity is not
-    # separable in a coupled model; report coupled conduction and the contact term.
-    out = dict(contact=k_contact * (k_cond / k1 if mac else 1.0), conduction=k_cond, rad=k_rad,
-               total=k_cond + k_rad, porosity=phi_tot, phi1=phi1, D1_nm=D1 * 1e9,
-               D2_um=None if D2 is None else D2 * 1e6, k_gas_pore=kg1, e=e, k_solid_bulk=ks, flags=flags)
-    return out
+    return dict(contact=contact, conduction=k_cond, rad=k_rad, total=k_cond + k_rad, porosity=phi_tot, phi1=one["phi"],
+                D1_nm=one["D"] * 1e9, D2_um=None if D2 is None else D2 * 1e6, k_gas_pore=one["kg"], e=e,
+                k_solid_bulk=one["ks"], tau_grain=tau_g, flags=flags)
 
 
 def domain_flags(m: dict, T):

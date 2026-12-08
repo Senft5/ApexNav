@@ -1,0 +1,40 @@
+{
+ "candidate": {
+  "name": "Non-autoclaved C-S-H floc powder 150 kg/m3 + 30 % hematite",
+  "lineage": "CSH",
+  "category": "dry_body",
+  "form": "dried floc powder, loose/pressed",
+  "processing": [
+   "slake lime",
+   "react with silica fume or DE at 90 C for 2-72 h in excess water",
+   "filter, dry",
+   "blend opacifier"
+  ],
+  "unknowns": [
+   "drying shrinkage of the floc",
+   "pore size of the dried cake",
+   "shrinkage 715-815 C"
+  ],
+  "parents": [],
+  "material": {
+   "solids": {
+    "CSI": 0.7,
+    "FE": 0.3
+   },
+   "bulk_density": 150,
+   "bond": "pressed"
+  }
+ },
+ "operator": "seed",
+ "hypothesis": "C-S-H foils at 100 m2/g and 150 kg/m3 give ~250 nm hydraulic pores; with 30 % hematite radiation ~0.04. Thermally ~0.09. But branch E found >11 % linear shrinkage of C-S-H(I) at 715-815 C: I expect a service veto.",
+ "forecast": {
+  "k816_mid": 0.09,
+  "k816_low": 0.07,
+  "k816_high": 0.12,
+  "cost_per_L": 0.45,
+  "expected_failure_mode": "shrinkage veto at 816 C; radiation at low density",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": []
+}

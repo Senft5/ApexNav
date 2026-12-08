@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "name": "Attapulgite 60 / kaolin 30 / chromite 10, pressed 480 kg/m3",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "dry-pressed powder",
+  "processing": [
+   "mill attapulgite",
+   "blend",
+   "press"
+  ],
+  "unknowns": [
+   "packing of needles with platelets"
+  ],
+  "parents": [
+   "CLAY-002-87e48d",
+   "CLAY-001-911f4d"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.6,
+    "KA": 0.3,
+    "CHR": 0.1
+   },
+   "bulk_density": 480,
+   "bond": "pressed"
+  }
+ },
+ "operator": "merge_mechanisms",
+ "hypothesis": "Kaolin is easier to get as a true fine powder than milled litter. Mixing lowers the surface area (60 -> ~45 m2/g), so pores coarsen: expect ~0.080, slightly worse than pure attapulgite, at ~$0.6/L.",
+ "forecast": {
+  "k816_mid": 0.08,
+  "k816_low": 0.058,
+  "k816_high": 0.105,
+  "cost_per_L": 0.6,
+  "expected_failure_mode": "lower surface area",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L004",
+  "L006"
+ ]
+}

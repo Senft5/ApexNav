@@ -1,0 +1,13 @@
+{
+ "outcome": "partly",
+ "cause": "Centre 0.052 is 20 % BELOW my forecast (0.065) and below Phase I's 0.0575: the new evaluator's pore factor for fumed silica (1.6 x hydraulic) is finer than I assumed. The high case 0.090 matches the forecast (0.092): T1 does not pass 0.08 conservatively. The spread, not the centre, is the finding.",
+ "lessons": [
+  {
+   "text": "For fume/fumed-silica blends the centre estimate is ~0.05-0.06 but the conservative case is ~0.09 at 816 C because of opacifier efficiency (0.4-1.0) and possible neck growth; no blend can be claimed under 0.08 without a hot measurement.",
+   "scope": "FS",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "Try cheaper opacifier and lower fumed share only if the conservative case does not get worse."
+}

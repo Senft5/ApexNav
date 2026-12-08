@@ -1,0 +1,41 @@
+{
+ "candidate": {
+  "name": "Loose DE + 10 % chromite at 10 hPa",
+  "lineage": "NONAIR",
+  "category": "non_air",
+  "form": "powder-filled evacuated steel jacket",
+  "processing": [
+   "fill",
+   "pump to 10 hPa"
+  ],
+  "unknowns": [
+   "as above"
+  ],
+  "parents": [
+   "DE-002-4f9c74"
+  ],
+  "material": {
+   "solids": {
+    "DE": 0.9,
+    "CHR": 0.1
+   },
+   "bulk_density": 170,
+   "bond": "loose",
+   "pressure_Pa": 1000.0
+  }
+ },
+ "operator": "change_atmosphere",
+ "hypothesis": "DE's 6-um voids are already near the Knudsen regime at 10 hPa (mean free path 32 um): gas should fall to ~0.01. Expect ~0.05.",
+ "forecast": {
+  "k816_mid": 0.05,
+  "k816_low": 0.035,
+  "k816_high": 0.07,
+  "cost_per_L": 0.31,
+  "expected_failure_mode": "as above",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L010"
+ ]
+}

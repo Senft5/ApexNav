@@ -1,0 +1,45 @@
+{
+ "candidate": {
+  "name": "DE/30 % chromite 50 mm (user's 2-inch gap)",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "chromite optics (proxy)"
+  ],
+  "parents": [
+   "SYS-012-08c728",
+   "DE-005-62f00e"
+  ],
+  "layers": [
+   {
+    "name": "DE+30CHR",
+    "thickness_mm": 50,
+    "material": {
+     "solids": {
+      "DE": 0.7,
+      "CHR": 0.3
+     },
+     "bulk_density": 210,
+     "bond": "loose"
+    }
+   }
+  ]
+ },
+ "operator": "adjust_blend",
+ "hypothesis": "Half thickness: ~960 W/m2 at 50 mm, $19.5/m2.",
+ "forecast": {
+  "q_W_m2": 960,
+  "usd_per_m2": 19.5,
+  "expected_failure_mode": "flux",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L037"
+ ]
+}

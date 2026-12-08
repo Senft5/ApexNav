@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.074 vs forecast 0.070; conservative 0.098. First non-silica candidate with a centre under 0.08, at $0.64/L. Entirely dependent on two unknowns: that litter granules mill back to free needles, and the contact conduction of a needle compact (no measurement exists for either).",
+ "lessons": [
+  {
+   "text": "Milled attapulgite at 450 kg/m3 models at 0.074 [0.051-0.098] for $0.64/L: best cheap Knudsen lead so far, but it rests on an unmeasured pore structure. It needs a mercury-porosimetry-free check: bulk density after milling and a hot-plate test.",
+   "scope": "CLAY",
+   "confidence": "low",
+   "supersedes": []
+  }
+ ],
+ "next": "Reduce opacifier and density; test chromite; test attapulgite as a void filler for DE."
+}

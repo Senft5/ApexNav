@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "name": "Opacified loose DE 50 mm (user's 2-inch gap)",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "chromite optics"
+  ],
+  "parents": [
+   "SYS-003-037c93"
+  ],
+  "layers": [
+   {
+    "name": "DE+chromite",
+    "thickness_mm": 50,
+    "material": {
+     "solids": {
+      "DE": 0.9,
+      "CHR": 0.1
+     },
+     "bulk_density": 170,
+     "bond": "loose"
+    }
+   }
+  ]
+ },
+ "operator": "change_density",
+ "hypothesis": "Half the thickness, about twice the flux: ~1100 W/m2 at 50 mm, $15.5/m2.",
+ "forecast": {
+  "q_W_m2": 1100,
+  "usd_per_m2": 15.5,
+  "expected_failure_mode": "flux",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L010"
+ ]
+}

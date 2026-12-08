@@ -1,0 +1,23 @@
+{
+ "outcome": "partly",
+ "cause": "Under model 1.1 this gave 0.078 as forecast. The bentonite test (IT0024) then came out far better than my forecast, which made me check the evaluator against Johansen's dry-soil correlation: it agrees for coarse-pored dry soil (+11/+15 %) - so the low clay numbers came entirely from assuming that a loose clay powder has only sub-micron pores. Model 1.3/1.4 adds the agglomerate voids a fine powder has near its loose density. Re-evaluated: 0.083 [0.054-0.109].",
+ "lessons": [
+  {
+   "text": "A fine powder near its loose bulk density is a packing of agglomerates with large voids; sub-micron transport pores need compaction to about twice the loose density (assumed 1.5-3x). Clay bodies at ~1x loose density are therefore ~0.085-0.09, not 0.075.",
+   "scope": "CLAY",
+   "confidence": "medium",
+   "supersedes": [
+    "L006"
+   ]
+  },
+  {
+   "text": "Attapulgite 90 / chromite 10: 0.084 [0.064-0.106] at 450 kg/m3 and 0.083 [0.054-0.109] at 600 kg/m3 under model 1.4; $0.37-0.49/L. The conservative case does not reach 0.08 at any density.",
+   "scope": "CLAY",
+   "confidence": "low",
+   "supersedes": [
+    "L013"
+   ]
+  }
+ ],
+ "next": "Use a clay with a low loose density (gel grade) so that 2x compaction is still light."
+}

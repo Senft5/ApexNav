@@ -1,0 +1,39 @@
+{
+ "candidate": {
+  "name": "DE packed to 250 kg/m3, no opacifier",
+  "lineage": "DE",
+  "category": "dry_body",
+  "form": "rammed dry powder",
+  "processing": [
+   "ram DE in lifts to 250 kg/m3"
+  ],
+  "unknowns": [
+   "how far frustules crush when rammed"
+  ],
+  "parents": [
+   "DE-001-8a659f"
+  ],
+  "material": {
+   "solids": {
+    "DE": 1.0
+   },
+   "bulk_density": 250,
+   "bond": "pressed"
+  }
+ },
+ "operator": "change_density",
+ "hypothesis": "L003/L009: ramming closes inter-frustule voids (55 % -> ~25 %), so both radiation (fewer transparent paths, more mass) and void conduction drop, while solid contact rises. Expect ~0.12: density alone is not enough.",
+ "forecast": {
+  "k816_mid": 0.12,
+  "k816_low": 0.1,
+  "k816_high": 0.145,
+  "cost_per_L": 0.45,
+  "expected_failure_mode": "solid conduction of crushed frustules",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L003",
+  "L009"
+ ]
+}

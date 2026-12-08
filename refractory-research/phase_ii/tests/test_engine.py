@@ -166,3 +166,33 @@ def test_frontier_and_hypervolume(led):
     assert fr["fronts"]["dry_body"]["n_evaluated"] == 2 and len(fr["fronts"]["dry_body"]["front"]) >= 1
     assert E.hypervolume([(1.0, 0.2)]) == pytest.approx(0.1)
     assert E.hypervolume([(1.0, 0.2), (0.5, 0.25)]) > E.hypervolume([(1.0, 0.2)])
+
+
+def test_fibre_framework_guard_and_ood_gate():
+    """A little nano-powder in a fibre felt must not 'subdivide' the whole felt (model 1.5)."""
+    from phase_ii.discovery import engine as E
+    from phase_ii.models import gases
+    c = lambda m: dict(name="x", lineage="BENCH", category="dry_body", form="p", processing=[], unknowns=[], material=m)
+    felt = E._evaluate_candidate(c(dict(solids={"GF": 0.7, "CHR": 0.3}, bulk_density=180.0, bond="loose")))
+    assert felt["k"]["816"]["conduction"] >= gases.k0("air", 816 + 273.15) - 1e-6
+    assert any("fibre framework" in f for f in felt["flags"])
+    heavy = E._evaluate_candidate(c(dict(solids={"DE": 0.42, "CHR": 0.58}, bulk_density=430.0, bond="loose")))
+    assert heavy["ood"] and "opacifier" in heavy["ood"][0]
+    ok = E._evaluate_candidate(c(dict(solids={"DE": 0.70, "CHR": 0.30}, bulk_density=210.0, bond="loose")))
+    assert ok["ood"] == [] and ok["vetoes"] == []
+
+
+def test_benchmark_encoding_is_always_valid_and_seeded():
+    import numpy as np
+    from phase_ii.discovery import benchmark as B
+    from phase_ii.models import material as M
+    rng = np.random.default_rng(0)
+    for _ in range(200):
+        m = B.decode(rng.random(13))["material"]
+        M.validate_material(m)
+        assert abs(sum(m["solids"].values()) - 1.0) < 1e-9 and 150.0 <= m["bulk_density"] <= 700.0
+    a = B.metrics(B.run_random(np.random.default_rng(7)))
+    b = B.metrics(B.run_random(np.random.default_rng(7)))
+    assert a == b
+    assert B.score_result(dict(status="ok", vetoes=[], ood=["x"], cost_per_L=0.1, k816_high=0.05))[0] == B.PENALTY
+    assert B.score_result(dict(status="ok", vetoes=[], ood=[], cost_per_L=1.5, k816_high=0.05))[0] == B.PENALTY

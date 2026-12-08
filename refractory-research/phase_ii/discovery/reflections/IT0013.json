@@ -1,0 +1,13 @@
+{
+ "outcome": "partly",
+ "cause": "0.081 vs forecast 0.075: halving the opacifier raised radiation by 0.008 while lower density changed conduction little. 8 % is slightly under-opacified at 400 kg/m3.",
+ "lessons": [
+  {
+   "text": "For attapulgite at 400-450 kg/m3 the opacifier optimum is ~10-15 %, not 8 %: each 5 % is worth ~0.005 W/mK.",
+   "scope": "CLAY",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "Use ~10-12 % of a cheap absorber."
+}

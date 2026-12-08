@@ -1,0 +1,258 @@
+[
+ {
+  "solids": {
+   "SF": 0.7,
+   "CHR": 0.3
+  },
+  "bulk_density": 380,
+  "bond": "pressed",
+  "forecast_k816_high": 0.06,
+  "why": "Silica fume gives sub-micron pores for Knudsen suppression, chromite is a cheap absorbing opacifier near the 2.6 um Wien peak."
+ },
+ {
+  "solids": {
+   "SF": 0.6,
+   "CHR": 0.4
+  },
+  "bulk_density": 400,
+  "bond": "pressed",
+  "forecast_k816_high": 0.058,
+  "why": "Maximum allowed chromite with silica fume to crush radiation at moderate density."
+ },
+ {
+  "solids": {
+   "SF": 0.6,
+   "CHR": 0.3,
+   "FE": 0.1
+  },
+  "bulk_density": 330,
+  "bond": "pressed",
+  "forecast_k816_high": 0.058,
+  "why": "Two opacifier sizes (2 um chromite, 1 um hematite) broaden the extinction spectrum."
+ },
+ {
+  "solids": {
+   "SF": 0.67,
+   "FS": 0.03,
+   "CHR": 0.3
+  },
+  "bulk_density": 300,
+  "bond": "pressed",
+  "forecast_k816_high": 0.057,
+  "why": "A little fumed silica fills interstices to shrink pores further within the cost cap."
+ },
+ {
+  "solids": {
+   "SF": 0.7,
+   "CHR": 0.3
+  },
+  "bulk_density": 330,
+  "bond": "loose",
+  "forecast_k816_high": 0.062,
+  "why": "Loose bond limits contact conduction in the silica-fume/chromite body."
+ },
+ {
+  "solids": {
+   "SF": 0.45,
+   "AT": 0.2,
+   "CHR": 0.35
+  },
+  "bulk_density": 450,
+  "bond": "pressed",
+  "forecast_k816_high": 0.062,
+  "why": "Cheap attapulgite fibres let density rise for less radiation while staying under 1 $/L."
+ },
+ {
+  "solids": {
+   "SF": 0.75,
+   "CHR": 0.25
+  },
+  "bulk_density": 300,
+  "bond": "pressed",
+  "forecast_k816_high": 0.064,
+  "why": "Lower density silica-fume body trading radiation for less solid conduction."
+ },
+ {
+  "solids": {
+   "SF": 0.4,
+   "AT": 0.25,
+   "CHR": 0.35
+  },
+  "bulk_density": 500,
+  "bond": "pressed",
+  "forecast_k816_high": 0.06,
+  "why": "Higher density with cheap attapulgite to afford it, probing the radiation/solid optimum."
+ },
+ {
+  "solids": {
+   "SF": 0.6,
+   "ATG": 0.1,
+   "CHR": 0.3
+  },
+  "bulk_density": 380,
+  "bond": "pressed",
+  "forecast_k816_high": 0.061,
+  "why": "Gel attapulgite nanofibres add fine porosity and a fibrous low-contact skeleton."
+ },
+ {
+  "solids": {
+   "SF": 0.75,
+   "FE": 0.25
+  },
+  "bulk_density": 280,
+  "bond": "pressed",
+  "forecast_k816_high": 0.065,
+  "why": "Hematite-only opacification as a contrast to chromite."
+ },
+ {
+  "solids": {
+   "SF": 0.6,
+   "DE": 0.15,
+   "CHR": 0.25
+  },
+  "bulk_density": 330,
+  "bond": "pressed",
+  "forecast_k816_high": 0.066,
+  "why": "Diatomite porous grains lower solid fraction while silica fume fills inter-grain voids."
+ },
+ {
+  "solids": {
+   "SF": 0.65,
+   "CHR": 0.3,
+   "ZR": 0.05
+  },
+  "bulk_density": 340,
+  "bond": "pressed",
+  "forecast_k816_high": 0.06,
+  "why": "Zircon adds high-index scattering alongside absorbing chromite."
+ },
+ {
+  "solids": {
+   "SF": 0.6,
+   "PF": 0.1,
+   "CHR": 0.3
+  },
+  "bulk_density": 300,
+  "bond": "pressed",
+  "forecast_k816_high": 0.068,
+  "why": "Fine perlite shells lower density with silica fume filling between them."
+ },
+ {
+  "solids": {
+   "AT": 0.65,
+   "CHR": 0.35
+  },
+  "bulk_density": 500,
+  "bond": "pressed",
+  "forecast_k816_high": 0.075,
+  "why": "Cheap attapulgite body with intra-grain nanopores and heavy chromite."
+ },
+ {
+  "solids": {
+   "SF": 0.4,
+   "AT": 0.3,
+   "CHR": 0.3
+  },
+  "bulk_density": 520,
+  "bond": "pressed",
+  "forecast_k816_high": 0.063,
+  "why": "Dense fume/attapulgite blend testing whether smaller pores beat added solid conduction."
+ },
+ {
+  "solids": {
+   "DE": 0.6,
+   "SF": 0.1,
+   "CHR": 0.3
+  },
+  "bulk_density": 300,
+  "bond": "pressed",
+  "forecast_k816_high": 0.075,
+  "why": "Diatomite-based cheap body with chromite and a little fume."
+ },
+ {
+  "solids": {
+   "SF": 0.65,
+   "FS": 0.05,
+   "CHR": 0.3
+  },
+  "bulk_density": 280,
+  "bond": "loose",
+  "forecast_k816_high": 0.06,
+  "why": "More fumed silica in a loose fill for Knudsen gas suppression."
+ },
+ {
+  "solids": {
+   "SF": 0.55,
+   "AT": 0.15,
+   "CHR": 0.3
+  },
+  "bulk_density": 440,
+  "bond": "pressed",
+  "forecast_k816_high": 0.061,
+  "why": "Densified fume/attapulgite/chromite to shrink pores toward the gas mean free path."
+ },
+ {
+  "solids": {
+   "ATG": 0.65,
+   "CHR": 0.35
+  },
+  "bulk_density": 420,
+  "bond": "pressed",
+  "forecast_k816_high": 0.068,
+  "why": "Gel attapulgite fibre network as an alternative fine-pore matrix."
+ },
+ {
+  "solids": {
+   "SF": 0.5,
+   "ATG": 0.15,
+   "CHR": 0.25,
+   "FE": 0.1
+  },
+  "bulk_density": 330,
+  "bond": "pressed",
+  "forecast_k816_high": 0.06,
+  "why": "Combined fibrous clay, fume and dual opacifier."
+ },
+ {
+  "solids": {
+   "SF": 0.66,
+   "GF": 0.04,
+   "CHR": 0.3
+  },
+  "bulk_density": 360,
+  "bond": "pressed",
+  "forecast_k816_high": 0.062,
+  "why": "A few percent fibre reduces particle contacts and stabilises the skeleton."
+ },
+ {
+  "solids": {
+   "SF": 0.6,
+   "CHR": 0.4
+  },
+  "bulk_density": 360,
+  "bond": "loose",
+  "forecast_k816_high": 0.061,
+  "why": "Loose-poured full-opacifier silica-fume fill."
+ },
+ {
+  "solids": {
+   "SF": 0.5,
+   "KA": 0.15,
+   "CHR": 0.35
+  },
+  "bulk_density": 420,
+  "bond": "pressed",
+  "forecast_k816_high": 0.066,
+  "why": "Kaolin as a cheap platelet filler that may block radiation paths."
+ },
+ {
+  "solids": {
+   "PF": 0.6,
+   "CHR": 0.4
+  },
+  "bulk_density": 250,
+  "bond": "loose",
+  "forecast_k816_high": 0.085,
+  "why": "Fine-perlite/chromite low-density baseline for contrast."
+ }
+]

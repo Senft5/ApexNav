@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "name": "Milled attapulgite 92 / hematite 8, pressed 400 kg/m3",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "dry-pressed powder",
+  "processing": [
+   "mill",
+   "blend",
+   "press to 400 kg/m3"
+  ],
+  "unknowns": [
+   "milling",
+   "contact conduction"
+  ],
+  "parents": [
+   "CLAY-002-87e48d"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.92,
+    "FE": 0.08
+   },
+   "bulk_density": 400,
+   "bond": "pressed"
+  }
+ },
+ "operator": "adjust_blend",
+ "hypothesis": "L004: radiation was only 0.019 at 15 % hematite, so halve the opacifier and lower the density (loose ~436, so 400 is a light tap fill, not pressed). Radiation rises to ~0.03, conduction falls a little. Expect ~0.075 at ~$0.45/L: same k, 30 % cheaper.",
+ "forecast": {
+  "k816_mid": 0.075,
+  "k816_low": 0.055,
+  "k816_high": 0.1,
+  "cost_per_L": 0.45,
+  "expected_failure_mode": "400 kg/m3 is below loose density of the mix: may not be reachable without a pore former",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L004",
+  "L005",
+  "L006"
+ ]
+}

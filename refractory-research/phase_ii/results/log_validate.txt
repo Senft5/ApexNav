@@ -1,86 +1,94 @@
 family            role  n   MAE%  bias%  max|err|%  in-envelope
 nano_aggregate    cal    4   17.5   17.5     26.4   4/4
 nano_aggregate    test  11   15.6    2.1     48.0   9/11
+nano_granulate    test   4   14.1   14.1     20.0   4/4
+dry_soil_RT       test   2    7.5    7.5     14.6   2/2
 fume_bimodal      test   3   25.6   13.0     42.8   2/3
-diatomite         cal    4    7.4   -5.0     13.1   4/4
-diatomite         test   7    7.3    6.0     13.0   7/7
-perlite           cal    4    5.9    5.9     13.1   4/4
-perlite           test  12   12.9   -5.0     29.9   10/12
+diatomite         cal    4    7.8   -7.8     13.8   4/4
+diatomite         test   7    6.2    4.8     10.6   7/7
+perlite           cal    4   16.5  -16.5     27.3   2/4
+perlite           test  12   23.2  -21.9     50.4   5/12
 fibre             cal    5    8.5    8.5     11.5   5/5
-fibre             test   8    3.7    0.4      6.1   8/8
-calcium_silicate  cal    4   22.1  -22.1     26.8   0/4
-calcium_silicate  test  11   14.9  -14.9     25.3   6/11
-held-out points at >= 600 C: n=22 MAE 13.8 % bias 1.1 %
+fibre             test   8    3.3   -1.9      7.2   8/8
+calcium_silicate  cal    4   27.9  -27.9     31.2   0/4
+calcium_silicate  test  11   21.9  -21.9     33.1   3/11
+held-out points at >= 600 C: n=24 MAE 16.8 % bias -5.9 %
   Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     200 ref 0.0220 model 0.0234 [0.016,0.032]   +6.4% cond 0.020 rad 0.003
-  Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     400 ref 0.0240 model 0.0282 [0.020,0.039]  +17.6% cond 0.020 rad 0.008
-  Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     600 ref 0.0290 model 0.0347 [0.025,0.048]  +19.7% cond 0.020 rad 0.015
-  Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     800 ref 0.0340 model 0.0430 [0.032,0.060]  +26.4% cond 0.020 rad 0.023
-  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    200 ref 0.0230 model 0.0237 [0.016,0.031]   +3.0% cond 0.020 rad 0.004
-  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    400 ref 0.0260 model 0.0297 [0.021,0.040]  +14.3% cond 0.020 rad 0.010
-  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    600 ref 0.0310 model 0.0367 [0.026,0.050]  +18.3% cond 0.020 rad 0.017
-  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    800 ref 0.0390 model 0.0444 [0.032,0.062]  +13.7% cond 0.020 rad 0.025
+  Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     400 ref 0.0240 model 0.0282 [0.020,0.040]  +17.6% cond 0.020 rad 0.008
+  Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     600 ref 0.0290 model 0.0347 [0.025,0.051]  +19.7% cond 0.020 rad 0.015
+  Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     800 ref 0.0340 model 0.0430 [0.032,0.066]  +26.4% cond 0.020 rad 0.023
+  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    200 ref 0.0230 model 0.0237 [0.016,0.032]   +3.0% cond 0.020 rad 0.004
+  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    400 ref 0.0260 model 0.0297 [0.021,0.042]  +14.3% cond 0.020 rad 0.010
+  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    600 ref 0.0310 model 0.0367 [0.026,0.054]  +18.3% cond 0.020 rad 0.017
+  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    800 ref 0.0390 model 0.0444 [0.032,0.067]  +13.7% cond 0.020 rad 0.025
   NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa         77 ref 0.0201 model 0.0187 [0.013,0.025]   -7.3% cond 0.018 rad 0.001
   NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa        227 ref 0.0221 model 0.0201 [0.013,0.028]   -8.9% cond 0.018 rad 0.002
-  NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa        427 ref 0.0269 model 0.0228 [0.015,0.032]  -15.3% cond 0.018 rad 0.005
-  Jo 2016 s1 82.67 FS312/12.67 SiC 4.4/4.67 fibre (rho 350 A    400 ref 0.0280 model 0.0257 [0.020,0.035]   -8.2% cond 0.017 rad 0.008
-  Jo 2016 s1 82.67 FS312/12.67 SiC 4.4/4.67 fibre (rho 350 A    600 ref 0.0260 model 0.0385 [0.030,0.053]  +48.0% cond 0.018 rad 0.021
-  Jo 2016 s5 96/2/2                                             400 ref 0.0540 model 0.0417 [0.033,0.052]  -22.8% cond 0.018 rad 0.024
-  Jo 2016 s5 96/2/2                                             600 ref 0.0920 model 0.0809 [0.065,0.097]  -12.1% cond 0.018 rad 0.063
-  E44 Ex5 21 FS/63 SF/16 ZR 1um, 580                             30 ref 0.0275 model 0.0393 [0.029,0.049]  +42.8% cond 0.039 rad 0.001
-  E44 Ex5 21 FS/63 SF/16 ZR 1um, 580                            800 ref 0.0851 model 0.0690 [0.051,0.093]  -18.9% cond 0.043 rad 0.026
-  E08 Ex12 63 SF/17.8 FS/9.2 ilmenite/10 fibre, 380             300 ref 0.0390 model 0.0449 [0.032,0.057]  +15.0% cond 0.040 rad 0.005
-  Loose natural DE 150 (NBS radial flow)                        100 ref 0.0526 model 0.0457 [0.037,0.055]  -13.1% cond 0.043 rad 0.003
-  Loose natural DE 150 (NBS radial flow)                        500 ref 0.0989 model 0.0874 [0.070,0.105]  -11.6% cond 0.063 rad 0.024
-  Loose natural DE 150 (NBS radial flow)                        800 ref 0.1351 model 0.1376 [0.110,0.165]   +1.9% cond 0.073 rad 0.064
-  Loose natural DE 150 (NBS radial flow)                        816 ref 0.1371 model 0.1410 [0.113,0.169]   +2.9% cond 0.074 rad 0.067
-  Skamol Hipor moler brick 550 (bonded)                         200 ref 0.1400 model 0.1334 [0.106,0.160]   -4.7% cond 0.132 rad 0.002
-  Skamol Hipor moler brick 550 (bonded)                         400 ref 0.1500 model 0.1543 [0.121,0.185]   +2.9% cond 0.150 rad 0.005
-  Skamol Hipor moler brick 550 (bonded)                         600 ref 0.1600 model 0.1730 [0.136,0.208]   +8.1% cond 0.163 rad 0.010
-  Skamol Hipor moler brick 550 (bonded)                         800 ref 0.1700 model 0.1920 [0.151,0.230]  +13.0% cond 0.173 rad 0.019
-  J-M Sil-O-Cel 16L natural brick 545                           260 ref 0.1330 model 0.1394 [0.110,0.167]   +4.8% cond 0.137 rad 0.002
-  J-M Sil-O-Cel 16L natural brick 545                           538 ref 0.1540 model 0.1665 [0.130,0.200]   +8.1% cond 0.158 rad 0.008
-  J-M Sil-O-Cel 16L natural brick 545                           816 ref 0.1760 model 0.1929 [0.152,0.231]   +9.6% cond 0.173 rad 0.020
-  Loose perlite 128 (Perlite Institute chart)                    93 ref 0.0530 model 0.0540 [0.043,0.065]   +1.9% cond 0.046 rad 0.008
-  Loose perlite 128 (Perlite Institute chart)                   316 ref 0.0920 model 0.0961 [0.077,0.115]   +4.4% cond 0.064 rad 0.032
-  Loose perlite 128 (Perlite Institute chart)                   538 ref 0.1560 model 0.1628 [0.130,0.195]   +4.3% cond 0.079 rad 0.084
-  Loose perlite 128 (Perlite Institute chart)                   816 ref 0.2640 model 0.2986 [0.239,0.358]  +13.1% cond 0.096 rad 0.203
-  Loose perlite 46                                               93 ref 0.0710 model 0.0498 [0.040,0.060]  -29.9% cond 0.037 rad 0.013
-  Loose perlite 46                                              316 ref 0.1360 model 0.1068 [0.085,0.128]  -21.5% cond 0.052 rad 0.055
-  Loose perlite 46                                              538 ref 0.2290 model 0.2083 [0.167,0.250]   -9.0% cond 0.065 rad 0.143
-  Loose perlite 46                                              816 ref 0.4120 model 0.4266 [0.341,0.512]   +3.5% cond 0.080 rad 0.347
-  Loose perlite 175                                              93 ref 0.0620 model 0.0591 [0.047,0.071]   -4.7% cond 0.052 rad 0.007
-  Loose perlite 175                                             316 ref 0.1130 model 0.1006 [0.081,0.121]  -11.0% cond 0.071 rad 0.030
-  Loose perlite 175                                             538 ref 0.1870 model 0.1642 [0.131,0.197]  -12.2% cond 0.087 rad 0.077
-  Loose perlite 175                                             816 ref 0.3440 model 0.2916 [0.233,0.350]  -15.2% cond 0.105 rad 0.187
-  Fine perlite P-0.14 180 (Rottmann; 400 C measured in N2, 8    400 ref 0.0960 model 0.0966 [0.077,0.116]   +0.6% cond 0.076 rad 0.020
-  Fine perlite P-0.14 180 (Rottmann; 400 C measured in N2, 8    816 ref 0.1530 model 0.1871 [0.150,0.225]  +22.3% cond 0.102 rad 0.085
-  P-0.14 + 40 wt% SiC 1-3 um, 263 (Rottmann)                    400 ref 0.0870 model 0.0836 [0.067,0.100]   -3.9% cond 0.073 rad 0.011
-  P-0.14 + 40 wt% SiC 1-3 um, 263 (Rottmann)                    816 ref 0.1170 model 0.1421 [0.114,0.171]  +21.5% cond 0.098 rad 0.044
+  NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa        427 ref 0.0269 model 0.0228 [0.015,0.033]  -15.3% cond 0.018 rad 0.005
+  Jo 2016 s1 82.67 FS312/12.67 SiC 4.4/4.67 fibre (rho 350 A    400 ref 0.0280 model 0.0257 [0.020,0.037]   -8.2% cond 0.017 rad 0.008
+  Jo 2016 s1 82.67 FS312/12.67 SiC 4.4/4.67 fibre (rho 350 A    600 ref 0.0260 model 0.0385 [0.030,0.057]  +48.0% cond 0.018 rad 0.021
+  Jo 2016 s5 96/2/2                                             400 ref 0.0540 model 0.0417 [0.033,0.053]  -22.8% cond 0.018 rad 0.024
+  Jo 2016 s5 96/2/2                                             600 ref 0.0920 model 0.0809 [0.065,0.101]  -12.1% cond 0.018 rad 0.063
+  Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/    200 ref 0.0260 model 0.0312 [0.025,0.037]  +20.0% cond 0.027 rad 0.004
+  Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/    400 ref 0.0360 model 0.0412 [0.033,0.050]  +14.4% cond 0.031 rad 0.010
+  Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/    600 ref 0.0490 model 0.0542 [0.043,0.066]  +10.7% cond 0.034 rad 0.020
+  Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/    800 ref 0.0640 model 0.0712 [0.057,0.088]  +11.2% cond 0.036 rad 0.035
+  Dry mineral soil 850 kg/m3, Johansen 1975 correlation (kao     27 ref 0.0950 model 0.0955 [0.076,0.115]   +0.5% cond 0.095 rad 0.001
+  Dry mineral soil 1300 kg/m3, Johansen                          27 ref 0.1640 model 0.1880 [0.150,0.226]  +14.6% cond 0.188 rad 0.000
+  E44 Ex5 21 FS/63 SF/16 ZR 1um, 580                             30 ref 0.0275 model 0.0393 [0.029,0.069]  +42.8% cond 0.039 rad 0.001
+  E44 Ex5 21 FS/63 SF/16 ZR 1um, 580                            800 ref 0.0851 model 0.0690 [0.051,0.117]  -18.9% cond 0.043 rad 0.026
+  E08 Ex12 63 SF/17.8 FS/9.2 ilmenite/10 fibre, 380             300 ref 0.0390 model 0.0449 [0.032,0.077]  +15.0% cond 0.040 rad 0.005
+  Loose natural DE 150 (NBS radial flow)                        100 ref 0.0526 model 0.0461 [0.037,0.055]  -12.4% cond 0.044 rad 0.002
+  Loose natural DE 150 (NBS radial flow)                        500 ref 0.0989 model 0.0852 [0.068,0.102]  -13.8% cond 0.064 rad 0.022
+  Loose natural DE 150 (NBS radial flow)                        800 ref 0.1351 model 0.1312 [0.105,0.157]   -2.9% cond 0.073 rad 0.058
+  Loose natural DE 150 (NBS radial flow)                        816 ref 0.1371 model 0.1343 [0.107,0.161]   -2.1% cond 0.074 rad 0.060
+  Skamol Hipor moler brick 550 (bonded)                         200 ref 0.1400 model 0.1330 [0.106,0.160]   -5.0% cond 0.132 rad 0.001
+  Skamol Hipor moler brick 550 (bonded)                         400 ref 0.1500 model 0.1533 [0.120,0.184]   +2.2% cond 0.150 rad 0.004
+  Skamol Hipor moler brick 550 (bonded)                         600 ref 0.1600 model 0.1708 [0.133,0.205]   +6.8% cond 0.163 rad 0.008
+  Skamol Hipor moler brick 550 (bonded)                         800 ref 0.1700 model 0.1880 [0.147,0.226]  +10.6% cond 0.173 rad 0.015
+  J-M Sil-O-Cel 16L natural brick 545                           260 ref 0.1330 model 0.1389 [0.110,0.167]   +4.5% cond 0.137 rad 0.002
+  J-M Sil-O-Cel 16L natural brick 545                           538 ref 0.1540 model 0.1648 [0.129,0.198]   +7.0% cond 0.158 rad 0.006
+  J-M Sil-O-Cel 16L natural brick 545                           816 ref 0.1760 model 0.1887 [0.148,0.226]   +7.2% cond 0.173 rad 0.016
+  Loose perlite 128 (Perlite Institute chart)                    93 ref 0.0530 model 0.0509 [0.041,0.061]   -3.9% cond 0.047 rad 0.004
+  Loose perlite 128 (Perlite Institute chart)                   316 ref 0.0920 model 0.0808 [0.065,0.097]  -12.2% cond 0.064 rad 0.016
+  Loose perlite 128 (Perlite Institute chart)                   538 ref 0.1560 model 0.1205 [0.096,0.145]  -22.7% cond 0.080 rad 0.041
+  Loose perlite 128 (Perlite Institute chart)                   816 ref 0.2640 model 0.1919 [0.154,0.230]  -27.3% cond 0.096 rad 0.096
+  Loose perlite 46                                               93 ref 0.0710 model 0.0449 [0.036,0.054]  -36.8% cond 0.036 rad 0.008
+  Loose perlite 46                                              316 ref 0.1360 model 0.0857 [0.069,0.103]  -37.0% cond 0.052 rad 0.034
+  Loose perlite 46                                              538 ref 0.2290 model 0.1518 [0.121,0.182]  -33.7% cond 0.065 rad 0.087
+  Loose perlite 46                                              816 ref 0.4120 model 0.2865 [0.229,0.344]  -30.5% cond 0.080 rad 0.206
+  Loose perlite 175                                              93 ref 0.0620 model 0.0563 [0.045,0.068]   -9.3% cond 0.054 rad 0.003
+  Loose perlite 175                                             316 ref 0.1130 model 0.0833 [0.067,0.100]  -26.3% cond 0.073 rad 0.011
+  Loose perlite 175                                             538 ref 0.1870 model 0.1158 [0.093,0.139]  -38.1% cond 0.088 rad 0.027
+  Loose perlite 175                                             816 ref 0.3440 model 0.1705 [0.136,0.205]  -50.4% cond 0.106 rad 0.064
+  Fine perlite P-0.14 180 (Rottmann; 400 C measured in N2, 8    400 ref 0.0960 model 0.0889 [0.071,0.107]   -7.4% cond 0.077 rad 0.011
+  Fine perlite P-0.14 180 (Rottmann; 400 C measured in N2, 8    816 ref 0.1530 model 0.1512 [0.121,0.181]   -1.2% cond 0.103 rad 0.049
+  P-0.14 + 40 wt% SiC 1-3 um, 263 (Rottmann)                    400 ref 0.0870 model 0.0899 [0.072,0.108]   +3.4% cond 0.087 rad 0.003
+  P-0.14 + 40 wt% SiC 1-3 um, 263 (Rottmann)                    816 ref 0.1170 model 0.1220 [0.098,0.146]   +4.3% cond 0.113 rad 0.009
   RCF blanket 128                                               200 ref 0.0500 model 0.0557 [0.045,0.067]  +11.5% cond 0.045 rad 0.010
   RCF blanket 128                                               400 ref 0.0800 model 0.0885 [0.071,0.106]  +10.7% cond 0.059 rad 0.030
   RCF blanket 128                                               600 ref 0.1300 model 0.1358 [0.109,0.163]   +4.5% cond 0.070 rad 0.066
   RCF blanket 128                                               800 ref 0.1900 model 0.2028 [0.162,0.243]   +6.7% cond 0.081 rad 0.122
   RCF blanket 128                                              1000 ref 0.2700 model 0.2946 [0.236,0.353]   +9.1% cond 0.091 rad 0.203
-  RCF blanket 64                                                200 ref 0.0600 model 0.0614 [0.049,0.074]   +2.3% cond 0.041 rad 0.021
-  RCF blanket 64                                                400 ref 0.1100 model 0.1130 [0.090,0.136]   +2.7% cond 0.053 rad 0.060
-  RCF blanket 64                                                600 ref 0.1900 model 0.1952 [0.156,0.234]   +2.8% cond 0.064 rad 0.131
-  RCF blanket 64                                                800 ref 0.3100 model 0.3179 [0.254,0.382]   +2.6% cond 0.075 rad 0.243
-  RCF blanket 96                                                200 ref 0.0600 model 0.0566 [0.045,0.068]   -5.6% cond 0.043 rad 0.014
-  RCF blanket 96                                                400 ref 0.0900 model 0.0955 [0.076,0.115]   +6.1% cond 0.055 rad 0.040
-  RCF blanket 96                                                600 ref 0.1600 model 0.1542 [0.123,0.185]   -3.6% cond 0.067 rad 0.087
-  RCF blanket 96                                                800 ref 0.2500 model 0.2396 [0.192,0.288]   -4.1% cond 0.077 rad 0.162
-  Xonotlite plain 200 (US 4,574,012 comp. 1; hot wire)           20 ref 0.0560 model 0.0434 [0.035,0.052]  -22.4% cond 0.042 rad 0.002
-  Xonotlite plain 200 (US 4,574,012 comp. 1; hot wire)          300 ref 0.0940 model 0.0688 [0.055,0.083]  -26.8% cond 0.055 rad 0.014
-  Xonotlite plain 200 (US 4,574,012 comp. 1; hot wire)          650 ref 0.1510 model 0.1222 [0.098,0.147]  -19.1% cond 0.065 rad 0.057
-  Xonotlite plain 200 (US 4,574,012 comp. 1; hot wire)          850 ref 0.2150 model 0.1721 [0.138,0.206]  -20.0% cond 0.069 rad 0.103
-  Xonotlite plain 100                                            20 ref 0.0400 model 0.0367 [0.029,0.044]   -8.4% cond 0.033 rad 0.003
-  Xonotlite plain 100                                           300 ref 0.0760 model 0.0727 [0.058,0.087]   -4.3% cond 0.047 rad 0.025
-  Xonotlite plain 100                                           650 ref 0.1740 model 0.1652 [0.132,0.198]   -5.1% cond 0.059 rad 0.106
-  Xonotlite plain 100                                           850 ref 0.2790 model 0.2555 [0.204,0.307]   -8.4% cond 0.064 rad 0.192
-  Xonotlite + 5 parts SiC 3 um, 200                             300 ref 0.0870 model 0.0654 [0.051,0.079]  -24.8% cond 0.055 rad 0.010
-  Xonotlite + 5 parts SiC 3 um, 200                             650 ref 0.1340 model 0.1071 [0.086,0.129]  -20.0% cond 0.065 rad 0.042
-  Xonotlite + 5 parts SiC 3 um, 200                             850 ref 0.1630 model 0.1453 [0.116,0.174]  -10.9% cond 0.069 rad 0.076
-  PROMASIL-1000 245                                             200 ref 0.0750 model 0.0613 [0.048,0.074]  -18.2% cond 0.055 rad 0.006
-  PROMASIL-1000 245                                             400 ref 0.1050 model 0.0809 [0.065,0.097]  -23.0% cond 0.062 rad 0.019
-  PROMASIL-1000 245                                             600 ref 0.1450 model 0.1083 [0.087,0.130]  -25.3% cond 0.068 rad 0.041
-  PROMASIL-1000 245                                             800 ref 0.1750 model 0.1474 [0.118,0.177]  -15.7% cond 0.072 rad 0.076
+  RCF blanket 64                                                200 ref 0.0600 model 0.0607 [0.049,0.073]   +1.2% cond 0.040 rad 0.020
+  RCF blanket 64                                                400 ref 0.1100 model 0.1107 [0.089,0.133]   +0.7% cond 0.052 rad 0.059
+  RCF blanket 64                                                600 ref 0.1900 model 0.1904 [0.152,0.229]   +0.2% cond 0.062 rad 0.128
+  RCF blanket 64                                                800 ref 0.3100 model 0.3094 [0.247,0.371]   -0.2% cond 0.072 rad 0.238
+  RCF blanket 96                                                200 ref 0.0600 model 0.0557 [0.044,0.067]   -7.2% cond 0.042 rad 0.013
+  RCF blanket 96                                                400 ref 0.0900 model 0.0931 [0.074,0.112]   +3.5% cond 0.054 rad 0.039
+  RCF blanket 96                                                600 ref 0.1600 model 0.1498 [0.120,0.180]   -6.4% cond 0.065 rad 0.085
+  RCF blanket 96                                                800 ref 0.2500 model 0.2322 [0.186,0.279]   -7.1% cond 0.074 rad 0.158
+  Xonotlite plain 200 (US 4,574,012 comp. 1; hot wire)           20 ref 0.0560 model 0.0435 [0.034,0.052]  -22.2% cond 0.042 rad 0.001
+  Xonotlite plain 200 (US 4,574,012 comp. 1; hot wire)          300 ref 0.0940 model 0.0655 [0.052,0.079]  -30.3% cond 0.055 rad 0.010
+  Xonotlite plain 200 (US 4,574,012 comp. 1; hot wire)          650 ref 0.1510 model 0.1087 [0.087,0.130]  -28.0% cond 0.065 rad 0.044
+  Xonotlite plain 200 (US 4,574,012 comp. 1; hot wire)          850 ref 0.2150 model 0.1478 [0.118,0.177]  -31.2% cond 0.069 rad 0.079
+  Xonotlite plain 100                                            20 ref 0.0400 model 0.0362 [0.029,0.043]   -9.5% cond 0.033 rad 0.003
+  Xonotlite plain 100                                           300 ref 0.0760 model 0.0693 [0.055,0.083]   -8.8% cond 0.047 rad 0.022
+  Xonotlite plain 100                                           650 ref 0.1740 model 0.1513 [0.121,0.181]  -13.1% cond 0.059 rad 0.093
+  Xonotlite plain 100                                           850 ref 0.2790 model 0.2304 [0.184,0.277]  -17.4% cond 0.064 rad 0.167
+  Xonotlite + 5 parts SiC 3 um, 200                             300 ref 0.0870 model 0.0622 [0.048,0.077]  -28.5% cond 0.055 rad 0.007
+  Xonotlite + 5 parts SiC 3 um, 200                             650 ref 0.1340 model 0.0940 [0.074,0.116]  -29.9% cond 0.065 rad 0.029
+  Xonotlite + 5 parts SiC 3 um, 200                             850 ref 0.1630 model 0.1217 [0.097,0.149]  -25.3% cond 0.069 rad 0.052
+  PROMASIL-1000 245                                             200 ref 0.0750 model 0.0599 [0.046,0.074]  -20.2% cond 0.055 rad 0.005
+  PROMASIL-1000 245                                             400 ref 0.1050 model 0.0757 [0.059,0.092]  -27.9% cond 0.062 rad 0.013
+  PROMASIL-1000 245                                             600 ref 0.1450 model 0.0970 [0.078,0.116]  -33.1% cond 0.068 rad 0.029
+  PROMASIL-1000 245                                             800 ref 0.1750 model 0.1265 [0.101,0.152]  -27.7% cond 0.072 rad 0.055

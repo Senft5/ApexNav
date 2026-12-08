@@ -1,0 +1,13 @@
+{
+ "outcome": "not_evaluable",
+ "cause": "As forecast, the engine has no validated model for an anisotropic sheet laminate and returned only the still-air bound (0.0708). The idea is not refuted; it is unpriced. Branch D found that foils or sheets in air are capped by gas conduction in the gaps, so the best case is about the same as a good powder.",
+ "lessons": [
+  {
+   "text": "Sheet laminates (mica, foil, paper-ash) in air cannot be scored by this engine; the rigorous bound says they cannot beat 0.071 unless the gaps are sub-micron or the gas is changed. Treat as an experiment, not a modelled candidate.",
+   "scope": "LAM",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "Closed for modelling; listed in EXPERIMENTS.md."
+}

@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "name": "55 mm attapulgite/chromite hot + 45 mm C-S-H floc",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "pack clay",
+   "pack dried C-S-H floc behind"
+  ],
+  "unknowns": [
+   "C-S-H floc drying shrinkage",
+   "C-S-H dehydration to 550 C"
+  ],
+  "parents": [
+   "SYS-009-d5b343"
+  ],
+  "layers": [
+   {
+    "name": "AT+chromite",
+    "thickness_mm": 55,
+    "material": {
+     "solids": {
+      "AT": 0.9,
+      "CHR": 0.1
+     },
+     "bulk_density": 450,
+     "bond": "pressed"
+    }
+   },
+   {
+    "name": "C-S-H + hematite",
+    "thickness_mm": 45,
+    "material": {
+     "solids": {
+      "CSI": 0.7,
+      "FE": 0.3
+     },
+     "bulk_density": 150,
+     "bond": "pressed",
+     "service_C": 600
+    }
+   }
+  ]
+ },
+ "operator": "adjust_blend",
+ "hypothesis": "From the last lesson: size the hot layer on interface temperature. The clay drops ~9 K/mm at this flux, so 55 mm should put the interface near 520 C; flux rises to ~500 W/m2 at 100 mm, ~$42/m2. If so the C-S-H route gives nothing over the DE graded wall and costs more.",
+ "forecast": {
+  "q_W_m2": 500,
+  "usd_per_m2": 42,
+  "expected_failure_mode": "C-S-H adds cost and a made material for no gain over DE",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L007"
+ ]
+}

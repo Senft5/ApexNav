@@ -1,0 +1,47 @@
+{
+ "candidate": {
+  "name": "DE 60 / milled attapulgite 30 / chromite 10, pressed 320 kg/m3",
+  "lineage": "DE",
+  "category": "dry_body",
+  "form": "dry-pressed powder in the cavity",
+  "processing": [
+   "mill attapulgite granules",
+   "dry blend",
+   "press to 320 kg/m3"
+  ],
+  "unknowns": [
+   "attapulgite milling",
+   "void fill fraction",
+   "chromite optics"
+  ],
+  "parents": [
+   "DE-001-8a659f",
+   "CLAY-002-87e48d"
+  ],
+  "material": {
+   "solids": {
+    "DE": 0.6,
+    "AT": 0.3,
+    "CHR": 0.1
+   },
+   "bulk_density": 320,
+   "bond": "pressed"
+  }
+ },
+ "operator": "merge_mechanisms",
+ "hypothesis": "L003+L006+L009: put a 60 m2/g needle clay into the inter-frustule voids so that the 6-um voids become sub-micron, and add an absorber for radiation. If the fines fill >= 70 % of the voids the body should approach the attapulgite compact. Expect ~0.088 at ~$0.45/L.",
+ "forecast": {
+  "k816_mid": 0.088,
+  "k816_low": 0.068,
+  "k816_high": 0.11,
+  "cost_per_L": 0.45,
+  "expected_failure_mode": "fines do not fill the voids; frustule skeleton conducts",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L003",
+  "L006",
+  "L009"
+ ]
+}

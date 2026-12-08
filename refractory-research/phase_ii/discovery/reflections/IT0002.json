@@ -1,0 +1,6 @@
+{
+ "outcome": "confirmed",
+ "cause": "Model 0.209 vs vendor 0.19-0.20. Same structure of the result as perlite: conduction 0.082, radiation 0.127.",
+ "lessons": [],
+ "next": "none"
+}

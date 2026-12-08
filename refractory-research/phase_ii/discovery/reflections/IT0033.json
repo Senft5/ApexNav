@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.048 at 10 hPa: conduction collapses to 0.014, radiation 0.034 remains. Rough vacuum makes every cheap opacified powder a ~0.05 material; the obstacle is the hot hermetic jacket, not the powder.",
+ "lessons": [
+  {
+   "text": "At 10 hPa any opacified cheap powder (DE, fine perlite) is ~0.05 at 816 C; pore size no longer matters much. The limiting problems are engineering ones: hermetic hot steel jacket, outgassing, hydrogen permeation (G13).",
+   "scope": "NONAIR",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "none"
+}

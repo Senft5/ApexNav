@@ -1,0 +1,38 @@
+{
+ "candidate": {
+  "name": "In-situ MgO pseudomorph from light magnesium carbonate, 150 kg/m3 fired + 20 % hematite",
+  "lineage": "OXD",
+  "category": "dry_body",
+  "form": "pressed carbonate powder decomposed in place on first firing",
+  "processing": [
+   "press light basic magnesium carbonate + opacifier to ~300 kg/m3",
+   "first firing: decompose 350-550 C (56 % mass loss)"
+  ],
+  "unknowns": [
+   "surface area of MgO after 816 C (assumed 40 m2/g)",
+   "shrinkage on decomposition",
+   "rehydration in humid air"
+  ],
+  "parents": [],
+  "material": {
+   "solids": {
+    "MGC": 0.8,
+    "FE": 0.2
+   },
+   "bulk_density": 150,
+   "bond": "pressed"
+  }
+ },
+ "operator": "seed",
+ "hypothesis": "MgO pseudomorphs keep nanopores; at 150 kg/m3 and 40 m2/g the hydraulic pore is ~650 nm (effective ~2 um): gas ~0.045. Crystalline MgO is a good conductor (~8 W/mK hot) so the coupled term is high. Expect ~0.12 and ~$1.9/L: a failure on both axes.",
+ "forecast": {
+  "k816_mid": 0.12,
+  "k816_low": 0.09,
+  "k816_high": 0.15,
+  "cost_per_L": 1.9,
+  "expected_failure_mode": "MgO solid conductivity; cost of the 56 % mass loss",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": []
+}

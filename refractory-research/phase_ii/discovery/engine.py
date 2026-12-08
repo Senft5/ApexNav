@@ -28,7 +28,7 @@ from pathlib import Path
 from phase_ii.models import material, system, structure, gases, components
 
 HERE = Path(__file__).resolve().parent
-MODEL_VERSION = "p2-model-1.1"
+MODEL_VERSION = "p2-model-1.5"
 T816 = 816.0 + 273.15
 EVAL_T_C = (400.0, 600.0, 816.0, 1000.0)
 LINEAGES = ("REF", "FS", "CLAY", "CSH", "OXD", "RAD", "DE", "LAM", "SYS", "NONAIR", "BENCH")
@@ -37,7 +37,8 @@ OPERATORS = ("seed", "add_precursor", "remove_precursor", "substitute_precursor"
              "change_binder", "transform_precursor", "change_processing", "change_particle_geometry",
              "change_architecture", "localise_function", "merge_mechanisms", "split_mechanisms", "restart_family",
              "change_density", "change_atmosphere")
-EXCLUDED = {"calcium aluminate cement": "user constraint", "asbestos": "hazard", "chromate": "hazard", "lead": "hazard"}
+EXCLUDED = {"calcium aluminate": "user constraint", "ciment fondu": "user constraint", "asbestos": "hazard",
+            "chromate": "hazard", "lead oxide": "hazard", "litharge": "hazard", "red lead": "hazard", "lead frit": "hazard"}
 PORE_FORMERS = ("foam", "floc_dry", "burnout", "freeze_cast", "in_situ_decomposition")
 K_THRESH = (0.05, 0.08, 0.10, 0.12, 0.15, 0.20)
 COST_BANDS = (0.10, 0.25, 0.50, 1.0, 2.0, 4.0)
@@ -123,8 +124,12 @@ class Ledger:
 
     # ---- helpers
     def iteration(self, it_id):
-        ev = [e for e in self.events() if e["iteration"] == it_id]
-        return {e["event"]: e for e in ev}
+        """Latest event of each kind for an iteration (older evaluations stay in the ledger)."""
+        out = {}
+        for n, e in enumerate(self.events()):
+            if e["iteration"] == it_id:
+                out[e["event"]] = dict(e, _order=n)
+        return out
 
     def candidate(self, cid):
         for c in self.candidates():
@@ -142,7 +147,7 @@ def validate_candidate(c: dict):
         raise EngineError(f"lineage must be one of {LINEAGES}")
     if c["category"] not in CATEGORIES:
         raise EngineError(f"category must be one of {CATEGORIES}")
-    text = _canon(c).lower()
+    text = _canon({k: c.get(k) for k in ("form", "processing", "wet", "material", "layers")}).lower()
     for word, why in EXCLUDED.items():
         if word in text:
             raise EngineError(f"excluded ingredient or term '{word}' ({why})")
@@ -282,7 +287,17 @@ def _material_eval(m: dict, processing, max_fidelity=3):
     for i, w in sol.items():
         if w > 0.02 and p[i]["t_limit_C"] < 816.0:
             vetoes.append(f"{i} is above its {p[i]['t_limit_C']:.0f} C limit at an 816 C mean (usable only in a cooler layer)")
-    out.update(fidelity=3, vetoes=vetoes)
+    # out-of-domain reasons that make a result inconclusive (kept apart from process vetoes)
+    ood = []
+    w_op = sum(w for i, w in sol.items() if p[i]["family"] == "opacifier")
+    if w_op > material.OPACIFIER_MAX_VALIDATED + 1e-9:
+        ood.append(f"opacifier loading {100 * w_op:.0f} wt% exceeds the {100 * material.OPACIFIER_MAX_VALIDATED:.0f} wt% maximum of the "
+                   "validation data; the model also leaves opacifier grains out of the solid path")
+    if out["bound_check"] != "ok":
+        ood.append(out["bound_check"])
+    if press > 9e4 and parts["conduction"] < 0.98 * kg_free and parts["D1_nm"] > 1000.0:
+        ood.append("conduction below the free-gas value with pores wider than 1 um: outside what any structure can do")
+    out.update(fidelity=3, vetoes=vetoes, ood=ood)
     return out
 
 
@@ -290,16 +305,41 @@ def evaluate(led: Ledger, it_id: str, max_fidelity: int = 3):
     rec = led.iteration(it_id)
     if "proposal" not in rec:
         raise EngineError(f"{it_id}: no proposal on record; a forecast must exist before evaluation")
-    if "evaluation" in rec:
-        raise EngineError(f"{it_id}: already evaluated (evaluations are immutable; propose a new candidate instead)")
+    if "evaluation" in rec and rec["evaluation"]["model_version"] == MODEL_VERSION:
+        raise EngineError(f"{it_id}: already evaluated with {MODEL_VERSION} (evaluations are immutable; "
+                          "a new evaluation is only appended when the model version has changed)")
     c = led.candidate(rec["proposal"]["candidate"])
     result = _evaluate_candidate(c, max_fidelity)
     led._append(led.f_iter, dict(event="evaluation", iteration=it_id, candidate=c["id"], model_version=MODEL_VERSION,
+                                 supersedes_model=rec["evaluation"]["model_version"] if "evaluation" in rec else None,
                                  result=result, time=_now()))
     return result
 
 
+def reevaluate_stale(led: Ledger):
+    """Append a new evaluation, with the current model, to every iteration last evaluated with an older one."""
+    done = []
+    for it in dict.fromkeys(e["iteration"] for e in led.events()):
+        rec = led.iteration(it)
+        if "evaluation" in rec and rec["evaluation"]["model_version"] != MODEL_VERSION:
+            old = rec["evaluation"]["result"]
+            new = evaluate(led, it)
+            done.append(dict(iteration=it, candidate=rec["proposal"]["candidate"], old_k816=old.get("k816_mid", old.get("q_mid")),
+                             new_k816=new.get("k816_mid", new.get("q_mid")), status=new.get("status")))
+    return done
+
+
+SUPPORTED_ARCH = (None, "isotropic", "layered_wall")
+
+
 def _evaluate_candidate(c: dict, max_fidelity: int = 3):
+    if c.get("architecture") not in SUPPORTED_ARCH:
+        k_air = gases.k0("air", T816)
+        return dict(status="not_evaluable", fidelity=0, reason=(
+            f"no validated model for architecture '{c['architecture']}'. Only a bound can be stated: in air at 1 atm any "
+            f"structure whose gaps or pores are wider than ~10 um conducts at least the still-air value "
+            f"{k_air:.4f} W/mK at 816 C (Wiener series bound), before radiation and solid paths."),
+            bound_k816_min=round(k_air, 4))
     try:
         if "material" in c:
             res = _material_eval(c["material"], c["processing"], max_fidelity)
@@ -326,8 +366,8 @@ def reflect(led: Ledger, it_id: str, r: dict):
     rec = led.iteration(it_id)
     if "evaluation" not in rec:
         raise EngineError(f"{it_id}: evaluate before reflecting")
-    if "reflection" in rec:
-        raise EngineError(f"{it_id}: reflection already recorded")
+    if "reflection" in rec and rec["reflection"]["_order"] > rec["evaluation"]["_order"]:
+        raise EngineError(f"{it_id}: reflection already recorded for the latest evaluation")
     for key in ("outcome", "cause", "lessons"):
         if key not in r:
             raise EngineError(f"reflection missing '{key}'")
@@ -378,7 +418,7 @@ def rows(led: Ledger, scope="main"):
     cands = {c["id"]: c for c in led.candidates()}
     by = {}
     for e in led.events():
-        by.setdefault(e["iteration"], {})[e["event"]] = e
+        by.setdefault(e["iteration"], {})[e["event"]] = e  # the latest event of each kind wins
     out = []
     for it, rec in by.items():
         c = cands[rec["proposal"]["candidate"]]
@@ -397,7 +437,7 @@ def frontier(led: Ledger, scope="main"):
         if not ev or ev["result"].get("status") != "ok":
             continue
         res, c = ev["result"], r["candidate"]
-        ok = not res.get("vetoes")
+        ok = not res.get("vetoes") and not res.get("ood")
         if "k816_high" in res:
             pts[c["category"]].append(dict(id=c["id"], name=c["name"], x=res["cost_per_L"], y=res["k816_high"],
                                            k816_mid=res["k816_mid"], acceptable=ok, n_flags=len(res.get("flags", []))))
@@ -472,18 +512,21 @@ def resume(led: Ledger):
         by.setdefault(e["iteration"], set()).add(e["event"])
     pend_eval = [it for it, s in by.items() if "evaluation" not in s]
     pend_refl = [it for it, s in by.items() if "evaluation" in s and "reflection" not in s]
+    stale = [it for it in by if led.iteration(it).get("evaluation", {}).get("model_version", MODEL_VERSION) != MODEL_VERSION]
     nxt = (f"evaluate {pend_eval[0]}" if pend_eval else f"reflect on {pend_refl[0]}" if pend_refl
            else "propose the next candidate (see next-context)")
     return dict(integrity="ok" if not problems else problems, candidates=len(led.candidates()), iterations=len(by),
-                lessons=len(led.lessons()), pending_evaluation=pend_eval, pending_reflection=pend_refl, next_action=nxt)
+                lessons=len(led.lessons()), pending_evaluation=pend_eval, pending_reflection=pend_refl,
+                evaluated_with_older_model=stale, model_version=MODEL_VERSION, next_action=nxt)
 
 
 def replay(led: Ledger):
     """Recompute every stored evaluation with the current models; report any difference."""
     diffs = []
-    for e in led.events():
-        if e["event"] != "evaluation":
-            continue
+    for it in dict.fromkeys(e["iteration"] for e in led.events()):
+        e = led.iteration(it).get("evaluation")
+        if not e or e["model_version"] != MODEL_VERSION:
+            continue  # older-model evaluations are history; `resume` lists them
         new = _evaluate_candidate(led.candidate(e["candidate"]))
         if _canon(new) != _canon(e["result"]):
             diffs.append(dict(iteration=e["iteration"], stored_model=e["model_version"], current_model=MODEL_VERSION))
@@ -500,8 +543,9 @@ def main(argv=None):
     a = sub.add_parser("run"); a.add_argument("file", help="proposal JSON: propose and evaluate in one step")
     a = sub.add_parser("next-context"); a.add_argument("--lineage"); a.add_argument("--scope", default="main")
     a = sub.add_parser("frontier"); a.add_argument("--scope", default="main")
-    sub.add_parser("resume"); sub.add_parser("verify"); sub.add_parser("replay")
+    sub.add_parser("resume"); sub.add_parser("verify"); sub.add_parser("replay"); sub.add_parser("reevaluate-stale")
     a = sub.add_parser("show"); a.add_argument("iteration")
+    sub.add_parser("benchmark", help="search-policy comparison (random, evolution, Bayesian, LLM ledgers); see benchmark.py")
     args = ap.parse_args(argv)
     led = Ledger(args.ledger)
     try:
@@ -527,6 +571,11 @@ def main(argv=None):
         elif args.cmd == "replay":
             d = replay(led); print("deterministic: all stored evaluations reproduced" if not d else json.dumps(d, indent=1))
             return 0 if not d else 1
+        elif args.cmd == "reevaluate-stale":
+            print(json.dumps(reevaluate_stale(led), indent=1))
+        elif args.cmd == "benchmark":
+            from . import benchmark as _b
+            _b.main()
         elif args.cmd == "show":
             print(json.dumps(led.iteration(args.iteration), indent=1))
     except EngineError as exc:

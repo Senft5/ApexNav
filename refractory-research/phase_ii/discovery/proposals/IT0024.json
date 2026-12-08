@@ -1,0 +1,39 @@
+{
+ "candidate": {
+  "name": "Sodium bentonite 90 / chromite 10, pressed 850 kg/m3",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "dry-pressed powder",
+  "processing": [
+   "blend",
+   "press"
+  ],
+  "unknowns": [
+   "external surface area of dry bentonite (assumed 40 m2/g)",
+   "bentonite contains sodium: chromite + alkali"
+  ],
+  "parents": [],
+  "material": {
+   "solids": {
+    "BT": 0.9,
+    "CHR": 0.1
+   },
+   "bulk_density": 850,
+   "bond": "pressed"
+  }
+ },
+ "operator": "seed",
+ "hypothesis": "Bentonite is the cheapest clay ($0.5/kg) but only packs dense (loose ~800). At 850 kg/m3 the solid fraction is 32 vol%: expect conduction ~0.10 and total ~0.115 at ~$0.6/L - a failure that shows why low loose density matters.",
+ "forecast": {
+  "k816_mid": 0.115,
+  "k816_low": 0.09,
+  "k816_high": 0.14,
+  "cost_per_L": 0.6,
+  "expected_failure_mode": "solid conduction at 32 vol%",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L005"
+ ]
+}

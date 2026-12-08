@@ -1,0 +1,30 @@
+{
+ "candidate": {
+  "name": "Reference wall: loose perlite 171 mm (vendor table)",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "pour"
+  ],
+  "unknowns": [],
+  "parents": [],
+  "layers": [
+   {
+    "name": "perlite",
+    "thickness_mm": 171,
+    "component": "PERLITE_LOOSE_128"
+   }
+  ]
+ },
+ "operator": "seed",
+ "hypothesis": "Phase I cheapest wall: 600 W/m2 at 171 mm for $33/m2.",
+ "forecast": {
+  "q_W_m2": 600,
+  "usd_per_m2": 33,
+  "expected_failure_mode": "thickness",
+  "confidence": "high"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": []
+}

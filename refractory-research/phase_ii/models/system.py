@@ -21,16 +21,22 @@ T_AMB = 298.15
 Q_TARGET = 600.0
 
 
+_KCACHE = {}
+
+
 def _layer_k(spec, scenario):
     if "component" in spec:
         f = components.kfun(spec["component"])
         mult = {"low": 0.9, "mid": 1.0, "high": 1.1}[scenario]
         return lambda T: mult * f(T)
     mat = spec["material"]
-    grid = np.linspace(300.0, 1400.0, 12)
-    idx = {"low": 0, "mid": 1, "high": 2}[scenario]
-    vals = np.array([material.k_scenarios(mat, float(T))[idx] for T in grid])
-    return lambda T: float(np.interp(T, grid, vals))
+    key = json.dumps(mat, sort_keys=True)
+    if key not in _KCACHE:  # one grid per material, all three scenarios
+        grid = np.linspace(300.0, 1400.0, 12)
+        _KCACHE[key] = (grid, np.array([material.k_scenarios(mat, float(T))[:3] for T in grid]))
+    grid, vals = _KCACHE[key]
+    col = vals[:, {"low": 0, "mid": 1, "high": 2}[scenario]]
+    return lambda T: float(np.interp(T, grid, col))
 
 
 def layer_limit_C(spec):

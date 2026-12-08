@@ -1,0 +1,45 @@
+{
+ "candidate": {
+  "name": "Fumed silica 20 / attapulgite 65 / hematite 12 / fibre 3, pressed 400 kg/m3",
+  "lineage": "FS",
+  "category": "bonded_body",
+  "form": "dry-pressed tile",
+  "processing": [
+   "mill",
+   "blend",
+   "press"
+  ],
+  "unknowns": [
+   "dispersion of fumed silica among needles"
+  ],
+  "parents": [
+   "REF-003-64a1c5",
+   "CLAY-002-87e48d"
+  ],
+  "material": {
+   "solids": {
+    "FS": 0.2,
+    "AT": 0.65,
+    "FE": 0.12,
+    "GF": 0.03
+   },
+   "bulk_density": 400,
+   "bond": "pressed"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "Replace silica fume (which sinters above 650 C, L002) by attapulgite, which keeps its area to 750 C (A07). Expect ~0.060 at ~$2.3/L, with a narrower high case than T1 because there is no fume penalty.",
+ "forecast": {
+  "k816_mid": 0.06,
+  "k816_low": 0.043,
+  "k816_high": 0.085,
+  "cost_per_L": 2.3,
+  "expected_failure_mode": "dispersion; attapulgite structure collapses (amorphises) at 750 C although area is kept",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L002",
+  "L006"
+ ]
+}

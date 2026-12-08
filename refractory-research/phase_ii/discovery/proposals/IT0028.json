@@ -1,0 +1,42 @@
+{
+ "candidate": {
+  "name": "Gel-grade attapulgite 90 / chromite 10, pressed 500 kg/m3 (2x loose)",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "dry-pressed powder",
+  "processing": [
+   "dry blend",
+   "press to 2x loose density"
+  ],
+  "unknowns": [
+   "loose density and price of gel-grade attapulgite (assumed 250 kg/m3, $2/kg)",
+   "surface area after firing"
+  ],
+  "parents": [
+   "CLAY-004-e35c52"
+  ],
+  "material": {
+   "solids": {
+    "ATG": 0.9,
+    "CHR": 0.1
+   },
+   "bulk_density": 500,
+   "bond": "pressed"
+  }
+ },
+ "operator": "change_grade",
+ "hypothesis": "L019: a clay that is light when loose can be pressed to 2x loose and still be 500 kg/m3, removing agglomerate voids. Expect conduction ~0.058 and total ~0.076, conservative ~0.10, at ~$1.1/L (assumed price).",
+ "forecast": {
+  "k816_mid": 0.076,
+  "k816_low": 0.055,
+  "k816_high": 0.1,
+  "cost_per_L": 1.1,
+  "expected_failure_mode": "assumed loose density and price",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L019",
+  "L020"
+ ]
+}
