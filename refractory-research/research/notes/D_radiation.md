@@ -145,7 +145,7 @@ D03 (MEAS; 60/20/20 Aerosil fumed silica / glass fibre 10 µm × 3 mm / SiC 3.3 
 | B (W·kg/(m⁴K⁴)) | 2.8e-9 | 0.8e-9 | 3.1e-9 | Table 2.4 |
 | k in air, 100–600 °C | < 0.031 W/(m·K) for all (GRAPH, Fig. 2.3, ±0.002); hydrophobic ≈ 0.018 below 300 °C | | | Fig. 2.3 |
 
-Chapter 3 of D03: compact with SiC 1.9 µm (5.4 m²/g), ~350 kg/m³, 87 % porosity: 0.042 W/(m·K) (0.033 with 5 % hydrophobic silica added); a porous silica layer with ~100 nm pores forms on the fibres. (MEAS; temperature of these two values not re-checked — treat as indicative.)
+Chapter 3 of D03 (MEAS, laser flash + DSC near 300 K; 60/20/20 with SiC 3.3 µm; ~350 kg/m³, ~87 % porosity, Table 3.3): 0.042 W/(m·K) with hydrophilic silica only, 0.033 W/(m·K) when 5 % of the silica is hydrophobic. These are room-temperature laser-flash values and are higher than the Chapter 2 values; do not mix the two methods. Chapter 1 (p. 8): the fumed-silica layer coated on the fibres is ~2 µm thick with ~100 nm pores. Chapter 4 of D03: a 60/20/20 silica compact with SiC 1.9 µm (5.4 m²/g), ~390 kg/m³, was the test specimen for the measuring method; fumed-alumina / ceramic-fibre / SiC (15 mass%, 1.9 µm) compacts gave 0.036–0.042 W/(m·K) over 100–350 °C depending on milling conditions (MEAS, Fig. 4.11).
 
 D04 / D05 NIST microporous board (MEAS, guarded hot plate, silica:ilmenite:fibre ≈ 60:35:5, cured at 900 °C):
 
@@ -282,7 +282,7 @@ So even a 1 µm effective pore leaves the gas term at ~0.040 W/(m·K) at 816 °C
 | Largest pores of fumed-silica core | ~300 nm | stated | D42 |
 | Manufacturer statement for 300 kg/m³ microporous board | pores < ~100 nm | stated (manufacturer via NIST) | D05 |
 | Pore size needed to suppress air conduction at 20 °C | < 65 nm | stated | D07/D08 |
-| Porous silica layer formed on fibres | ~100 nm pores | MEAS | D03 Ch. 3 |
+| Porous fumed-silica layer coated on glass fibres | layer thickness ~2 µm; pore size ~100 nm (microscopy, authors' earlier work) | MEAS (as cited by the author) | D03 Ch. 1 (p. 8) |
 
 ### c5. Gas–solid coupling
 
@@ -345,3 +345,266 @@ An unopacified 300 kg/m³ silica compact would exceed the whole 0.08 W/(m·K) bu
 | Fumed-silica VIP cores | ~300 K | solid ≈ 3 mW/(m·K); gas at 1 atm from P½ ≈ 630–686 hPa; radiation from E ≈ 5 000–8 600 m⁻¹ | MEAS-fit | D06 Tables 17–18 |
 
 No opened source gives a measured three-way split at 800–1000 °C. Optimum density: only the D05-derived trend above (≈ 500 kg/m³ at 800 K for e ≈ 51 m²/kg, rising with T and falling with better opacification, since D_opt ∝ sqrt(T³/e) under the linear-solid assumption).
+
+---
+
+## (d) Opacifier stability in air at 800–1200 °C
+
+### d1. Silicon carbide
+
+Primary data, D26 (MEAS; thermogravimetry in flowing O2, 100 NmL/min, heating 10 °C/min to 1200 °C then 10 min hold; Fujimi α-SiC powders with D50 = 0.37, 5.35, 15.7, 31.7, 48.4, 248 µm). Note the atmosphere is pure O2, not air; I expect rates in dry air to be somewhat lower (my inference, not sourced).
+
+| Observation | Value | Label |
+|---|---|---|
+| Free-carbon burn-off | ~700 °C | MEAS |
+| Onset of SiC surface oxidation | ≈ 840 °C (0.37 µm) to ≈ 1040 °C (48.4 µm); generally 800–1000 °C | GRAPH, ±20 °C |
+| Mass gain by end of run, 5.35 µm powder | ≈ +2.3 % | GRAPH, ±15 % relative |
+| Mass gain by end of run, 15.7 µm powder | ≈ +0.37 % | GRAPH, ±15 % relative |
+| Mass gain by end of run, 248 µm powder | ≈ 0 | GRAPH |
+| Mass gain over 800 → 1200 °C (Fig. 4) | ≈ 12 % (0.37 µm), ≈ 2.5 % (5.35 µm), ≈ 0.02 % (248 µm) | GRAPH, ±15 % relative |
+| Oxide layer thickness after the run | ≈ 15–45 nm; growth rate ≈ 0.8–2.3 nm/min, independent of particle size | MEAS-derived by the authors |
+| Reference quoted by the authors | 172 nm after 2.5 h at 1200 °C on single crystal (Zheng) | SECONDARY |
+| Apparent activation energy, 1050–1150 °C | 130.8 kJ/mol (15.7 µm), 163.3 kJ/mol (5.35 µm) | MEAS |
+
+DERIVED: full conversion SiC → SiO2 is a mass gain of +49.85 % (molar masses 40.096 → 60.084 g/mol). A gain of 2.3 % therefore means ≈ 4.6 % of the SiC converted in a single ~40 min ramp to 1200 °C in O2 for a 5 µm powder; 12 % gain for 0.37 µm powder means ≈ 24 % converted.
+
+Supporting sources:
+
+- D27 (review): at 500–800 °C a porous silica scale forms; kinetics are parabolic for thick scales / long times and linear for thin scales / short times; black SiC powder parabolic activation energy 209 kJ/mol over 1000–1200 °C; cristobalite forms above ~1200 °C; wet oxidation is roughly ten times faster than dry; alkali and aluminium impurities raise the rate.
+- D28 (abstract): SiC powder oxidised at 600–850 °C follows parabolic kinetics; oxide is thicker in wet air.
+- D25 (abstract): in fumed-alumina/fibre/SiC compacts, the sharp rise in conductivity after heating to 1200 °C is attributed to sintering and to SiC surface oxidation (loss of opacification).
+- D23 (VENDOR): the vendor sells a SiC-free 1000 °C grade "often required in glass industry", which indicates that SiC is not acceptable in some atmospheres/contacts; the datasheet does not say why.
+
+Reading for the project: at 816 °C mean with a hot face possibly at 1000–1100 °C, 2–3 µm SiC is at the edge of its passive-oxidation onset. Oxidation is self-limiting (parabolic) and the product is silica, which is chemically compatible, but the oxidised shell no longer absorbs at 2–5 µm, so opacification on the hot face decays with time. Finer SiC (< 1 µm) oxidises several times faster per unit mass. Alkali from a silicate binder and water vapour both accelerate it (D27). No long-duration (hundreds of hours) isothermal data for 2–5 µm SiC in air at 800–1000 °C were found in opened sources — this needs a test.
+
+### d2. Ilmenite (FeTiO3)
+
+- D29 (abstract, MEAS): after 24 h in O2 the products are pseudorutile (Fe2Ti3O9) + hematite below ~800 °C, and pseudobrookite (Fe2TiO5) + rutile above; activation energy 50.2 ± 3.0 kcal/mol above 525 °C.
+- SNIPPET (not opened): parabolic kinetics reported over 600–970 °C.
+- D04: the NIST candidate SRM board with ~35 wt% ilmenite was cured at 900 °C and then showed stable, reproducible conductivity to 723 K. The opacifier in that board is therefore already the oxidised assemblage (Fe(III) titanates + hematite/rutile), and the e ≈ 51 m²/kg derived in section b applies to the oxidised product.
+- D34, D35 (PATENT): ilmenite and zirconium silicate are named as the preferred opacifiers for radiant-heater insulation.
+
+Reading: ilmenite does not stay ilmenite in air above ~600 °C, but the oxidised products remain effective opacifiers and the change is completed in a single firing. It is the cheapest opacifier with a measured board-level track record to at least 450 °C mean after a 900 °C cure.
+
+### d3. Magnetite (Fe3O4) and hematite
+
+- D30 (introduction, citing literature): 4 Fe3O4 + O2 → 6 γ-Fe2O3 → 6 α-Fe2O3; maghemite persists below ~300 °C, hematite forms faster above 300 °C; air oxidation of fine magnetite complete within 15 min at 180 °C (cited Swaddle & Oltmann).
+- Consequence: a magnetite opacifier (k ≈ 1.1–1.3 at 2–8 µm, section e — a strong broadband absorber) converts to hematite (k ≈ 0.03 by Querry at 2–8 µm — weak absorber, high n ≈ 2.6, acts mainly by scattering) in air service at 816 °C. Magnetite's advantage is only retained in sealed/evacuated low-temperature panels (as in the VIP core of D07). For this project, model iron oxide as hematite.
+
+### d4. Titania
+
+- D31 (tertiary, citing Hanaor & Sorrell 2011): anatase → rutile occurs between 550 and ~1000 °C depending on dopants, impurities and morphology. At 816 °C mean, anatase opacifier will convert at least on the hot side; rutile has higher n (≈ 2.4–2.7 at 2–3 µm vs ≈ 2.3–2.4 for anatase, section e), so conversion does not hurt scattering, but the accompanying crystal growth/densification could change particle size. Specify rutile from the start.
+- D22: Min-K TE-1400/1800/2000 use ≈ 15.8 wt% TiO2 as the opacifier; the Teledyne evaluation preferred titania over Cr2O3 (Microtherm 20 CR) on chemical-compatibility grounds for its application.
+
+### d5. Zircon and zirconia
+
+- D32 (tertiary): gives n ≈ 1.92–2.0 and describes zircon as heat resistant, but gives no dissociation temperature. **The zircon dissociation temperature was not sourced in this session** (planned query not executed).
+- D33–D35 (PATENT): zirconium silicate is a preferred opacifier; D33 examples use 41.5 % / 37.5 % zirconium silicate, or 30.5 % SiC, plus 0.5 % B4C at 320 kg/m³, heat-treated 1 h at 800 °C.
+- D15 (MEAS): ZrO2-opacified aerogel composites showed a higher radiative share (25.7 %) than SiC-opacified ones (9–11 %) at similar temperature — ZrO2 is a pure scatterer (k < 0.004 up to 8 µm, section e) and is less effective per unit mass than SiC.
+
+### d6. Patent statements on opacifier choice and loading (PATENT, D33–D35)
+
+- Opacifiers listed: ilmenite, rutile / titanium dioxide, silicon carbide, iron(II)/iron(III) mixed oxide, chromium dioxide, zirconium oxide, manganese dioxide, iron oxide, zirconium silicate.
+- Preferred: SiC, rutile, ilmenite, zirconium silicate (D33: SiC "particularly"); ilmenite and zirconium silicate (D34, D35).
+- Loading 5–50 wt%, preferably 20–40 wt%.
+- Selection criterion: "absorption maximum in the infrared region between 1.5 and 10 µm".
+- Typical moulding: 250–350 g/l, < 0.025 W/(m·K) (temperature of that figure not stated in my notes; presumably near room temperature), electrical resistance > 2000 MΩ (D34).
+- Hardening 500–980 °C; use to 1200 °C (D33).
+- No opacifier particle sizes are given in any of the three patents.
+
+### d7. Not sourced in this session (open gaps — do not treat as settled)
+
+- Fluxing of silica by iron oxide + alkali (liquid-formation temperatures in Fe2O3–SiO2–Na2O/K2O): no source opened.
+- Electrical conductivity of SiC- or iron-oxide-opacified boards at temperature and risk near heating elements: only the D34 resistance requirement (> 2000 MΩ, a patent target for radiant-heater use) and the existence of SiC-free vendor grades (D23) were found. No measured high-temperature resistivity.
+- Long-term (≥ 100 h) drift of e or k for SiC-opacified boards at 800–1000 °C in air.
+- Zircon dissociation temperature; reaction of zircon with alkali silicate binders.
+- Stability of Mn oxides, Cr2O3 (apart from the D22 compatibility remark), mica, kaolin and K2Ti6O13 as opacifiers.
+
+---
+
+## (e) Refractive-index (n + ik) sources, values, and verified raw-data URLs
+
+All values below are my linear interpolation of the downloaded tables at 2, 3, 5 and 8 µm (format n / k; k omitted where the dataset gives n only). They are room-temperature data unless stated. Thin-film data differ from bulk crystal data; the specimen type is given.
+
+### e1. URL patterns verified in this session (HTTP 200)
+
+refractiveindex.info database, two equivalent hosts:
+
+- `https://refractiveindex.info/database/data/main/SiC/nk/Larruquert.yml`
+- `https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/master/database/data/main/SiC/nk/Larruquert.yml`
+- Catalogue of all entries: `https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/master/database/catalog-nk.yml`
+
+General pattern: `<host>/database/data/<shelf>/<BOOK>/nk/<PAGE>.yml`.
+
+Files verified to return 200 on both hosts (path after `database/data/`):
+
+| Material | Paths |
+|---|---|
+| SiC | `main/SiC/nk/Larruquert.yml`, `main/SiC/nk/Wang-4H-o.yml`, `main/SiC/nk/Wang-6H-o.yml`, `main/SiC/nk/Shaffer.yml` |
+| TiO2 | `main/TiO2/nk/Kischkat.yml`, `main/TiO2/nk/Siefke.yml`, `main/TiO2/nk/Franta.yml`, `main/TiO2/nk/Devore-o.yml`, `main/TiO2/nk/Bond-o.yml`, `main/TiO2/nk/Bond-e.yml` |
+| Fe2O3 (hematite) | `main/Fe2O3/nk/Querry-o.yml`, `main/Fe2O3/nk/Querry-e.yml` |
+| Fe3O4 (magnetite) | `main/Fe3O4/nk/Querry.yml` |
+| SiO2 (amorphous) | `main/SiO2/nk/Kischkat.yml`, `main/SiO2/nk/Franta.yml`, `main/SiO2/nk/Franta-300C.yml`, `main/SiO2/nk/Popova.yml`, `main/SiO2/nk/Malitson.yml` |
+| Al2O3 | `main/Al2O3/nk/Querry-o.yml`, `main/Al2O3/nk/Kischkat.yml`, `main/Al2O3/nk/Franta.yml`, `main/Al2O3/nk/Malitson-o.yml` |
+| MgO | `main/MgO/nk/Stephens.yml`, `main/MgO/nk/Synowicki.yml` |
+| ZrO2 | `main/ZrO2/nk/Synowicki.yml`; `other/mixed crystals/ZrO2-Y2O3/nk/Wood.yml` (URL-encode the space as `%20`) |
+| B4C | `main/B4C/nk/Larruquert.yml` |
+| Kaolinite | `other/clays/kaolinite/nk/Querry.yml` |
+
+URLs that do NOT work (404) — do not use: `.../database/data-nk/main/SiC/Larruquert.yml` (either host), `.../database/library.yml`, `.../main/ZrO2/nk/Wood.yml`, `.../main/C/nk/Querry-Pyrolytic-o.yml`.
+
+The catalogue has no entries for ilmenite, zircon, K2Ti6O13, Cr2O3 or manganese oxides.
+
+ARIA (Oxford) archive, verified 200:
+
+- `https://eodg.atm.ox.ac.uk/ARIA/data_files/ARIA.zip` (whole archive)
+- `https://eodg.atm.ox.ac.uk/ARIA/data_files/Minerals/Rutile/Rutile_o-ray_(Zeidler_et_al_2011)/rutile_O_Zeidler_2011.ri`
+- `https://eodg.atm.ox.ac.uk/ARIA/data_files/Minerals/Rutile/Rutile_e-ray_(Zeidler_et_al_2011)/rutile_E_Zeidler_2011.ri`
+- `https://eodg.atm.ox.ac.uk/ARIA/data_files/Minerals/Hematite/Hematite_(Triaud_2005)/hematite_Triaud_2005.ri`
+- `https://eodg.atm.ox.ac.uk/ARIA/data_files/Minerals/Anatase/Anatase_(Zeidler_et_al_2011)/anatase_Zeidler_2011.ri` (this file holds k only; the separate o-ray and e-ray files inside the zip hold n and k)
+
+ARIA has no magnetite, ilmenite, zircon or SiC files. Column order differs between ARIA files (some are wavenumber, k, n) — read each header before use. The ARIA kaolinite file had a format I could not parse and was ignored.
+
+### e2. Values at 2, 3, 5, 8 µm (n / k)
+
+| Material, dataset (specimen; coverage) | 2 µm | 3 µm | 5 µm | 8 µm | Notes |
+|---|---|---|---|---|---|
+| SiC, Larruquert 2011 (sputtered amorphous film, 2.98 g/cm³; 0.006–131.7 µm) | 3.152 / 0.0149 | 3.108 / 0.0083 | 3.038 / 0.0211 | 2.864 / 0.123 | also 1 µm 3.26 / 0.095; 10 µm 2.709 / 0.405. Amorphous film: n is ~0.6 higher than crystalline SiC; not representative of α-SiC powder |
+| 4H-SiC, Wang 2013 (crystal; 0.405–5 µm; n only) | 2.554 | 2.529 | 2.444 | — | use for crystalline n below 5 µm |
+| TiO2, Kischkat 2012 (sputtered film; 1.54–14.29 µm) | 2.411 / 1.7e-4 | 2.368 / 5.4e-4 | 2.24 / 3.2e-3 | 1.867 / 0.031 | 10 µm 1.388 / 0.142 |
+| TiO2, Siefke 2016 (ALD film; 0.12–125 µm) | 2.265 | 2.229 | 2.119 / 1.9e-5 | 1.817 / 0.013 | |
+| TiO2, Franta 2015 (film) | 2.191 | 2.157 | 2.051 / 1.1e-3 | 1.737 / 0.035 | |
+| Rutile crystal, Bond 1965 (0.45–2.4 µm; n only) | n_o 2.424; n_e 2.67 | — | — | — | 1 µm: n_o 2.488, n_e 2.743. Devore 1951 covers 0.43–1.53 µm |
+| Rutile, Zeidler et al. 2011, ARIA, o-ray (0.466–36.2 µm) | 2.446 / 3.8e-4 | 2.41 / 5.8e-4 | 2.304 / 1.1e-3 | 2.01 / 0.015 | 10 µm 1.468 / 0.084. **Best rutile dataset for 1–15 µm** |
+| Rutile, Zeidler et al. 2011, ARIA, e-ray | 2.706 / 3.5e-4 | 2.677 / 1.1e-3 | 2.534 / 9.8e-4 | 2.141 / 0.011 | 10 µm 1.68 / 0.047 |
+| Anatase, Zeidler et al. 2011, ARIA, o-ray (from 2 µm) | 2.381 / 1.8e-4 | 2.340 / 6.3e-4 | 2.205 / 3.2e-3 | 1.812 / 0.018 | |
+| Anatase, Zeidler et al. 2011, ARIA, e-ray | 2.301 / 3.5e-3 | 2.277 / 5.7e-3 | 2.191 / 0.012 | 1.949 / 0.034 | |
+| Hematite, Querry 1985, o-ray (0.21–90.9 µm) | 2.665 / 0.031 | 2.65 / 0.032 | 2.587 / 0.031 | 2.409 / 0.036 | |
+| Hematite, Querry 1985, e-ray (0.21–55.6 µm) | 2.432 / 0.041 | 2.413 / 0.039 | 2.38 / 0.056 | 2.262 / 0.040 | |
+| Hematite, Triaud 2005, ARIA | 2.6 / 0.047 | 2.571 / 0.031 | 2.506 / 0.020 | 2.338 / 0.017 | |
+| Hematite, Longtin 1988, ARIA | 2.61 / ~1e-5 | 2.61 / ~1e-5 | — | — | **k disagrees with Querry and Triaud by about three orders of magnitude.** n is consistent. Hematite k in 2–5 µm is poorly known; Mie absorption results for hematite are correspondingly uncertain (scattering results are not) |
+| Magnetite, Querry 1985 (0.21–55.6 µm) | 2.545 / 1.08 | 2.991 / 1.19 | 3.388 / 1.23 | 3.574 / 1.33 | strong broadband absorber; converts to hematite in air (section d3) |
+| Wüstite FeO, Henning 1995, ARIA | 2.701 / 0.46 | 2.749 / 0.27 | 2.708 / 0.153 | 2.597 / 0.108 | not stable in air; for reference |
+| a-SiO2, Franta 2016 (fused-silica plate; 0.025–125 µm) | 1.438 / 1.3e-8 | 1.42 / 8.9e-6 | 1.339 / 4.8e-3 | 0.380 / 0.366 | 10 µm 2.527 / 0.083. A 300 °C dataset also exists (`Franta-300C.yml`) |
+| a-SiO2, Kischkat 2012 (film) | 1.438 / 4e-5 | 1.42 / 1.4e-4 | 1.347 / 7.6e-4 | 0.514 / 0.273 | film k at 2–3 µm is higher than bulk (OH, defects) |
+| a-SiO2, Popova 1972 (7–50 µm) | — | — | — | 0.387 / 0.334 | 10 µm 2.551 / 0.393 |
+| a-SiO2, Malitson 1965 (0.21–6.7 µm; n only) | 1.4381 | 1.4192 | 1.3405 | — | |
+| Al2O3 sapphire, Querry 1985, o-ray (0.21–55.6 µm) | 1.739 / 0.018 | 1.717 / 0.021 | 1.628 / 0.032 | 1.345 / 0.056 | k at 2–5 µm looks far too high for sapphire (compare Kischkat); treat these k as upper-limit artefacts of the reflectance method |
+| Al2O3, Kischkat 2012 (film) | 1.615 / 1.8e-4 | 1.595 / 6.7e-4 | 1.524 / 3.9e-3 | 1.286 / 0.035 | |
+| Al2O3 sapphire, Malitson, o-ray (0.2–5 µm; n only) | 1.7377 | 1.7122 | 1.6240 | — | |
+| Corundum, Zeidler et al. 2013, ARIA (from 6.67 µm; 300 / 551 / 738 / 928 K) | — | — | — | 1.33 / 0.021 (300 K); 1.357 / 0.042 (928 K) | one of the few temperature-dependent sets: k doubles from 300 to 928 K at 8 µm |
+| MgO, Synowicki & Tiwald 2004 (0.13–33 µm) | 1.707 / 8.7e-6 | 1.69 / 3.1e-5 | 1.636 / 1.6e-4 | 1.48 / 9.7e-4 | Stephens (n only) also available |
+| Cubic ZrO2, Synowicki (0.13–33 µm) | 2.099 | 2.078 | 2.011 / 5.6e-6 | 1.822 / 3.8e-3 | pure scatterer through 8 µm |
+| YSZ, Wood & Nassau 1982 (0.361–5.135 µm; n only) | 2.1016 | 2.0799 | 2.0125 | — | |
+| B4C, Larruquert 2012 (film; to 21.5 µm) | 3.199 / 0.054 | 3.157 / 0.024 | 3.114 / 0.021 | 3.031 / 0.028 | thin film; B4C oxidation in air is a known concern but was not sourced in this session |
+| Kaolinite, Querry 1987 (pressed pellet; 2.5–200 µm) | — | 1.374 / 0.039 | 1.355 / 0.066 | 1.076 / 0.096 | 10 µm 2.76 / 0.845. Kaolinite dehydroxylates on firing (general knowledge, not sourced in this session), so these room-temperature constants should not be assumed for fired material |
+
+Not found in any opened database: ilmenite, zircon, K2Ti6O13, Cr2O3, Mn oxides, mica, fired (meta)kaolin. Zircon n ≈ 1.92–2.0 (visible, D32) is the only figure.
+
+Temperature dependence: nearly all of the above are room-temperature data. Only `SiO2/nk/Franta-300C.yml` and the ARIA corundum set (to 928 K) are elevated-temperature. Using 300 K constants in a 1089 K Mie model is an unquantified approximation (phonon-band edges broaden and shift to longer wavelength; k in the transparent window rises).
+
+### e3. Crystalline SiC Lorentz-oscillator parameters — verification of ε∞ = 6.7, TO = 793 cm⁻¹, LO = 969 cm⁻¹, damping 4.76 cm⁻¹
+
+Model form (standard single-oscillator expression, written from general knowledge and not copied from a source): ε(ν) = ε∞ · (1 + (ν_LO² − ν_TO²) / (ν_TO² − ν² − iΓν)).
+
+What the opened sources say:
+
+| Parameter set | ν_TO (cm⁻¹) | ν_LO (cm⁻¹) | Damping (cm⁻¹) | ε∞ or strength | Source |
+|---|---|---|---|---|---|
+| Bohren & Huffman (1983) α-SiC, as quoted by Pitman et al. | 793 | 969.2 | Γ = 4.7 | not restated in the passage read | D36 |
+| Spitzer et al. (1959) 6H-SiC, E ⊥ c, as quoted by Pitman et al. | 793.9 | — | FWHM 4.8 | oscillator strength f = 3.30 | D36 |
+| Pitman et al. (2008) own fits, α-SiC E ⊥ c | 797.5 | ≈ 970 | FWHM 4.0–6.0 | f = 3.3–3.45; n_o = 2.55 in the IR | D36 |
+| Pitman et al., α-SiC E ∥ c | 787.8 | 968.9 | — | — | D36 |
+| Pitman et al., β-SiC (3C) | 797.5 | 975 | FWHM 6.0 | f = 3.5 | D36 |
+| Mutschke et al. (1999) Table 1, 3C | 795.9 | 972.3 | 1–3 for good crystals; ~5–10 for less perfect ones | ε∞ = 6.49 | D37 |
+| Mutschke et al., 6H | E1(TO) 797.0; A1(TO) 788.1 | E1(LO) 969.9; A1(LO) 965.3 | same | ε∞⊥ = 6.56; ε∞∥ = 6.72 | D37 |
+| Mutschke et al., 15R | — | — | — | ε∞ = 6.53 / 6.70 | D37 |
+| Mutschke et al., 4H | 796.6 / 783.6 | 968.7 / 964.2 | — | ε∞ = 6.56 / 6.78 | D37 |
+
+Verdict:
+
+- **TO = 793 cm⁻¹ and LO = 969 cm⁻¹: verified** as the Bohren & Huffman / Spitzer-era values (D36 quotes 793 and 969.2). Pitman et al. state that the older IR analyses carry a ~4 cm⁻¹ systematic error; modern values for E ⊥ c are ≈ 797 and ≈ 970 cm⁻¹.
+- **Damping: verified as 4.7 cm⁻¹** (Bohren & Huffman via D36) and 4.8 cm⁻¹ FWHM (Spitzer via D36). The exact figure 4.76 was not seen in any opened text; it is consistent to two significant figures. Bohren & Huffman's book was not opened.
+- **ε∞ = 6.7: not stated explicitly for that parameter set in the text I read**, but consistent: (i) Mutschke gives ε∞∥(6H) = 6.72 and ε∞⊥ = 6.56; (ii) DERIVED cross-check via Lyddane–Sachs–Teller: f = ε∞·((ν_LO/ν_TO)² − 1), so f = 3.30 with 969.2 and 793 gives ε∞ = 3.30/0.4938 ≈ 6.68. For the ordinary ray, which dominates a randomly oriented powder (weight 2/3), ε∞ ≈ 6.5–6.56 (n ≈ 2.55–2.56) is the better-supported value; using 6.7 overstates n by ~1.5 %, immaterial for Mie screening.
+- The damping constant matters more than the other three for the model's absorption in the 2–8 µm window: the single-oscillator model with Γ ≈ 5 cm⁻¹ gives very small k below 8 µm (pure scattering), whereas real SiC powders (black/green, doped, defective) absorb through free carriers and impurities. Mutschke notes damping of 5–10 cm⁻¹ for less perfect crystals. The single-oscillator model therefore gives a **lower bound on absorption** for commercial SiC grit; no opened source gave measured k for commercial black SiC at 2–5 µm.
+
+---
+
+## (f) Search queries used
+
+Executed (WebSearch, standard mode):
+
+1. specific extinction coefficient opacified fumed silica SiC TiO2 Rosseland mean m2/kg temperature measured FTIR
+2. Kuhn Fricke Caps "infrared-optical properties" opacified silica aerogel powders specific extinction optimum particle size
+3. Mironov fiber-reinforced fumed silica opacified SiC zirconia titania scattering absorption coefficients thermal conductivity 373-1173 K Rosseland
+4. Feng fumed silica SiC opacifier composite thermal conductivity high temperature specific extinction coefficient particle size 3 µm content 25%
+5. Caps Fricke "Thermal conductivity of opacified powder filler materials for vacuum insulations" specific extinction fumed silica
+6. Zhao Duan Wang "Optical and radiative properties of infrared opacifier particles loaded in silica aerogels" optimal diameter SiC TiO2 ZrO2 temperature Rosseland
+7. Feng Chen Zhang "fumed silica" SiC "specific extinction" 52.7 58.8 m2/kg thermal insulating composites high temperature
+8. Swimm Reichenauer Vidi Ebert "gas pressure dependence" heat transport porous solids coupling effect aerogel Kaganer
+9. Sonnick precipitated silica opacifier vacuum insulation panel core "extinction" SiC magnetite graphite titanium dioxide comparison temperature
+10. Lian Kondo Naito fumed silica fibrous compact thermal conductivity high temperature SiC opacifier 600 °C W/mK mechanical milling Transactions of JWRI
+11. Min-K OR Microtherm thermal conductivity air helium vacuum temperature 800 °C measured ORNL report microporous fumed silica titania opacified radiative contribution
+12. "silica fume" OR microsilica infrared extinction coefficient Rosseland thermal insulation powder radiative opacifier measured transmittance
+13. SiC powder oxidation kinetics air 800-1200 °C parabolic rate constant particle size fine powder mass gain percent oxidized silica layer thickness
+14. ilmenite oxidation in air 700-1000 °C products hematite rutile pseudobrookite temperature kinetics FeTiO3 powder
+15. IEA Annex 39 Subtask A vacuum insulation panels fumed silica "specific extinction" radiative conductivity SiC opacifier pore size p1/2 report pdf
+16. Lemmon Jacobsen 2004 "Viscosity and thermal conductivity equations for nitrogen, oxygen, argon, and air" pdf nist thermal conductivity of air 1000 K 0.0667 W/mK table
+17. microporous insulation opacifier silicon carbide oxidation above 1000 °C loses opacifying effect titanium dioxide rutile zirconium silicate preferred high temperature patent "infrared opacifier" particle size
+18. microporous fumed silica board thermal conductivity contributions radiation solid gas 800 °C fraction radiative opacified model measurement guarded hot plate 1000 °C
+19. thermal accommodation coefficient air nitrogen on silica aerogel fumed silica high temperature Kaganer beta 1.63 pore diameter mercury porosimetry microporous insulation board
+20. oxidation of SiC particles in air silica layer thickness nm 1000 °C 1100 °C hours "oxidation degree" OR "weight gain" micron powder 3 µm SiCp preoxidation kinetics parabolic open access
+21. fumed silica compact SiC opacifier repeated heating oxidation of SiC increased thermal conductivity radiation Lian Kondo Naito Journal of Asian Ceramic Societies 2017
+22. magnetite oxidation to hematite in air temperature range 200-600 °C maghemite powder thermogravimetry Fe3O4 opacifier insulation stability
+23. microporous insulation electrically conductive opacifier silicon carbide iron oxide heating element contact short circuit "electrically" radiant heater microporous titanium dioxide opacifier patent
+24. Promat Microtherm microporous board datasheet thermal conductivity mean temperature 800 °C W/mK density 1000 grade opacifier composition SiO2 SiC
+
+Planned but NOT executed (session web-search budget exhausted): zircon dissociation temperature; aerogel solid-conduction density exponent (primary source); Fe2O3–SiO2–alkali fluxing / eutectic temperatures; anatase→rutile primary source. No workaround (search engines via curl, proxies, archives) was used.
+
+Direct fetches of known URLs (no search): refractiveindex.info / GitHub YAML files, ARIA archive, arXiv 0803.1210 and astro-ph/9903031, NIST/OSTI/ORNL/NASA report PDFs, KIT repository PDFs, PMC articles, Google Patents pages, OpenAlex API (bibliographic metadata only).
+
+---
+
+## (g) Inaccessible sources and open gaps
+
+### g1. Sources identified but not opened (numbers from them appear above only as SECONDARY or SNIPPET)
+
+| Source | Why it matters | Obstacle |
+|---|---|---|
+| Feng, Chen, Zhang et al. 2010, J. Non-Cryst. Solids 356:480 (fumed silica + SiC/BN/ZrSiO4/K-hexatitanate) | The primary measured spectral specific-extinction data for opacified fumed silica | ScienceDirect 403; peeref login wall |
+| Zhao, Duan, Wang et al. 2013, Int. J. Therm. Sci. 70:54 (opacifier optical/radiative properties) | Optimum diameters by Mie for SiC, TiO2, ZrO2, carbon black | paywall |
+| Wang et al. 2013, J. Non-Cryst. Solids 375:31 | k_rad vs SiC diameter to 1300 K | paywall |
+| Kuhn, Gleissner, Arduini-Schuster, Korder, Fricke 1995, J. Non-Cryst. Solids 186:291 | Measured albedo and extinction of opacified aerogel powders | paywall |
+| Caps & Fricke 2000, Int. J. Thermophys. 21:445 | Opacified powder fillers: measured specific extinction | Springer bot challenge (not bypassed) |
+| Swimm et al. 2009, Int. J. Thermophys. 30:1329; Swimm et al. 2017 papers | Original coupling-effect measurements | Springer bot challenge |
+| Davraz et al. 2020, J. Therm. Anal. Calorim. 142:1377 | Opacifier comparison in fumed-silica VIP cores | Springer |
+| Mironov et al. 2021, Int. J. Heat Mass Transfer 181:122022; J. Eng. Phys. Thermophys. 94:1600 | Scattering/absorption coefficients of opacified fumed silica at 373–1173 K — closest match to the brief | paywall |
+| Hrubesh & Pekala 1994 | Aerogel specific extinction 22.7 / 84.2 m²/kg | not located open |
+| Caps et al. 2001, High Temp.–High Press. 33:151 (full text) | SiC-opacified boards, evacuated, to 300 °C | abstract only |
+| Lian et al. 2017, J. Asian Ceram. Soc. | Journal version of D03 | doaj 403 (dissertation used instead) |
+| J-STAGE Data dataset 22030787 | Underlying data for D25 | 403 |
+| Brunel University theses/papers on perlite / fumed silica / SiC VIP cores | Possible extinction data for perlite and cheap fillers | bura.brunel.ac.uk connection reset |
+| core.ac.uk PDFs 71145239, 188257287, 109992421 | candidate open copies | 403 |
+| Querry 1985 report (DTIC) | Primary source for hematite / magnetite / sapphire n,k | 403 (values taken from refractiveindex.info transcription) |
+| Jena optical-constants database (OCDB) | SiC, oxides n,k | old URLs redirect to a generic page |
+| bvbvf1.bib-bvb.de; vufind-test.katalog.k.utb.cz | catalogue copies | hosts not reachable from this session's network |
+| katalog.lib.cas.cz | catalogue copy | bot wall |
+| pubs.rsc.org | RSC article HTML | 403 (PMC copy used) |
+| uvadoc PDF | candidate thesis | returned HTML, not the PDF |
+| Kadoya, Matsunaga, Nagashima 1985, J. Phys. Chem. Ref. Data (air transport properties), https://srd.nist.gov/JPCRD/jpcrd283.pdf | Independent check of air k(T) | downloaded; scanned image PDF, not read |
+| US patent image PDFs | — | Google Patents text used instead |
+| Bohren & Huffman 1983, Absorption and Scattering of Light by Small Particles | Original SiC oscillator parameters | book not opened; values via D36 |
+
+### g2. Open gaps after this branch
+
+1. No directly measured Rosseland-mean specific extinction for opacified fumed silica (or any cheap silica) at 1000–1300 K. Best available: e ≈ 50 m²/kg (DERIVED from GHP fits to 733 K and FTIR at ~300 K weighting) and ≈ 100 m²/kg (DERIVED, one lab). Mironov 2021 probably has it; not accessible.
+2. No IR extinction data for silica fume, diatomite, perlite, vermiculite, mica or mineral fibre (item 2 of the brief).
+3. No n,k for ilmenite (or its oxidation products pseudobrookite / pseudorutile), zircon, K2Ti6O13, Cr2O3, Mn oxides. Ilmenite cannot be Mie-modelled from sourced constants; its performance rests on the NIST board measurement.
+4. Hematite k at 2–5 µm is uncertain by orders of magnitude between datasets.
+5. Optical constants are room-temperature; no SiC or rutile data at ~1100 K.
+6. Coupling factor f and accommodation coefficient are room-temperature fits; no high-temperature values.
+7. No measured three-way (gas / solid / radiation) split at 800–1000 °C; no measured optimum density at 816 °C (only an extrapolated correlation trend).
+8. Long-duration SiC oxidation in air at 800–1000 °C for 2–5 µm powder inside a silica matrix; effect on e over time.
+9. Fe-oxide + silica + alkali fluxing; electrical resistivity of opacified boards at temperature; zircon dissociation temperature.
+10. D02 hot-wire values disagree by a factor of 2–4 with guarded-hot-plate and vendor data for similar compositions; absolute k from hot-wire on these anisotropic pressed compacts should not be compared with GHP targets.
+11. Items reconstructed from garbled PDF text (β expression in D10; signs in D09 Eq. 16) and the OCR-read Microtherm 20 CR composition in D22 need re-reading from a clean copy before being used quantitatively.

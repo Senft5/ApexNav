@@ -38,9 +38,17 @@ ALPHA_S = 1.8
 E_FLOOR = 4.0
 E_FIBRE = 20.0   # m2/kg grey extinction of ~3-12 um fibres (ASSUMED; tuned on Jo 2016 fibre series)
 OPACIFIER_EFFICIENCY = 0.75
+# Precipitated silica (PS) structure penalty relative to fumed silica.  ASSUMED, anchored on
+# room-temperature pressure-dependent measurements: half-pressure 198 hPa (PS) vs 630-686 hPa
+# (fumed) => effective pore ~3.4x larger (D06 Table 17); gas-solid coupling factor f = 0.96-3.91
+# (PS) vs 0.53 (fumed) (D09, D10) => gas-term multiplier (1+f_PS)/(1+f_FS) = 1.28-3.2.
+# No high-temperature coupling data exist; applying these at 816 C is an assumption.
+PS_PORE_FACTOR = 3.4
+PS_COUPLING = {"low": 1.28, "mid": 2.0, "high": 3.2}
+SILICAS = ("FS", "SF", "PS")
 OPTICS = {  # precursor id -> (optical model name, default d50 um)
     "ZR": ("zircon_assumed", 1.5), "RU": ("TiO2", 5.0), "TI": ("TiO2", 0.25),
-    "FE": ("Fe2O3_k0", 1.0), "SC": ("SiC_crystal", 4.0),
+    "FE": ("Fe2O3_k0", 1.0), "SC": ("SiC_crystal", 5.0), "FB": ("Fe2O3_k0", 0.3),
 }
 
 
@@ -69,6 +77,9 @@ class Mix:
     bet_override: dict = None    # optional precursor id -> BET m2/g
     neck_factor: float = 1.0     # multiplier on solid term (bonding / sinter necks)
     fibre_penalty: float = 1.5   # k_solid *= 1 + fibre_penalty * w_fibre (ASSUMED; tuned on Jo 2016)
+    pressure: float = 101325.0   # Pa
+    e_override: float = None     # if set, grey Rosseland extinction (m2/kg) replaces the Mie model
+    ps_coupling: str = "mid"     # which PS_COUPLING value to use
 
     def __post_init__(self):
         s = sum(self.fractions.values())
@@ -101,7 +112,14 @@ class Mix:
         return self.rho / 1000.0 * sum(w * float(p[i][col]) for i, w in self.fractions.items())
 
     # ---- radiation
+    @property
+    def x_ps(self):
+        sil = sum(self.fractions.get(i, 0.0) for i in SILICAS)
+        return self.fractions.get("PS", 0.0) / sil if sil > 0 else 0.0
+
     def e_rosseland(self, T, efficiency=OPACIFIER_EFFICIENCY, floor=E_FLOOR):
+        if self.e_override is not None:
+            return self.e_override
         spec = np.full(ops.LAM_UM.shape, floor)
         ov = self.opacifier_d50 or {}
         for i, w in self.fractions.items():
@@ -117,8 +135,10 @@ class Mix:
 
     # ---- conductivity
     def parts(self, T, variant="A", accommodation=1.0, efficiency=OPACIFIER_EFFICIENCY):
-        D = C_D[variant] * self.d_hydraulic
-        kg = self.porosity * (1 + CHI[variant]) * float(gas.k_gas_pore(T, D, accommodation))
+        x = self.x_ps
+        D = C_D[variant] * self.d_hydraulic * (1 + (PS_PORE_FACTOR - 1) * x)
+        kg = (self.porosity * (1 + CHI[variant]) * (1 + (PS_COUPLING[self.ps_coupling] - 1) * x)
+              * float(gas.k_gas_pore(T, D, accommodation, self.pressure)))
         wf = self.fractions.get("GF", 0.0)
         ks = (solid.k_solid_powerlaw(self.rho, T, A_SOLID[variant], ALPHA_S)
               * self.neck_factor * (1 + self.fibre_penalty * wf))
@@ -131,4 +151,10 @@ class Mix:
     def k_range(self, T):
         """Model-form + assumption envelope: variants A/B x opacifier efficiency 0.5/1.0."""
         vals = [self.k(T, v, efficiency=e) for v in ("A", "B") for e in (0.5, 0.75, 1.0)]
+        if self.x_ps > 0:
+            keep = self.ps_coupling
+            for c in ("low", "high"):
+                self.ps_coupling = c
+                vals += [self.k(T, "A", efficiency=e) for e in (0.5, 1.0)]  # variant A only: B already carries a coupling multiplier
+            self.ps_coupling = keep
         return min(vals), self.k(T, "A"), max(vals)

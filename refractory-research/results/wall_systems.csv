@@ -1,0 +1,14 @@
+system,total_thickness_mm,q_W_m2,cold_face_C,interface_temps_C,k_eff_system_W_mK,flux_vs_114mm_IFB
+W0a control: 114 mm K-23 IFB,114,983.7,99.1,816; 99,0.1564,1.0
+W0b control: 76 mm RCF blanket 128,76,965.9,98.1,816; 98,0.1022,0.98
+W0c control: 64 mm K-23 IFB + 25 mm blanket,89,964.0,98.0,816; 476; 98,0.1195,0.98
+W1: 25 mm P1 fumed-silica tile,25,1080.1,104.4,816; 104,0.0379,1.1
+W2: 50 mm P1 fumed-silica tile,50,553.9,72.7,816; 73,0.0373,0.56
+W3: 50 mm T1 tri-modal tile,50,616.0,76.9,816; 77,0.0417,0.63
+W4: 50 mm S2 all-fume block (conservative k x1.23),50,1024.7,101.3,816; 101,0.0717,1.04
+W5: 13 mm blanket hot face + 50 mm S2 (x1.23),63,916.7,95.3,816; 752; 95,0.0801,0.93
+W6: 12 mm P1 hot layer + 40 mm S2 (x1.23),52,882.1,93.3,816; 625; 93,0.0635,0.9
+W7: 64 mm K-23 IFB hot face + 25 mm T1 backup,89,717.1,83.3,816; 570; 83,0.0871,0.73
+W8: 64 mm K-23 IFB hot face + 40 mm S2 (x1.23) backup,104,755.7,85.7,816; 556; 86,0.1076,0.77
+W9: 75 mm S3 tamped loose fill (x1.23) behind 13 mm blanket,88,608.2,76.3,816; 774; 76,0.0724,0.62
+W10: 150 mm loose perlite behind 13 mm blanket,163,613.1,76.7,816; 774; 77,0.1352,0.62

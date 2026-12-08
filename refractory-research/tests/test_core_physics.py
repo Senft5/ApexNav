@@ -79,3 +79,57 @@ def test_wall_two_layers_flux_continuity():
     qb = 0.10 * (t1 - t2) / 0.05
     assert qa == pytest.approx(res["q_W_m2"], rel=1e-4)
     assert qb == pytest.approx(res["q_W_m2"], rel=1e-4)
+
+
+# ---- composition model, validation and analysis guards (added iteration 3) ----
+def test_body_bookkeeping_and_monotonic_trends():
+    from models.body import Mix
+    T = 1089.15
+    m = Mix({"FS": 0.75, "ZR": 0.22, "GF": 0.03}, 300)
+    p = m.parts(T)
+    assert abs(p["solid"] + p["gas"] + p["rad"] - p["total"]) < 1e-12
+    assert 0.8 < m.porosity < 0.9
+    # more opacifier -> less radiation; unopacified body is radiation dominated at 816 C
+    bare = Mix({"FS": 0.97, "GF": 0.03}, 300).parts(T)
+    assert bare["rad"] > 2 * p["rad"] and bare["total"] > 0.08
+    # pigment-fine opacifier is far weaker than ~1.5 um opacifier (Mie)
+    fine = Mix({"FS": 0.75, "ZR": 0.22, "GF": 0.03}, 300, opacifier_d50={"ZR": 0.2}).parts(T)
+    assert fine["rad"] > 1.5 * p["rad"]
+    # coarser silica (fume) at equal density -> larger pores -> more gas conduction
+    fume = Mix({"SF": 0.75, "ZR": 0.22, "GF": 0.03}, 300).parts(T)
+    assert fume["gas"] > p["gas"]
+    # lower pressure lowers the gas term only
+    lowp = Mix({"FS": 0.75, "ZR": 0.22, "GF": 0.03}, 300, pressure=2.0e4).parts(T)
+    assert lowp["gas"] < p["gas"] and abs(lowp["solid"] - p["solid"]) < 1e-12
+
+
+def test_model_reproduces_calibration_boards_and_heldout_accuracy():
+    from models.body import Mix
+    from models import validate
+    # commercial 320 kg/m3 board class at 800 C mean is 0.033-0.046 W/mK (vendor range); a generic
+    # well-opacified fumed-silica body must land inside a +-35 % band of that range
+    k = Mix({"FS": 0.62, "ZR": 0.35, "GF": 0.03}, 320).k(1073.15)
+    assert 0.033 * 0.65 < k < 0.046 * 1.35
+    _, summary = validate.main()
+    assert summary["n"] >= 20
+    assert summary["mean_abs_err_pct"] < 20.0      # documented accuracy claim: about +-20 %
+    assert abs(summary["bias_pct"]) < 12.0
+
+
+def test_candidate_verdicts_are_not_overstated():
+    from models import analysis
+    rows = {r["id"]: r for r in analysis.k_table()}
+    # the fume-majority cost leaders must NOT be labelled robust passes
+    assert rows["S2"]["verdict_vs_008"] != "model pass, robust"
+    assert rows["R1"]["verdict_vs_008"] == "model miss"
+    for r in rows.values():
+        assert r["k816_low"] <= r["k816"] <= r["k816_conservative"] + 1e-9
+        assert r["k25"] < r["k816"]
+
+
+def test_sinter_screen_orders_fume_below_fumed_silica():
+    from models import analysis
+    st = analysis.stability()
+    fumed = [r for r in st if r["material"].startswith("fumed")]
+    fume = [r for r in st if r["material"].startswith("silica fume")]
+    assert max(r["T_for_2pct_in_24h_C"] for r in fume) < min(r["T_for_2pct_in_24h_C"] for r in fumed)

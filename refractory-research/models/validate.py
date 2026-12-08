@@ -45,6 +45,15 @@ CASES = [
     ("Lian 2018: 60 Aerosil300 / 20 SiC 3.3um / 20 glass fibre, 405 kg/m3",
      Mix({"FS": 0.60, "SC": 0.20, "GF": 0.20}, 405, opacifier_d50={"SC": 3.3}, bet_override={"FS": 300}),
      [(600, 0.031)], "measured (cyclic heat method); reported as upper bound '<0.031' 100-600 C"),
+    ("NIST SRM candidate board (D04 Eq.1): 60 fumed silica / 35 ilmenite / 5 fibre, 301 kg/m3, 83.6 kPa",
+     Mix({"FS": 0.60, "FE": 0.35, "GF": 0.05}, 301, opacifier_d50={"FE": 2.0}, pressure=83600.0),
+     [(76.85, 0.02011), (226.85, 0.02208), (326.85, 0.02411), (426.85, 0.02686)],
+     "measured (guarded hot plate, NIST); correlation evaluated inside its fitted range 321-723 K; "
+     "ilmenite represented by 2 um hematite optics (ASSUMPTION)"),
+    ("Min-K TE-1400 (D22 Table 3): 83.9 SiO2 / 15.8 TiO2, 320 kg/m3, ASTM C518",
+     Mix({"FS": 0.84, "RU": 0.16}, 320, opacifier_d50={"RU": 1.0}),
+     [(26.85, 0.025), (100, 0.027), (200, 0.029)],
+     "measured (Teledyne 1979); TiO2 size ASSUMED 1 um; 20 C point evaluated at 300 K"),
 ]
 
 
@@ -73,6 +82,6 @@ def main():
 if __name__ == "__main__":
     rows, summary = main()
     for r in rows:
-        print(f"{r['case'][:62]:62s} T={r['T_C']:4d} rep={r['k_reported']:.4f} A={r['k_model_A']:.4f} "
+        print(f"{r['case'][:62]:62s} T={r['T_C']:6.1f} rep={r['k_reported']:.4f} A={r['k_model_A']:.4f} "
               f"[{r['k_model_low']:.4f},{r['k_model_high']:.4f}] err={r['err_pct_A']:+6.1f}% s/g/r={r['solid']}/{r['gas']}/{r['rad']}")
     print(summary)
