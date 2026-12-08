@@ -26,14 +26,15 @@ import os
 import sys
 from pathlib import Path
 
-from phase_ii.models import material, system, structure, gases, components
+from phase_ii.models import material, system, structure, gases, components, architectures, kiln
 
 HERE = Path(__file__).resolve().parent
-MODEL_VERSION = "p2-model-1.6"
+MODEL_VERSION = "p2-model-2.0"
 T816 = 816.0 + 273.15
 EVAL_T_C = (400.0, 600.0, 816.0, 1000.0)
-LINEAGES = ("REF", "FS", "CLAY", "CSH", "OXD", "RAD", "DE", "LAM", "SYS", "NONAIR", "BENCH")
-CATEGORIES = ("bonded_body", "dry_body", "whole_wall", "non_air")
+LINEAGES = ("REF", "FS", "CLAY", "CSH", "OXD", "RAD", "DE", "LAM", "SYS", "NONAIR", "BENCH",
+            "NEEDLE", "FELT", "FOAM", "BIO", "XERO", "HYB", "VAC", "KILN")  # second row: Phase II-B
+CATEGORIES = ("bonded_body", "dry_body", "whole_wall", "non_air", "architecture", "kiln")
 OPERATORS = ("seed", "add_precursor", "remove_precursor", "substitute_precursor", "change_grade", "adjust_blend",
              "change_binder", "transform_precursor", "change_processing", "change_particle_geometry",
              "change_architecture", "localise_function", "merge_mechanisms", "split_mechanisms", "restart_family",
@@ -149,22 +150,41 @@ def validate_candidate(c: dict):
         raise EngineError(f"lineage must be one of {LINEAGES}")
     if c["category"] not in CATEGORIES:
         raise EngineError(f"category must be one of {CATEGORIES}")
-    text = _canon({k: c.get(k) for k in ("form", "processing", "wet", "material", "layers")}).lower()
+    text = _canon({k: c.get(k) for k in ("form", "processing", "wet", "material", "layers", "arch", "kiln")}).lower()
     for word, why in EXCLUDED.items():
         if word in text:
             raise EngineError(f"excluded ingredient or term '{word}' ({why})")
-    if ("material" in c) == ("layers" in c):
-        raise EngineError("give exactly one of 'material' (single body) or 'layers' (assembly, hot to cold)")
+    if sum(k in c for k in ("material", "layers", "arch", "kiln")) != 1:
+        raise EngineError("give exactly one of 'material' (powder body), 'arch' (architecture model), 'layers' "
+                          "(flat assembly, hot to cold) or 'kiln' (cylindrical kiln)")
     mats = [c["material"]] if "material" in c else []
-    for i, layer in enumerate(c.get("layers", [])):
+    archs = [c["arch"]] if "arch" in c else []
+    all_layers = list(c.get("layers", []))
+    if "kiln" in c:
+        for key in ("r_chamber_mm", "height_mm", "wall", "lid", "floor"):
+            if key not in c["kiln"]:
+                raise EngineError(f"kiln missing '{key}'")
+        all_layers = c["kiln"]["wall"] + c["kiln"]["lid"] + c["kiln"]["floor"]
+    for i, layer in enumerate(all_layers):
         if not isinstance(layer.get("thickness_mm"), (int, float)) or layer["thickness_mm"] <= 0:
             raise EngineError(f"layer {i}: thickness_mm (millimetres) must be positive")
-        if ("component" in layer) == ("material" in layer):
-            raise EngineError(f"layer {i}: give exactly one of 'component' or 'material'")
+        if sum(k in layer for k in ("component", "material", "arch")) != 1:
+            raise EngineError(f"layer {i}: give exactly one of 'component', 'material' or 'arch'")
         if "component" in layer and layer["component"] not in components.COMPONENTS:
             raise EngineError(f"layer {i}: unknown component {layer['component']}")
         if "material" in layer:
             mats.append(layer["material"])
+        if "arch" in layer:
+            archs.append(layer["arch"])
+    for a in archs:
+        try:
+            architectures.validate(a)
+        except (architectures.ArchError, KeyError, TypeError) as exc:
+            raise EngineError(f"arch: {exc!r}") from None
+    if c["category"] in ("architecture", "kiln") or "build" in c:
+        validate_build(c.get("build"))
+    if ("arch" in c) != (c["category"] == "architecture") or ("kiln" in c) != (c["category"] == "kiln"):
+        raise EngineError("category 'architecture' goes with 'arch', category 'kiln' with 'kiln'")
     for m in mats:
         try:
             material.validate_material(m)
@@ -175,6 +195,44 @@ def validate_candidate(c: dict):
     wet = c.get("wet")
     if wet is not None and not isinstance(wet.get("water_per_100_dry", 0), (int, float)):
         raise EngineError("wet.water_per_100_dry must be a number (parts water per 100 parts dry solids)")
+
+
+BUILD_CLASSES = ("intrinsic_material", "passive_architecture", "specialized_manufacturing", "continuous_equipment")
+BUILD_KEYS = ("build_class", "equipment", "steps", "active_hours", "elapsed_hours", "skill", "hazard", "min_purchase_usd",
+              "process_kWh_per_L", "install", "maintenance", "durability")
+
+
+def validate_build(b):
+    """Practical-feasibility record.  Scores are 0 (none/trivial) to 3 (severe/expert); durability is 0 (poor) to 3
+    (good) or None when unknown.  equipment lists anything beyond bucket, scale, drill mixer, oven and the kiln."""
+    if not isinstance(b, dict):
+        raise EngineError("this category needs a 'build' record (see SCHEMAS.md): " + ", ".join(BUILD_KEYS))
+    for k in BUILD_KEYS:
+        if k not in b:
+            raise EngineError(f"build missing '{k}'")
+    if b["build_class"] not in BUILD_CLASSES:
+        raise EngineError(f"build_class must be one of {BUILD_CLASSES}")
+    for k in ("skill", "hazard", "install", "maintenance"):
+        if b[k] not in (0, 1, 2, 3):
+            raise EngineError(f"build.{k} must be 0, 1, 2 or 3")
+    if b["durability"] not in (None, 0, 1, 2, 3):
+        raise EngineError("build.durability must be 0-3 or null (unknown)")
+
+
+def complexity(b):
+    """One number for 'how hard is this to make and live with'; lower is better.  The weights are a judgment call
+    (DECISIONS.md P2-D10): hazards and continuously running equipment dominate, then skill, then hours."""
+    if not b:
+        return None
+    return round(b["steps"] + b["active_hours"] + 0.1 * b["elapsed_hours"] + 2 * b["skill"] + 4 * b["hazard"] + b["install"]
+                 + 2 * b["maintenance"] + 2 * len(b["equipment"]) + (15 if b["build_class"] == "continuous_equipment" else 0)
+                 + (6 if b["build_class"] == "specialized_manufacturing" else 0), 1)
+
+
+def validate_forecast_kiln(f: dict):
+    for k in ("Q_W", "usd_total", "expected_failure_mode", "confidence"):
+        if k not in f:
+            raise EngineError(f"kiln forecast missing '{k}'")
 
 
 def validate_forecast(f: dict):
@@ -202,7 +260,7 @@ def propose(led: Ledger, p: dict):
         raise EngineError(f"operator must be one of {OPERATORS}")
     c = p["candidate"]
     validate_candidate(c)
-    (validate_forecast_wall if "layers" in c else validate_forecast)(p["forecast"])
+    (validate_forecast_kiln if "kiln" in c else validate_forecast_wall if "layers" in c else validate_forecast)(p["forecast"])
     known = {x["id"] for x in led.candidates()}
     parents = c.get("parents", [])
     for par in parents:
@@ -337,12 +395,65 @@ def reevaluate_stale(led: Ledger):
         if "evaluation" in rec and rec["evaluation"]["model_version"] != MODEL_VERSION:
             old = rec["evaluation"]["result"]
             new = evaluate(led, it)
-            done.append(dict(iteration=it, candidate=rec["proposal"]["candidate"], old_k816=old.get("k816_mid", old.get("q_mid")),
-                             new_k816=new.get("k816_mid", new.get("q_mid")), status=new.get("status")))
+            done.append(dict(iteration=it, candidate=rec["proposal"]["candidate"], old_k816=old.get("k816_mid", old.get("q_mid", old.get("Q_mid"))),
+                             new_k816=new.get("k816_mid", new.get("q_mid", new.get("Q_mid"))), status=new.get("status")))
     return done
 
 
 SUPPORTED_ARCH = (None, "isotropic", "layered_wall")
+
+
+def _arch_eval(a: dict):
+    """Architecture models (models/architectures.py): k(T) in three scenarios, cost, limits, evidence status."""
+    kT, parts = {}, None
+    for tc in EVAL_T_C:
+        lo, mid, hi, r = architectures.k_scenarios(a, tc + 273.15)
+        m = r["mid"]
+        kT[f"{tc:.0f}"] = dict(low=round(lo, 4), mid=round(mid, 4), high=round(hi, 4), conduction=round(m["conduction"], 4),
+                               rad=round(m["rad"], 4), contact=round(m["contact"], 4))
+        if tc == 816.0:
+            parts = r
+    m = parts["mid"]
+    out = dict(status="ok", fidelity=2, flags=[], k=kT, k816_low=kT["816"]["low"], k816_mid=kT["816"]["mid"],
+               k816_high=kT["816"]["high"], bulk_density=round(m["rho"]), D1_nm=round(m["D_nm"]),
+               solid_fraction=round(m["phi_true"], 4), cost_per_L=round(architectures.cost_per_L(a, "mid"), 3),
+               cost_per_L_low=round(architectures.cost_per_L(a, "low"), 3),
+               cost_per_L_high=round(architectures.cost_per_L(a, "high"), 3), arch_type=a["type"])
+    if "strength_kPa" in m:
+        out["strength_kPa"] = round(m["strength_kPa"], 1)
+        if m["strength_kPa"] < 20.0:
+            out["flags"].append(f"estimated crushing strength {m['strength_kPa']:.0f} kPa: must be made in place, not handled")
+    if a["type"] == "needle_network":
+        out.update(needle_porosity=round(m["p_int"], 3), phi_green_used=round(m["phi_green"], 4),
+                   phi_dry_stable=[round(parts[s]["phi_stable"], 4) for s in ("low", "mid", "high")])
+        if a["green"]["phi"] < parts["mid"]["phi_stable"]:
+            out["flags"].append("set leaner than the drying-stable fraction: the model lets it shrink to that fraction")
+    vetoes = []
+    if a["t_limit_C"] < 816.0:
+        vetoes.append(f"service limit {a['t_limit_C']:.0f} C ({a['t_limit_basis']}) is below 816 C: cooler layer only")
+    vetoes += list(a.get("vetoes", []))
+    k_air = gases.k0(a.get("gas", "air"), T816)
+    ood = []
+    if a.get("pressure_Pa", gases.P_ATM) > 9e4 and a.get("cell_pressure_Pa", gases.P_ATM) > 9e4 \
+            and m["conduction"] < 0.98 * k_air and m["D_nm"] > 30000.0:
+        ood.append("conduction below the free-gas value with gaps wider than 30 um")
+    cond = []
+    ev = a.get("evidence", {})
+    for key in ("structure", "stability", "price"):
+        v = ev.get(key, "assumed")
+        if not str(v).startswith("sourced:"):
+            cond.append(f"{key} is {v}: not backed by an opened source")
+    out.update(vetoes=vetoes, ood=ood, conditional=cond)
+    return out
+
+
+def _kiln_eval(c: dict):
+    w = kiln.evaluate(c["kiln"])
+    res = dict(status="ok", fidelity=2, flags=["lid and floor are flat-wall approximations; corners are not resolved"],
+               **{k: (round(v, 1) if isinstance(v, float) else v) for k, v in w.items()})
+    res["vetoes"] = list(w["violations"])
+    res["ood"] = []
+    return res
 
 
 def _evaluate_candidate(c: dict, max_fidelity: int = 3):
@@ -354,7 +465,11 @@ def _evaluate_candidate(c: dict, max_fidelity: int = 3):
             f"{k_air:.4f} W/mK at 816 C (Wiener series bound), before radiation and solid paths."),
             bound_k816_min=round(k_air, 4))
     try:
-        if "material" in c:
+        if "arch" in c:
+            res = _arch_eval(c["arch"])
+        elif "kiln" in c:
+            res = _kiln_eval(c)
+        elif "material" in c:
             res = _material_eval(c["material"], c["processing"], max_fidelity)
         else:
             lay = []
@@ -368,9 +483,12 @@ def _evaluate_candidate(c: dict, max_fidelity: int = 3):
             res = dict(status="ok", fidelity=2, layers=lay, flags=sum((x["flags"] for x in lay), []),
                        **{k: (round(v, 3) if isinstance(v, float) else v) for k, v in w.items()})
             res["vetoes"] = list(w["violations"])
+        if c.get("build"):
+            res["complexity"] = complexity(c["build"])
+            res["build_class"] = c["build"]["build_class"]
     except material.NotEvaluable as exc:
         return dict(status="not_evaluable", fidelity=0, reason=str(exc))
-    except (ValueError, ZeroDivisionError, OverflowError) as exc:
+    except (ValueError, ZeroDivisionError, OverflowError, KeyError) as exc:
         return dict(status="not_evaluable", fidelity=0, reason=f"model could not run: {exc}")
     return res
 
@@ -393,6 +511,9 @@ def reflect(led: Ledger, it_id: str, r: dict):
                     error_pct=round(100 * (res["k816_mid"] / f["k816_mid"] - 1), 1),
                     inside_forecast_range=bool(f["k816_low"] <= res["k816_mid"] <= f["k816_high"]),
                     forecast_cost=f["cost_per_L"], model_cost=res["cost_per_L"])
+    elif res.get("status") == "ok" and "Q_mid" in res:
+        cmp_ = dict(forecast_Q=f["Q_W"], model_Q=res["Q_mid"], error_pct=round(100 * (res["Q_mid"] / f["Q_W"] - 1), 1),
+                    forecast_usd=f["usd_total"], model_usd=res["usd_total"])
     elif res.get("status") == "ok" and "q_mid" in res:
         cmp_ = dict(forecast_q=f["q_W_m2"], model_q=res["q_mid"], error_pct=round(100 * (res["q_mid"] / f["q_W_m2"] - 1), 1),
                     forecast_usd_m2=f["usd_per_m2"], model_usd_m2=res["usd_per_m2"])
@@ -450,7 +571,7 @@ def frontier(led: Ledger, scope="main"):
         if not ev or ev["result"].get("status") != "ok":
             continue
         res, c = ev["result"], r["candidate"]
-        ok = not res.get("vetoes") and not res.get("ood")
+        ok = not res.get("vetoes") and not res.get("ood") and not res.get("conditional")
         if "k816_high" in res:
             pts[c["category"]].append(dict(id=c["id"], name=c["name"], x=res["cost_per_L"], y=res["k816_high"],
                                            k816_mid=res["k816_mid"], acceptable=ok, n_flags=len(res.get("flags", []))))
@@ -503,6 +624,9 @@ def next_context(led: Ledger, lineage=None, n_recent=6, scope="main"):
         if ev.get("status") == "ok" and "k816_mid" in ev:
             got = f"k816 {ev['k816_mid']:.3f} [{ev['k816_low']:.3f}-{ev['k816_high']:.3f}], ${ev['cost_per_L']:.2f}/L, vetoes {len(ev.get('vetoes', []))}"
             fc = f"forecast {f['k816_mid']:.3f}"
+        elif ev.get("status") == "ok" and "Q_mid" in ev:
+            got = f"kiln holds on {ev['Q_mid']:.0f} W [{ev['Q_low']:.0f}-{ev['Q_high']:.0f}], fill ${ev['usd_total']:.0f}, violations {len(ev.get('vetoes', []))}"
+            fc = f"forecast {f.get('Q_W')} W"
         elif ev.get("status") == "ok":
             got = f"q {ev['q_mid']:.0f} W/m2, {ev['thickness_mm']:.0f} mm, ${ev['usd_per_m2']:.0f}/m2, violations {len(ev.get('vetoes', []))}"
             fc = f"forecast q {f.get('q_W_m2')}"

@@ -1,0 +1,19 @@
+branch,material,property,value,unit,temperature_C,bulk_density_kg_m3,conditions,basis,source_id
+B,Sil-O-Cel 16L brick (assignment uncertain),thermal conductivity,0.133,W/(m.K),260,,"JM brochure, mean temp 500 F, converted from 0.92 Btu.in; OCR read by tool",snippet,B01
+B,Sil-O-Cel 16L brick (assignment uncertain),thermal conductivity,0.154,W/(m.K),538,,"mean temp 1000 F, converted from 1.07",snippet,B01
+B,Sil-O-Cel 16L brick (assignment uncertain),thermal conductivity,0.176,W/(m.K),816,,"mean temp 1500 F, converted from 1.22",snippet,B01
+B,Sil-O-Cel C-22 brick,thermal conductivity,0.300,W/(m.K),816,,"2.08 Btu.in at 1500 F mean; OCR uncertain",snippet,B01
+B,Sil-O-Cel Super brick,thermal conductivity,0.316,W/(m.K),816,,"2.19 Btu.in at 1500 F mean; OCR uncertain",snippet,B01
+B,K-23 insulating firebrick,thermal conductivity,0.16,Btu.in/(h.ft2.F),538,,"ASTM C201 1000 F mean; modern benchmark",vendor,B02
+B,Lime-diatomite insulating shape (US2793131),bulk density range,240-400,kg/m3,,240-400,"15-25 lb/ft3; usable 2000 F; linear shrinkage <2%",patent,B03
+B,Porous hydroxyapatite green body,thermal conductivity,0.24-0.29,W/(m.K),25,,">=40% porosity",snippet,B04
+B,Dense hydroxyapatite,thermal conductivity,1.5,W/(m.K),25,,100% dense,snippet,B04
+B,Bone ash,retail price,2-15,USD/lb,,,"5-50 lb bags at ceramic suppliers; snippets; often sold out",snippet,B05
+B,Mullite insulating brick 520 kg/m3,thermal conductivity,0.22,W/(m.K),800,520,"vendor sheet; lowest-density grade",vendor,B09
+B,Fly-ash cenospheres,thermal conductivity,0.065,W/(m.K),,400-720,"review claim; test temperature not stated",snippet,B10
+B,Fly-ash cenospheres,thermal conductivity,0.054-0.095,W/(m.K),,,"vendor product page",vendor,B12
+B,Fly-ash cenospheres,outer diameter,30-350,um,,,"wall 1-15 um",measured,B11
+B,Cenosphere/CAC composite (modelled),thermal conductivity,0.42-0.63,W/(m.K),1400,,"simulation only; CAC matrix 0.61",model,B11
+B,Fly-ash cenospheres,price bulk,700-1500,USD/short ton,,,"24 t minimum; China; not hobby-pack",snippet,B12
+B,Pool-filter diatomite 25 lb,retail price,33-52,USD per 25 lb,,,"Walmart/Home Depot/Leslie's snapshots",snippet,B13
+B,AAC,wollastonite DTA peak,835-843,C,,,"patent snippet; tobermorite breakdown",patent,B15

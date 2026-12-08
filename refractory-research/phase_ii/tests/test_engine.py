@@ -212,3 +212,62 @@ def test_audit_rules_model_1_6():
         o = ev(dict(solids={"DE": 1.0}, bulk_density=150.0, bond="loose", **{key: val}))
         assert any(key in x for x in o["ood"]), key                              # never on the frontier
     assert material.SCEN["high"][0] <= 0.25                                      # conservative opacifier efficiency
+
+
+# ---------------------------------------------------------------- Phase II-B: architecture models
+def _arch(a, **kw):
+    base = dict(t_limit_C=1000, t_limit_basis="test", ingredients=[dict(name="x", kg_per_kg_body=1.0, usd_kg=(1, 2, 3), basis="test")])
+    return dict(base, **a, **kw)
+
+
+def test_fibre_felt_against_vendor_points():
+    """Fibre model: one constant fitted on ceramic blanket at 800 C, checked on the rest and on stone wool."""
+    from phase_ii.models import architectures as A
+    rcf = dict(type="fibre_felt", fibre=dict(d_um=3.0, solid="aluminosilicate", shot_frac=0.45), bulk_density=128)
+    for tc, vendor in ((400, .08), (600, .13), (800, .19), (1000, .27)):
+        assert abs(A.k_at(rcf, tc + 273.15)["total"] / vendor - 1) < 0.20
+    rw = dict(type="fibre_felt", fibre=dict(d_um=5.0, solid="basalt_glass", shot_frac=0.30), bulk_density=100)
+    for tc, vendor in ((200, .060), (400, .107), (600, .175)):
+        assert abs(A.k_at(rw, tc + 273.15)["total"] / vendor - 1) < 0.15       # independent of the fit
+
+
+def test_architecture_bounds_and_limits():
+    from phase_ii.models import architectures as A
+    k_air = gases.k0("air", 1089.15)
+    # a foil stack with wide gaps can never beat still air: conduction equals the gas, radiation adds
+    lam = dict(type="laminate", sheet=dict(t_um=20, solid="stainless", emissivity=0.65), gap_um=1000, contact=dict(area_frac=0.0))
+    r = A.k_at(lam, 1089.15)
+    assert r["conduction"] >= 0.99 * k_air and r["total"] > 0.15
+    # wide-cell foam: gas term is the free gas times porosity
+    f = dict(type="foam", solid="fired_clay", bulk_density=513, cell_um=400, strut_frac=0.5)
+    assert abs(A.k_at(f, 815 + 273.15)["total"] / 0.20 - 1) < 0.25             # grade-23 firebrick, vendor 0.20
+    # needle network: finer needles at the same fraction give smaller pores and less gas conduction
+    def nn(d):
+        return dict(type="needle_network", green=dict(d_nm=d, phi=0.2, solid="ettringite"),
+                    fired=dict(solid="fired_ettringite", mass_yield=0.536, lateral_keep=0.75), junction="bonded")
+    assert A.k_at(nn(100), 1089.15)["conduction"] < A.k_at(nn(1000), 1089.15)["conduction"]
+    # drying criterion: thinner needles need a denser network to survive capillary pressure
+    assert A.phi_dry_stable(50e-9, 22e9, 0.1) > A.phi_dry_stable(500e-9, 22e9, 0.1)
+
+
+def test_engine_architecture_candidate_is_conditional(led):
+    a = _arch(dict(type="fibre_felt", fibre=dict(d_um=3.0, solid="aluminosilicate", shot_frac=0.45), bulk_density=128))
+    b = dict(build_class="intrinsic_material", equipment=[], steps=1, active_hours=0.5, elapsed_hours=0.5, skill=0, hazard=1,
+             min_purchase_usd=60, process_kWh_per_L=0.0, install=1, maintenance=0, durability=3)
+    c = dict(name="blanket", lineage="FELT", category="architecture", form="mat", processing=[], unknowns=[], arch=a, build=b)
+    res = E._evaluate_candidate(c)
+    assert res["status"] == "ok" and res["conditional"] and res["complexity"] > 0     # no evidence block -> conditional
+    c2 = copy.deepcopy(c)
+    c2["arch"]["evidence"] = dict(structure="sourced:X", stability="sourced:X", price="sourced:X")
+    assert E._evaluate_candidate(c2)["conditional"] == []
+    c3 = copy.deepcopy(c); del c3["build"]
+    with pytest.raises(E.EngineError):
+        E.validate_candidate(c3)
+
+
+def test_kiln_cylinder_reduces_to_flat_wall_when_thin():
+    from phase_ii.models import kiln, system
+    layer = [dict(thickness_mm=10, component="RCF_BLANKET_128")]
+    qp, temps, radii = kiln.radial(layer, 5.0, 816 + 273.15, "mid", emissivity=0.9)   # 5 m radius: nearly flat
+    flat = system.solve(layer, "mid")["q_W_m2"]
+    assert abs(qp / (2 * 3.14159265 * 5.005) / flat - 1) < 0.02

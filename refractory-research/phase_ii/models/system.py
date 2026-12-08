@@ -14,7 +14,7 @@ import numpy as np
 
 from models import wall as p1wall  # Phase I
 
-from . import components, material
+from . import architectures, components, material
 
 T_HOT = 816.0 + 273.15
 T_AMB = 298.15
@@ -29,11 +29,13 @@ def _layer_k(spec, scenario):
         f = components.kfun(spec["component"])
         mult = {"low": 0.9, "mid": 1.0, "high": 1.1}[scenario]
         return lambda T: mult * f(T)
-    mat = spec["material"]
+    is_arch = "arch" in spec
+    mat = spec["arch"] if is_arch else spec["material"]
     key = json.dumps(mat, sort_keys=True)
     if key not in _KCACHE:  # one grid per material, all three scenarios
         grid = np.linspace(300.0, 1400.0, 12)
-        _KCACHE[key] = (grid, np.array([material.k_scenarios(mat, float(T))[:3] for T in grid]))
+        fn = architectures.k_scenarios if is_arch else material.k_scenarios
+        _KCACHE[key] = (grid, np.array([fn(mat, float(T))[:3] for T in grid]))
     grid, vals = _KCACHE[key]
     col = vals[:, {"low": 0, "mid": 1, "high": 2}[scenario]]
     return lambda T: float(np.interp(T, grid, col))
@@ -42,6 +44,8 @@ def _layer_k(spec, scenario):
 def layer_limit_C(spec):
     if "component" in spec:
         return components.COMPONENTS[spec["component"]]["limit_C"]
+    if "arch" in spec:
+        return spec["arch"]["t_limit_C"]
     p = material.precursors()
     return min(p[i]["t_limit_C"] for i, w in spec["material"]["solids"].items() if w > 0.02)
 
@@ -49,6 +53,8 @@ def layer_limit_C(spec):
 def layer_cost_per_L(spec, which="price_mid"):
     if "component" in spec:
         return components.COMPONENTS[spec["component"]]["usd_per_L"]
+    if "arch" in spec:
+        return architectures.cost_per_L(spec["arch"], which.replace("price_", ""))
     return material.cost_per_L(spec["material"], which)
 
 

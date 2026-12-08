@@ -35,6 +35,16 @@ def run(candidate, operator, hypothesis, forecast, lessons=(), policy="PI: LLM w
     res = E.evaluate(led, it)
     if res.get("status") != "ok":
         print(f"{it} {cid}: {res['status']}: {res.get('reason')}")
+    elif "Q_mid" in res:
+        print(f"{it} {cid}: kiln needs {res['Q_mid']:.0f} W [{res['Q_low']:.0f}-{res['Q_high']:.0f}] (forecast {forecast['Q_W']}) | wall {res['Q_wall']:.0f} "
+              f"lid {res['Q_lid']:.0f} floor {res['Q_floor']:.0f} | shell {res['shell_C']} C | fill ${res['usd_total']:.0f} | holds on "
+              f"{res['power_W']} W: {res['holds_on_power']} | complexity {res.get('complexity')} | violations {res['vetoes']}")
+    elif "arch_type" in res:
+        k = res["k"]
+        print(f"{it} {cid}: k816 {res['k816_mid']:.3f} [{res['k816_low']:.3f}-{res['k816_high']:.3f}] (forecast {forecast['k816_mid']:.3f}) "
+              f"cond {k['816']['conduction']:.3f} rad {k['816']['rad']:.3f} net {k['816']['contact']:.3f} | k400 {k['400']['mid']:.3f} "
+              f"| rho {res['bulk_density']} D {res['D1_nm']} nm | ${res['cost_per_L']:.2f}/L [{res['cost_per_L_low']:.2f}-{res['cost_per_L_high']:.2f}] "
+              f"| complexity {res.get('complexity')} | vetoes {len(res['vetoes'])} cond {len(res['conditional'])} flags {len(res['flags'])}")
     elif "k816_mid" in res:
         k = res["k"]
         print(f"{it} {cid}: k816 {res['k816_mid']:.3f} [{res['k816_low']:.3f}-{res['k816_high']:.3f}] (forecast {forecast['k816_mid']:.3f}) "
@@ -65,3 +75,24 @@ def fc(mid, lo, hi, cost, fail, conf="medium"):
 
 def fcw(q, usd, fail, conf="medium"):
     return dict(q_W_m2=q, usd_per_m2=usd, expected_failure_mode=fail, confidence=conf)
+
+
+def fck(Q, usd, fail, conf="medium"):
+    return dict(Q_W=Q, usd_total=usd, expected_failure_mode=fail, confidence=conf)
+
+
+def build(cls, equipment, steps, active_h, elapsed_h, skill, hazard, min_usd, kwh_per_L, install, maint, durability):
+    """Feasibility record (engine.validate_build).  Scores 0-3; durability None when unknown."""
+    return dict(build_class=cls, equipment=list(equipment), steps=steps, active_hours=active_h, elapsed_hours=elapsed_h, skill=skill,
+                hazard=hazard, min_purchase_usd=min_usd, process_kWh_per_L=kwh_per_L, install=install, maintenance=maint,
+                durability=durability)
+
+
+def acand(name, lineage, form, processing, unknowns, arch, bld, parents=()):
+    return dict(name=name, lineage=lineage, category="architecture", form=form, processing=list(processing), unknowns=list(unknowns),
+                parents=list(parents), arch=arch, build=bld)
+
+
+def kcand(name, processing, unknowns, kiln, bld, parents=()):
+    return dict(name=name, lineage="KILN", category="kiln", form="cylindrical kiln", processing=list(processing),
+                unknowns=list(unknowns), parents=list(parents), kiln=kiln, build=bld)

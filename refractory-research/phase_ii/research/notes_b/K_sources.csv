@@ -1,0 +1,17 @@
+branch,id,title,author_or_assignee,year,doi_or_patent,url,access,what_it_was_used_for
+K,K01,High temperature resistant insulation mat,"Unifrax (US 9,452,719)",2016,US9452719B2,https://patents.google.com/patent/US9452719B2/en,opened,Table 3 k at 200-800 C for 190/210 kg/m3 AES mat
+K,K02,Superwool/Kaowool/Cerablanket/Cerawool datasheets,Morgan Thermal Ceramics,various,,https://morganthermalceramics.com/media/5855/3-superwool-plus-blanket.pdf,snippet,RCF 128 kg/m3 k at 800 C
+K,K03,Experimental Characterization of Thermal Conductivity and Microstructure of Opacifier-Fiber-Aerogel Composite,PMC6225116,2018,,https://pmc.ncbi.nlm.nih.gov/articles/PMC6225116/,opened,"SiC opacifier, bare mat vs composite at 750 C"
+K,K04,JM Q-Fiber data sheet,Johns Manville,,,https://www.jm.com/content/dam/jm/global/en/oem/aerospace/q-fiber-felt/JM_Q_Fiber_Data_Sheet.pdf,snippet,high-silica mat k and shrinkage
+K,K05,Chinese high-silica needled mat listings,made-in-china vendors,,,https://unioncomposites.en.made-in-china.com/product/pOfGhUZHHJcb/China-Over-96-Sio2-Content-High-Silica-Fiberglass-Needled-Felt-for-Engine-Insulation.html,snippet,vendor k and shrinkage claims
+K,K06,Rayon graphite felt (Matmatch) and Olmec soft felt brochure,Matmatch / Olmec,,,https://matmatch.com/materials/good00071-rayon-graphite-felt,snippet,carbon felt k
+K,K07,Opacified silica felt TiO2 study (via Google patents search result),,,,https://core.ac.uk/works/24892485,snippet,TiO2 reduces k over 20% at 760 C
+K,K08,Insulation for high temperature applications,"Johns Manville (US 7,993,724)",2011,US7993724B2,https://patents.google.com/patent/US7993724B2/en,opened,fibre diameter effect
+K,K09,Otsuka Tismo potassium titanate fibres,Otsuka Chemical,,,https://www.environmental-expert.com/products/potassium-titanate-fibers-tismo-65641,snippet,fibre size
+K,K10,"Process for producing metal oxide fibers, textiles and shapes","Union Carbide (US 3,385,915)",1968,US3385915A,https://patents.google.com/patent/US3385915A/en,opened,"relic process details (first 100k chars only, OCR garbled)"
+K,K11,Aalborg stone wool shrinkage poster/paper,Jensen et al.,2023,,https://vbn.aau.dk/files/481799493/PeterJensen_poster.pdf,snippet,shrinkage and crystallisation
+K,K12,Fibrous material comprised of vermiculite coated fibers,"(US 4,532,176)",1985,US4532176,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4532176,snippet,Rockwool shrinkage
+K,K13,Sterling Seal 1x24x25 ft 8 lb ceramic blanket,Zoro,2026,,https://www.zoro.com/sterling-seal-supply-1x24x25-roll-ceramic-insulation-8lb-2300f-2300cfb8lb1x24x25x1/i/G300721916,snippet,price
+K,K14,UniTherm CF8 1x48x25 ft,Home Depot,2026,,https://homedepot.com/p/UniTherm-Ceramic-Fiber-Insulation-Blanket-Roll-8-Density-2300-F-1in-x48in-x25ft-for-Kilns-Ovens-Furnaces-Forges-Stoves-CF8-1-48X25/305950815,snippet,price
+K,K15,Roxul Comfortboard pricing thread,Green Building Advisor,,,https://greenbuildingadvisor.com/question/comfortboard-pricing-triple-per-r-vs-foamboard,snippet,stone wool board price
+K,K16,"Searches for basalt felt, high-silica mat, carbon felt US retail price",,,,,snippet,no US retail price found
