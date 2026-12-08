@@ -67,6 +67,7 @@ Details and locators are in `research/notes/` (branches A–G) and `research/dec
 - **Opacifier size matters more than opacifier identity.** Mie optimum at 816 °C is 1.5–3 µm (model); the one direct experiment found 2.2 µm SiC best of seven sizes from 1.3 to 17.5 µm (measured, Jo 2016). Pigment-grade 0.2–0.3 µm titania or iron oxide is 10–25 times weaker (model). Unopacified fumed silica reaches 0.092 at only 600 °C (measured, Jo 2016). Blending two opacifiers gives at most a 3 % gain over the better one alone (model, `results/opacifier_blend.csv`), so a blend is only a hedge against one product being badly sized.
 - **Silica fume is cheap but thermally limited.** Retail white fume is $2.76/kg against $22.50/kg for fumed silica (listings opened 2026-12-08). Pressed fume shows no shrinkage to about 900 °C in a fast dilatometer run, about 1 % at 950 °C and 12 % in 70 min at 1000 °C (measured, Majling 1994). Granules with 12 % fume shrank 5.5 % after 24 h at 900 °C against 1.3–1.8 % without (patent). Alkali accelerates cristobalite formation.
 - **Fumed silica is stable to about 950–1000 °C**; about 5 % fumed alumina cuts 1000 °C shrinkage roughly threefold (literature); glass fibre lowers the shrinkage onset to 550–750 °C, so hot-zone fibre should be AES, RCF or silica.
+- **Non-silica networks are not a counterexample.** Alumina-based microporous board reaches 0.044 at 800 °C at 400–450 kg/m³ (vendor) and fumed-alumina compacts 0.040–0.065 over 200–1000 °C (measured, abstract only), so the same pore physics applies with a higher solid conductivity and a higher price; no retail fumed alumina was found. Calcium-silicate boards are coarse-pored (0.125–0.185 at 800 °C, vendor), and no magnesia- or zirconia-based body below 0.08 at this temperature was found.
 - **Precipitated silica is not a cheap substitute.** Room-temperature pressure-dependence measurements give 3.4 times larger effective pores and two to five times stronger gas–solid coupling than fumed silica (measured, KIT and IEA Annex 39). The only retail grade found is a 16 µm anti-caking powder. Model: 0.12 W/(m·K) at 816 °C.
 - **Binders.** Alkali silicates, phosphates, oxychlorides and gypsum are all rejected (fluxing, dense necks, corrosive off-gassing). The least damaging bond is a point bond formed in place: 1–3 parts hydrated lime, dry-blended, pressed, then held at 80 °C and ≥90 % relative humidity for 3–6 h raised strength from 0.25 to 0.83–1.03 MPa with "no significant change" in conductivity (patent, Nichias, for ≤50 nm silica).
 - **Contact necks are thermally expensive.** For binder localised at particle contacts, neck radius scales with the fourth root of binder volume (derived, `research/decision_log.md` D7), so 0.5 vol % binder already multiplies solid conduction several-fold. Strength rises with neck area, conduction with neck radius. This is why 2 % lime is the ceiling used here and why castables fail.
@@ -136,7 +137,19 @@ Conclusions: T1 with zircon flour survives every single adverse assumption; T2 a
 - Fume in granules more than tripled 900 °C shrinkage (patent).
 - SiC begins to oxidise between 840 and 1040 °C depending on size (measured in O₂), so SiC opacification decays at a hot face.
 
-**Cheapest sourcing scenario.** At opened retail prices the floor is S3 at $1.31/L. Reaching $0.25/L would need silica fume near $0.30/kg and opacifier near $1/kg. Such prices are typical of bulk industrial supply, but no listing or quote was obtained, so the stretch cost is classified **failed at verified prices, unknown at bulk prices**. Per unit of thermal resistance at 816 °C mean (`results/cost_per_resistance.csv`, $ per m² per m²K/W): loose perlite 50, S3 99–125, S2 154–189, T2 184–226, fibre blanket 230, P1z 286–340, K-23 firebrick 590. Loose perlite is cheaper per unit resistance than anything here but needs 3.5–4.5 times the thickness.
+**Cheapest sourcing scenario.** At opened retail prices the floor is S3 at $1.31/L of consumed ingredients. What a builder would actually pay is higher, because powders come in fixed packages (`models/cost_scenarios.py`, `results/cost_scenarios.csv`; 10 % processing loss assumed; before shipping):
+
+| Candidate | Package outlay for 10 L | for 50 L | Consumed $/L at retail | Hypothetical bulk (fume $0.40/kg, opacifier $1.50/kg) | Hypothetical free fume and $1/kg opacifier |
+|---|---|---|---|---|---|
+| P1z | $144 | $355 | 6.12 | 5.19 | 5.13 |
+| T1 | $178 | $411 | 4.58 | 3.34 | 3.21 |
+| T2 | $143 | $316 | 3.51 | 2.43 | 2.26 |
+| S2 | $148 | $226 | 2.33 | 0.61 | 0.35 |
+| S3 | $73 | $155 | 1.46 | 0.34 | 0.17 |
+
+The hypothetical columns are not verified supply: no bulk quote or free source was obtained. They show that the $0.25/L stretch is reachable only by the fume-majority bodies, and only if both the fume and the opacifier come at industrial bulk or waste prices. The stretch cost is therefore classified **failed at verified prices, unknown at bulk prices**. Labour is not costed: 50 L is about 76 tiles of 230 × 115 × 25 mm, each needing about 5 tonnes-force at 2 MPa (derived), plus a few kilowatt-hours for the humid cure (estimated).
+
+Per unit of thermal resistance at 816 °C mean (`results/cost_per_resistance.csv`, $ per m² per m²K/W): loose perlite 50, S3 99–125, S2 154–189, T2 184–226, fibre blanket 230, P1z 286–340, K-23 firebrick 590. Loose perlite is cheaper per unit resistance than anything here but needs 3.5–4.5 times the thickness.
 
 ## 8. Best homogeneous cement versus best wall system
 
@@ -168,7 +181,7 @@ Cheapest wall for a fixed heat loss of 600 W/m² with every fume-bearing layer k
 
 So the graded fume wall is the cheapest option under 100 mm, the fumed-silica tile wall is the thinnest (46 mm) at about twice that cost, and loose perlite is far cheaper than either whenever 170 mm of wall is acceptable.
 
-These are system results at a wall mean near 450 °C, not material-level passes at 816 °C mean. A 13 mm blanket facing only lowers the fume layer's hot side to about 750–775 °C; a 12 mm fumed-silica layer lowers it to about 625 °C; a 64 mm firebrick face lowers it to 555–570 °C. A graded wall (stable hot layer, cheap fume core) is therefore the practical way to use fume, and the powder bodies need a facing in any case because they are friable and some opacifiers conduct electricity.
+These are system results at a wall mean near 450 °C, not material-level passes at 816 °C mean. The powder walls also store far less heat: 50 mm of T1 is about 20 kg per m² of wall against 58 kg for 114 mm of K-23 firebrick (derived from densities), which shortens heat-up; transient behaviour was not modelled. A 13 mm blanket facing only lowers the fume layer's hot side to about 750–775 °C; a 12 mm fumed-silica layer lowers it to about 625 °C; a 64 mm firebrick face lowers it to 555–570 °C. A graded wall (stable hot layer, cheap fume core) is therefore the practical way to use fume, and the powder bodies need a facing in any case because they are friable and some opacifiers conduct electricity.
 
 ## 9. Requirement-by-requirement classification
 

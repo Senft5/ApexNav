@@ -21,7 +21,7 @@
 | `results/audit_sensitivity.csv` | Adversarial one-at-a-time and worst-case sensitivity |
 | `results/stability_sinter.csv` | Sintering screen: hours to 2 % shrinkage |
 | `results/wall_systems.csv`, `wall_optimum.csv` | Wall heat loss, interface temperatures and cheapest graded wall for a fixed heat loss, 816 °C hot face |
-| `results/cost_per_resistance.csv` | Cost per unit thermal resistance against controls |
+| `results/cost_per_resistance.csv`, `cost_scenarios.csv` | Cost per unit thermal resistance against controls; 10 L and 50 L package outlay and bulk-price scenarios |
 | `results/opacifier_rosseland.csv`, `opacifier_blend.csv`, `inverse_design_*.{csv,png}` | Opacifier screening, binary-blend scan and inverse-design map |
 | `results/log_*.txt` | Console output of each model from the last `run_all.sh` |
 | `run_all.sh`, `requirements.txt`, `environment.txt` | Reproduction command and environment |

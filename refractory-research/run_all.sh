@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 python3 -m pytest tests -q
-for m in opacifier_study inverse_design calibrate validate candidates analysis audit opacifier_blend wall_opt thermo moisture capillary zbs; do
+for m in opacifier_study inverse_design calibrate validate candidates analysis audit opacifier_blend wall_opt cost_scenarios thermo moisture capillary zbs; do
   echo "== models.$m"
   python3 -m "models.$m" > "results/log_$m.txt" 2>&1 || { echo "FAILED: models.$m (see results/log_$m.txt)"; exit 1; }
 done
