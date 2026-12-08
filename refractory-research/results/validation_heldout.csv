@@ -1,0 +1,15 @@
+case,T_C,k_reported,k_model_A,k_model_low,k_model_high,err_pct_A,within_envelope,solid,gas,rad,D_h_nm,note
+"E44 Ex5: 21% 14nm + 63% 150nm silica + 16% zircon 1um, 580 kg/m3 (patent, GHP)",30,0.0275,0.0322,0.0322,0.0385,17.3,False,0.0187,0.0128,0.0007,99.1,patent example
+"E44 Ex5: 21% 14nm + 63% 150nm silica + 16% zircon 1um, 580 kg/m3 (patent, GHP)",800,0.0851,0.0693,0.0648,0.079,-18.5,False,0.0268,0.0157,0.0269,99.1,patent example
+"E08 Ex12: ~43% FeSi fume + 18.5% pyrogenic + 31% ilmenite + 7% fibre, 380 kg/m3 (patent)",300,0.039,0.0376,0.0371,0.0443,-3.6,True,0.0111,0.0237,0.0028,200.7,patent example; ilmenite represented by hematite optics (ASSUMPTION); body heated 2 h 750 C
+Jo 2016 s1: 82.67 FS(312) / 12.67 SiC 4.4um / 4.67 glass fibre (GHP; rho ASSUMED 350),400,0.028,0.0294,0.0269,0.0332,5.1,True,0.0097,0.0088,0.0109,37.6,"measured, density assumed"
+Jo 2016 s1: 82.67 FS(312) / 12.67 SiC 4.4um / 4.67 glass fibre (GHP; rho ASSUMED 350),600,0.026,0.0432,0.038,0.0516,66.2,False,0.0106,0.0084,0.0241,37.6,"measured, density assumed"
+Jo 2016 s2: 80 / 10 / 10,400,0.034,0.0318,0.0293,0.0355,-6.6,True,0.0105,0.009,0.0123,38.8,"measured, density assumed"
+Jo 2016 s2: 80 / 10 / 10,600,0.041,0.0474,0.0421,0.0557,15.6,False,0.0114,0.0087,0.0273,38.8,"measured, density assumed"
+Jo 2016 s3: 82.67 / 4.67 / 12.67,400,0.039,0.0384,0.0355,0.0423,-1.6,True,0.0108,0.0087,0.0188,37.5,"measured, density assumed"
+Jo 2016 s3: 82.67 / 4.67 / 12.67,600,0.056,0.0621,0.056,0.0708,10.9,True,0.0118,0.0084,0.0419,37.5,"measured, density assumed"
+Jo 2016 s4: 80 / 2 / 18,400,0.046,0.0447,0.0426,0.0474,-2.8,True,0.0116,0.009,0.0242,38.7,"measured, density assumed"
+Jo 2016 s4: 80 / 2 / 18,600,0.075,0.0748,0.0701,0.0806,-0.3,True,0.0126,0.0086,0.0535,38.7,"measured, density assumed"
+Jo 2016 s5: 96 / 2 / 2,400,0.054,0.0515,0.0472,0.0571,-4.6,True,0.0094,0.0077,0.0345,32.1,"measured, density assumed"
+Jo 2016 s5: 96 / 2 / 2,600,0.092,0.0941,0.0849,0.1062,2.3,True,0.0102,0.0074,0.0765,32.1,"measured, density assumed"
+"Lian 2018: 60 Aerosil300 / 20 SiC 3.3um / 20 glass fibre, 405 kg/m3",600,0.031,0.0368,0.0347,0.0413,18.7,False,0.0168,0.0097,0.0103,45.6,measured (cyclic heat method); reported as upper bound '<0.031' 100-600 C
