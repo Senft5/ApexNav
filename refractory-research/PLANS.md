@@ -9,7 +9,9 @@ Read `AGENTS.md` and `RESEARCH_PROTOCOL.md`. This initial plan is a starting poi
 
 ## User amendments to scope (binding, recorded verbatim; protocol text itself is unchanged)
 - 2026-12-08, user: "materials other than cement like materials are suitable if they are truly wonder materials like insulating mats etc. They just must basically conform to the same constraints. We need to find a new super material though."
-  Interpretation: any form factor (mat, blanket, felt, paper, quilted/pouched panel, board, loose or rammed fill) is a valid primary answer, not only an "alternative path", provided it meets the same k / temperature / setting-readiness / no >=700 C manufacturing firing / accessibility / cost constraints. Novelty ("new super material") is now an explicit objective. CAC remains excluded. Rankings still keep monolithic-cement-like and non-cement forms distinguishable.
+  Interpretation (amendment 1): any form factor (mat, blanket, felt, paper, quilted/pouched panel, board, loose or rammed fill) is a valid primary answer, not only an "alternative path", provided it meets the same k / temperature / setting-readiness / no >=700 C manufacturing firing / accessibility / cost constraints. Novelty ("new super material") is now an explicit objective. CAC remains excluded. Rankings still keep monolithic-cement-like and non-cement forms distinguishable.
+- 2026-12-08, user: "the .08 part could be impossible and is more insinuating that insulation is incredibly key to the material properties desired"
+  Interpretation (amendment 2): k < 0.08 W/(m K) at 816 C mean is a stretch target expressing that insulating performance is the dominant objective; it is no longer a hard gate that rejects otherwise-best candidates. Every candidate is still reported against 0.08 (pass / margin / miss), conductivity at operating temperature stays the first ranking criterion after verified feasibility, and no candidate above 0.08 may be described as meeting the target.
 
 ## Milestones
 - [ ] Establish benchmark datasets; verify conductivity temperature basis, densities, shrinkage, strength and processes.
