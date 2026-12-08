@@ -1,17 +1,17 @@
 {
- "iterations": 68,
- "with_numeric_forecast": 67,
- "median_abs_forecast_error_pct": 4.0,
- "max_abs_forecast_error_pct": 41.7,
+ "iterations": 77,
+ "with_numeric_forecast": 76,
+ "median_abs_forecast_error_pct": 6.05,
+ "max_abs_forecast_error_pct": 149.6,
  "outcomes": {
-  "confirmed": 50,
+  "confirmed": 47,
   "inconclusive": 1,
   "not_evaluable": 1,
-  "partly": 9,
-  "refuted": 7
+  "partly": 12,
+  "refuted": 16
  },
  "not_evaluable": 1,
- "vetoed": 4,
- "lessons": 48,
+ "vetoed": 43,
+ "lessons": 60,
  "active_lessons": 43
 }

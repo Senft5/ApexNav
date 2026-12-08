@@ -29,7 +29,7 @@ from pathlib import Path
 from phase_ii.models import material, system, structure, gases, components
 
 HERE = Path(__file__).resolve().parent
-MODEL_VERSION = "p2-model-1.5"
+MODEL_VERSION = "p2-model-1.6"
 T816 = 816.0 + 273.15
 EVAL_T_C = (400.0, 600.0, 816.0, 1000.0)
 LINEAGES = ("REF", "FS", "CLAY", "CSH", "OXD", "RAD", "DE", "LAM", "SYS", "NONAIR", "BENCH")
@@ -40,6 +40,7 @@ OPERATORS = ("seed", "add_precursor", "remove_precursor", "substitute_precursor"
              "change_density", "change_atmosphere")
 EXCLUDED = {"calcium aluminate": "user constraint", "ciment fondu": "user constraint", "asbestos": "hazard",
             "chromate": "hazard", "lead oxide": "hazard", "litharge": "hazard", "red lead": "hazard", "lead frit": "hazard"}
+CHROMATE_PARTNERS = ("HL", "SS", "LS", "GY", "MGO", "MGC", "CSI", "XON", "WO", "AT", "ATG", "BT", "BC")
 PORE_FORMERS = ("foam", "floc_dry", "burnout", "freeze_cast", "in_situ_decomposition")
 K_THRESH = (0.05, 0.08, 0.10, 0.12, 0.15, 0.20)
 COST_BANDS = (0.10, 0.25, 0.50, 1.0, 2.0, 4.0)
@@ -283,8 +284,12 @@ def _material_eval(m: dict, processing, max_fidelity=3):
         vetoes.append("C-S-H(I) matrix shrinks >11 % linear between 715 and 815 C (E05): cracks or must be pre-shrunk")
     if sol.get("SS", 0) > 0.03 and (sol.get("FS", 0) + sol.get("SF", 0)) > 0.3:
         vetoes.append("alkali silicate with nano-silica: k rose 1.5-2x in Jo 2016 (C10) and alkali fluxes silica")
-    if sol.get("CHR", 0) > 0 and (sol.get("SS", 0) > 0 or sol.get("HL", 0) > 0):
-        vetoes.append("chromite with alkali or lime in hot air can form hexavalent chromium: excluded")
+    cr_partners = [i for i in CHROMATE_PARTNERS if sol.get(i, 0) > 0]
+    if sol.get("CHR", 0) > 0 and cr_partners:
+        vetoes.append("chromite with a lime-, alkali-, carbonate- or Ca/Mg-bearing ingredient (" + ", ".join(cr_partners) +
+                      ") in hot air can form hexavalent chromium: excluded")
+    elif sol.get("CHR", 0) > 0:
+        out["flags"].append("chromite: fired body needs a chromium(VI) leach test before use; retail grain size is not stated")
     for i, w in sol.items():
         if w > 0.02 and p[i]["t_limit_C"] < 816.0:
             vetoes.append(f"{i} is above its {p[i]['t_limit_C']:.0f} C limit at an 816 C mean (usable only in a cooler layer)")
@@ -296,8 +301,15 @@ def _material_eval(m: dict, processing, max_fidelity=3):
                    "validation data; the model also leaves opacifier grains out of the solid path")
     if out["bound_check"] != "ok":
         ood.append(out["bound_check"])
-    if press > 9e4 and parts["conduction"] < 0.98 * kg_free and parts["D1_nm"] > 1000.0:
-        ood.append("conduction below the free-gas value with pores wider than 1 um: outside what any structure can do")
+    if press > 9e4 and parts["conduction"] < 0.98 * kg_free and parts["D1_nm"] > 30000.0:
+        ood.append("conduction below the free-gas value with pores wider than 30 um: outside what any structure can do")
+    for key, what in (("e_override", "extinction"), ("bet_override", "surface area"), ("pore", "pore size")):
+        if m.get(key):
+            ood.append(f"proposer-supplied {what} ({key}): the result is only as good as that input and is not on the frontier")
+    if m.get("optics_override"):
+        out["flags"].append("proposer-supplied opacifier grade (optics_override): a what-if, not a purchasable grade unless sourced")
+    if m.get("bond") == "loose" and m["bulk_density"] > 1.5 * rho_loose:
+        out["flags"].append("bond 'loose' at more than 1.5 x the loose-fill density: a poured powder does not reach this without pressing")
     out.update(fidelity=3, vetoes=vetoes, ood=ood)
     return out
 

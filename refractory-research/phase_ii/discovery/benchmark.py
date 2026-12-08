@@ -150,7 +150,11 @@ def score_ledger(root):
     for r in E.rows(led, "main"):
         if r["evaluation"] is None:
             continue
-        trace.append(score_result(r["evaluation"]["result"]))
+        res = r["evaluation"]["result"]
+        if r["evaluation"].get("model_version") != E.MODEL_VERSION:
+            # the stored ledger is kept as the agent wrote it; its candidates are re-scored with the current evaluator
+            res = E._evaluate_candidate(r["candidate"])
+        trace.append(score_result(res))
     return trace[:BUDGET]
 
 

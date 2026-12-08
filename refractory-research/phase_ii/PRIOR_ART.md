@@ -17,15 +17,15 @@ in the searches recorded in `research/notes/`; it does not mean it does not exis
 | Opacifier screening in fibre felts | Measured | D14 (McDonnell Douglas 1972) |
 | LLM-driven propose-evaluate-reflect loop for materials | Published method | L01-L04 (LLMatDesign, arXiv:2406.13163) |
 
-## Phase II leads against that background
+## Phase II leads against that background (revised after the independent audit)
 | Lead | What is old | What was not found in the literature searched |
 |---|---|---|
-| Loose DE + 30 % fine opacifier | DE fill; opacified perlite | A measured k for opacified loose natural DE above 400 °C. The idea is an obvious combination; its value is that both parts are cheap and one of them is measured |
-| Milled attapulgite + fine opacifier as a dry fill | Attapulgite as absorbent, drilling mud, binder; palygorskite keeps 61 m²/g after 750 °C (A07) | Any measured k of attapulgite or sepiolite powders or boards above 400 °C in air (A notes, "still unknown"). The lead is a prediction with no anchor |
-| Fumed silica diluted 5:1 to 2:1 with attapulgite, 30 % opacifier | Microporous boards; clay and fibre fillers in such boards are plausible prior art that was **not searched for specifically** | A measured k for this blend. Expect prior patents on clay-extended microporous insulation; none was retrieved |
-| Loose-fill version of the same blend (no pressing) | Free-flowing microporous granulate is commercial (used in validation) | A loose clay/fumed-silica/opacifier blend |
+| Plain loose natural DE as the kiln wall fill | Entirely old: DE fill is a nineteenth-century insulation and its k(T) was measured in 1963 (A01) | Nothing new is claimed. Its value here is the comparison with perlite at wall level |
+| Loose DE + 30 % zircon opacifier | DE fill; opacified perlite; zircon-opacified microporous boards | A measured k for opacified loose natural DE above 400 °C. An obvious combination |
+| Fumed silica diluted about 1:2 with kaolin, 30 % zircon | Microporous boards; clay and fibre fillers in such boards are plausible prior art that was **not searched for specifically** | A measured k for this blend. Expect prior patents on clay-extended microporous insulation; none was retrieved |
+| Milled attapulgite + opacifier (withdrawn) | Attapulgite as absorbent, drilling mud, binder | Withdrawn: palygorskite's surface area falls to 10 m²/g at 800 °C (P2-02). No measured hot k of any clay powder was found by the investigator or the auditor |
 | Non-autoclaved C-S-H floc as a cool-zone layer | Non-autoclaved C-S-H powders of 93-200 kg/m³ (E notes) | k of such a powder at 100-500 °C |
-| Graded dry wall (refractory clay fill hot, DE cool) | Graded linings are standard practice | — |
+| Graded dry wall (refractory clay fill hot, DE cool; withdrawn with attapulgite) | Graded linings are standard practice | — |
 
 ## Ideas examined and found to be already closed by evidence
 - Dissolved iron in glass or slag as an opacifier: two to three orders of magnitude too weak (D04, D05).

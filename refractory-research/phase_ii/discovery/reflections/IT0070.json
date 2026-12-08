@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.107 [0.085-0.128] at $1.01/L as forecast: 5 um SiC is past its optimum size and costs more than zircon.",
+ "lessons": [
+  {
+   "text": "In loose DE, 30 % SiC grit (5 um) gives 0.107 at $1.0/L: worse and dearer than zircon opacifier (0.099, $0.81/L). SiC only earns its price at 1-3 um.",
+   "scope": "DE",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "none"
+}

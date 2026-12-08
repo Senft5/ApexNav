@@ -74,14 +74,21 @@ Two economic regimes follow:
 - Opacifier particle-size sensitivity run after a result beat its forecast: all leads are conditional on 1-3 um grains.
 - Independent audit commissioned (`INDEPENDENT_AUDIT.md`); deliverables of protocol section 9 written.
 
+- Independent audit returned: two claims wrong, six overstated, five holding with caveats. Three premises of the
+  cheap leads were false (attapulgite stability, chromite price, pigment size). Source re-opened and confirmed.
+- Evaluator 1.6 and data corrections (DECISIONS.md P2-D9); all 68 candidates re-evaluated; nine new pre-registered
+  iterations (IT0069-IT0077); overturned leads re-reflected; benchmark re-scored; every deliverable rewritten to the
+  post-audit conclusions. Outcome: plain DE is the cheap answer; the strict-k lead is back at Phase I's price; no
+  new cheap superinsulation.
+
 ## Status of the work packages (2026-12-08, end of session)
 1. Research branches: done.
 2. Models: done to the extent used. Not built: cylindrical wall (the Phase I flat-wall solver was reused), a
    laminate/foil-stack model with spacer conduction (the engine returns `not_evaluable`), a foam/pore-former model.
 3. Discovery engine: done and used; benchmark done at small n.
-4. Audit and deliverables: done; see REPORT.md section 9.
+4. Audit and deliverables: done; the audit overturned the cheap leads and the deliverables were revised
+   (REPORT.md sections 9 and 9a).
 
 ## What would reopen the plan
-A measurement. In order: the kiln hold-power comparison, the opacifier settling test, the shrinkage test, the
-chromate strip test (EXPERIMENTS.md 1-4). With one measured k for the attapulgite family the clay lineage can be
-calibrated or closed, and the engine's fidelity ladder gains a real top rung.
+A measurement. In order: the kiln hold-power comparison of perlite and plain DE, the DE shrinkage test, then the
+opacifier tests (EXPERIMENTS.md 1-4). Desk work that could still change the picture is listed in STATE.md.

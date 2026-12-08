@@ -1,0 +1,16 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.092 [0.074-0.112] at $0.82/L (forecast 0.100). A sized hematite would beat zircon in DE, but I found no retail source for one.",
+ "lessons": [
+  {
+   "text": "Pigment-grade red iron oxide is 0.17-0.22 um (Bayferrox 130M data sheet), far below the 1-3 um optimum: in DE it gives 0.129 against 0.134 for no opacifier. A 1-3 um hematite would give 0.092 but no retail source was found. L043 ('less of a gamble than chromite') was backwards.",
+   "scope": "RAD",
+   "confidence": "high",
+   "supersedes": [
+    "L043",
+    "L046"
+   ]
+  }
+ ],
+ "next": "none"
+}

@@ -1,28 +1,28 @@
 family,role,case,T_C,k_ref,k_model,k_low,k_high,err_pct,in_envelope,conduction,rad,D1_nm,e,source
-nano_aggregate,cal,Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED),200,0.022,0.0234,0.0161,0.0319,6.4,1,0.0201,0.0033,135,30.4,PhI A09 vendor
-nano_aggregate,cal,Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED),400,0.024,0.0282,0.0198,0.0401,17.6,1,0.0201,0.0081,135,35.5,PhI A09 vendor
-nano_aggregate,cal,Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED),600,0.029,0.0347,0.025,0.0513,19.7,1,0.02,0.0147,135,42.7,PhI A09 vendor
-nano_aggregate,cal,Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED),800,0.034,0.043,0.0315,0.0657,26.4,1,0.0198,0.0232,135,50.4,PhI A09 vendor
-nano_aggregate,test,Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUMED),200,0.023,0.0237,0.016,0.032,3.0,1,0.0198,0.0039,186,34.7,PhI A06 vendor
-nano_aggregate,test,Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUMED),400,0.026,0.0297,0.0205,0.042,14.3,1,0.02,0.0097,186,39.4,PhI A06 vendor
-nano_aggregate,test,Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUMED),600,0.031,0.0367,0.0259,0.0539,18.3,1,0.0198,0.0169,186,49.8,PhI A06 vendor
-nano_aggregate,test,Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUMED),800,0.039,0.0444,0.0319,0.0673,13.7,1,0.0196,0.0248,186,62.9,PhI A06 vendor
-nano_aggregate,test,"NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa",76.85,0.02011,0.0187,0.0125,0.025,-7.3,1,0.0177,0.0009,158,45.4,PhI D04 measured
-nano_aggregate,test,"NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa",226.85,0.02208,0.0201,0.0134,0.0282,-8.9,1,0.0179,0.0023,158,55.5,PhI D04 measured
-nano_aggregate,test,"NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa",426.85,0.02686,0.0228,0.0153,0.0333,-15.3,1,0.0177,0.005,158,68.4,PhI D04 measured
-nano_aggregate,test,Jo 2016 s1 82.67 FS312/12.67 SiC 4.4/4.67 fibre (rho 350 ASSUMED),400,0.028,0.0257,0.0196,0.0371,-8.2,1,0.0174,0.0083,60,31.6,PhI D01 measured
-nano_aggregate,test,Jo 2016 s1 82.67 FS312/12.67 SiC 4.4/4.67 fibre (rho 350 ASSUMED),600,0.026,0.0385,0.03,0.0571,48.0,0,0.0175,0.021,60,27.4,PhI D01 measured
-nano_aggregate,test,Jo 2016 s5 96/2/2,400,0.054,0.0417,0.0334,0.0535,-22.8,0,0.0177,0.024,51,11.0,PhI D01 measured
-nano_aggregate,test,Jo 2016 s5 96/2/2,600,0.092,0.0809,0.0647,0.1014,-12.1,1,0.0179,0.063,51,9.1,PhI D01 measured
-nano_granulate,test,"Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/30 ZR/5 fibre ASSUMED)",200,0.026,0.0312,0.025,0.0374,20.0,1,0.0273,0.0039,104,30.4,PhI A01 vendor
-nano_granulate,test,"Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/30 ZR/5 fibre ASSUMED)",400,0.036,0.0412,0.0329,0.0499,14.4,1,0.0309,0.0103,104,35.5,PhI A01 vendor
-nano_granulate,test,"Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/30 ZR/5 fibre ASSUMED)",600,0.049,0.0542,0.0434,0.0664,10.7,1,0.0338,0.0204,104,42.7,PhI A01 vendor
-nano_granulate,test,"Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/30 ZR/5 fibre ASSUMED)",800,0.064,0.0712,0.057,0.0882,11.2,1,0.0363,0.0349,104,50.4,PhI A01 vendor
+nano_aggregate,cal,Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED),200,0.022,0.0234,0.0161,0.0328,6.4,1,0.0201,0.0033,135,30.4,PhI A09 vendor
+nano_aggregate,cal,Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED),400,0.024,0.0282,0.0198,0.0435,17.6,1,0.0201,0.0081,135,35.5,PhI A09 vendor
+nano_aggregate,cal,Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED),600,0.029,0.0347,0.025,0.059,19.7,1,0.02,0.0147,135,42.7,PhI A09 vendor
+nano_aggregate,cal,Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED),800,0.034,0.043,0.0315,0.0798,26.4,1,0.0198,0.0232,135,50.4,PhI A09 vendor
+nano_aggregate,test,Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUMED),200,0.023,0.0237,0.016,0.0331,3.0,1,0.0198,0.0039,186,34.7,PhI A06 vendor
+nano_aggregate,test,Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUMED),400,0.026,0.0297,0.0205,0.046,14.3,1,0.02,0.0097,186,39.4,PhI A06 vendor
+nano_aggregate,test,Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUMED),600,0.031,0.0367,0.0259,0.0624,18.3,1,0.0198,0.0169,186,49.8,PhI A06 vendor
+nano_aggregate,test,Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUMED),800,0.039,0.0444,0.0319,0.0817,13.7,1,0.0196,0.0248,186,62.9,PhI A06 vendor
+nano_aggregate,test,"NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa",76.85,0.02011,0.0187,0.0125,0.0253,-7.3,1,0.0177,0.0009,158,45.4,PhI D04 measured
+nano_aggregate,test,"NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa",226.85,0.02208,0.0201,0.0134,0.0291,-8.9,1,0.0179,0.0023,158,55.5,PhI D04 measured
+nano_aggregate,test,"NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa",426.85,0.02686,0.0228,0.0153,0.0364,-15.3,1,0.0177,0.005,158,68.4,PhI D04 measured
+nano_aggregate,test,Jo 2016 s1 82.67 FS312/12.67 SiC 4.4/4.67 fibre (rho 350 ASSUMED),400,0.028,0.0257,0.0196,0.041,-8.2,1,0.0174,0.0083,60,31.6,PhI D01 measured
+nano_aggregate,test,Jo 2016 s1 82.67 FS312/12.67 SiC 4.4/4.67 fibre (rho 350 ASSUMED),600,0.026,0.0385,0.03,0.0674,48.0,0,0.0175,0.021,60,27.4,PhI D01 measured
+nano_aggregate,test,Jo 2016 s5 96/2/2,400,0.054,0.0417,0.0334,0.0565,-22.8,1,0.0177,0.024,51,11.0,PhI D01 measured
+nano_aggregate,test,Jo 2016 s5 96/2/2,600,0.092,0.0809,0.0647,0.1094,-12.1,1,0.0179,0.063,51,9.1,PhI D01 measured
+nano_granulate,test,"Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/30 ZR/5 fibre ASSUMED)",200,0.026,0.0312,0.025,0.0379,20.0,1,0.0273,0.0039,104,30.4,PhI A01 vendor
+nano_granulate,test,"Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/30 ZR/5 fibre ASSUMED)",400,0.036,0.0412,0.0329,0.0521,14.4,1,0.0309,0.0103,104,35.5,PhI A01 vendor
+nano_granulate,test,"Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/30 ZR/5 fibre ASSUMED)",600,0.049,0.0542,0.0434,0.0715,10.7,1,0.0338,0.0204,104,42.7,PhI A01 vendor
+nano_granulate,test,"Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/30 ZR/5 fibre ASSUMED)",800,0.064,0.0712,0.057,0.0974,11.2,1,0.0363,0.0349,104,50.4,PhI A01 vendor
 dry_soil_RT,test,"Dry mineral soil 850 kg/m3, Johansen 1975 correlation (kaolin parameters, 20 um pores)",27,0.095,0.0955,0.0764,0.1146,0.5,1,0.0949,0.0005,20000,16.0,Johansen 1975 as quoted in SGEM 2020 (secondary); +-20 %
 dry_soil_RT,test,"Dry mineral soil 1300 kg/m3, Johansen",27,0.164,0.188,0.1504,0.2256,14.6,1,0.1876,0.0004,20000,16.0,as above
-fume_bimodal,test,"E44 Ex5 21 FS/63 SF/16 ZR 1um, 580",30,0.0275,0.0393,0.029,0.0686,42.8,0,0.0386,0.0006,183,22.8,PhI E44 patent
-fume_bimodal,test,"E44 Ex5 21 FS/63 SF/16 ZR 1um, 580",800,0.0851,0.069,0.051,0.1168,-18.9,1,0.0431,0.026,183,24.8,PhI E44 patent
-fume_bimodal,test,"E08 Ex12 63 SF/17.8 FS/9.2 ilmenite/10 fibre, 380",300,0.039,0.0449,0.0317,0.077,15.0,1,0.0397,0.0051,369,29.3,PhI E08 patent
+fume_bimodal,test,"E44 Ex5 21 FS/63 SF/16 ZR 1um, 580",30,0.0275,0.0393,0.029,0.0687,42.8,0,0.0386,0.0006,183,22.8,PhI E44 patent
+fume_bimodal,test,"E44 Ex5 21 FS/63 SF/16 ZR 1um, 580",800,0.0851,0.069,0.051,0.127,-18.9,1,0.0431,0.026,183,24.8,PhI E44 patent
+fume_bimodal,test,"E08 Ex12 63 SF/17.8 FS/9.2 ilmenite/10 fibre, 380",300,0.039,0.0449,0.0317,0.0785,15.0,1,0.0397,0.0051,369,29.3,PhI E08 patent
 diatomite,cal,Loose natural DE 150 (NBS radial flow),100,0.0526,0.0461,0.0369,0.0553,-12.4,1,0.0436,0.0024,824,41.0,A01 measured fit
 diatomite,cal,Loose natural DE 150 (NBS radial flow),500,0.0989,0.0852,0.0682,0.1023,-13.8,1,0.0637,0.0216,824,41.0,A01 measured fit
 diatomite,cal,Loose natural DE 150 (NBS radial flow),800,0.1351,0.1312,0.1049,0.1574,-2.9,1,0.0735,0.0577,824,41.0,A01 measured fit
@@ -71,9 +71,9 @@ calcium_silicate,test,Xonotlite plain 100,20,0.04,0.0362,0.029,0.0434,-9.5,1,0.0
 calcium_silicate,test,Xonotlite plain 100,300,0.076,0.0693,0.0554,0.0832,-8.8,1,0.0471,0.0222,1026,24.0,E01 patent
 calcium_silicate,test,Xonotlite plain 100,650,0.174,0.1513,0.121,0.1815,-13.1,1,0.0587,0.0926,1026,24.0,E01 patent
 calcium_silicate,test,Xonotlite plain 100,850,0.279,0.2304,0.1843,0.2765,-17.4,0,0.0636,0.1668,1026,24.0,E01 patent
-calcium_silicate,test,"Xonotlite + 5 parts SiC 3 um, 200",300,0.087,0.0622,0.0481,0.0766,-28.5,0,0.0551,0.0072,500,33.6,E01 patent
-calcium_silicate,test,"Xonotlite + 5 parts SiC 3 um, 200",650,0.134,0.094,0.074,0.1157,-29.9,0,0.0651,0.0289,500,34.8,E01 patent
-calcium_silicate,test,"Xonotlite + 5 parts SiC 3 um, 200",850,0.163,0.1217,0.0974,0.1494,-25.3,0,0.0693,0.0524,500,34.5,E01 patent
+calcium_silicate,test,"Xonotlite + 5 parts SiC 3 um, 200",300,0.087,0.0622,0.0481,0.0773,-28.5,0,0.0551,0.0072,500,33.6,E01 patent
+calcium_silicate,test,"Xonotlite + 5 parts SiC 3 um, 200",650,0.134,0.094,0.074,0.1191,-29.9,0,0.0651,0.0289,500,34.8,E01 patent
+calcium_silicate,test,"Xonotlite + 5 parts SiC 3 um, 200",850,0.163,0.1217,0.0974,0.1555,-25.3,0,0.0693,0.0524,500,34.5,E01 patent
 calcium_silicate,test,PROMASIL-1000 245,200,0.075,0.0599,0.0459,0.0742,-20.2,0,0.0552,0.0047,375,24.0,PhI A30 vendor
 calcium_silicate,test,PROMASIL-1000 245,400,0.105,0.0757,0.0594,0.092,-27.9,0,0.0622,0.0135,375,24.0,PhI A30 vendor
 calcium_silicate,test,PROMASIL-1000 245,600,0.145,0.097,0.0776,0.1164,-33.1,0,0.0675,0.0295,375,24.0,PhI A30 vendor

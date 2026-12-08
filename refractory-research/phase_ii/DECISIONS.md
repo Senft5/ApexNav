@@ -64,3 +64,31 @@ reports), told not to read the model source. "No feedback" agents wrote all 24 r
 loop" agents used propose -> evaluate -> reflect -> next-context. Limits: n = 2 per LLM arm; the LLM arms were told the
 evaluator's public rules (loose-density and 40 % opacifier limits) and the numerical arms were not; the agents share a
 base model with the investigator, so isolation is of context, not of prior knowledge.
+
+## P2-D9 (2026-12-08) Response to the independent audit: evaluator 1.6, data corrections, leads withdrawn
+The audit (`INDEPENDENT_AUDIT.md`) found three wrong premises and several weaker points. All findings were accepted
+(REPORT.md section 9a). Changes:
+- `data/precursors.csv`: attapulgite (AT, ATG) service limit 900 -> 750 C (surface area 77 m2/g at 500 C, 10 m2/g at
+  800 C, source P2-02; the investigator re-opened the paper and confirmed the figures). Chromite price 0.4/2.0/6.0 ->
+  2.0/9.48/28.0 $/kg (P2-03, P2-04). Red iron oxide set to 0.2 um as sold (P2-05). New row FE1, a hypothetical
+  1-3 um hematite with an ASSUMED price, used for one what-if only.
+- `models/material.py`: conservative opacifier efficiency 0.4 -> 0.25 (the one hot back-calculation in the record).
+- `discovery/engine.py` (`p2-model-1.6`): chromite vetoed with any lime-, alkali-, carbonate-, Mg- or Ca/Mg-bearing
+  ingredient, otherwise flagged for a leach test; proposer-supplied pore size, surface area or extinction make a
+  candidate out of domain; a 'loose' bond above 1.5 x fill density is flagged; the free-gas bound check applies above
+  30 um.
+- All 68 existing candidates re-evaluated (old evaluations stay in the ledger); nine new pre-registered iterations
+  (IT0069-IT0077); five overturned leads given a second reflection (the first is kept as
+  `reflections/IT00NN.before_model_1.6.json` and in the ledger); twelve new lessons, twelve older ones superseded.
+- Judgment call: the validation set and its error figures were not changed (no lead composition could be added
+  because none has a measurement), and the two thesis-model points among the 24 hot held-out points were left in and
+  disclosed rather than removed, so that earlier and later error figures stay comparable.
+- Judgment call on the benchmark: the model-1.5 tables are kept as the record of search efficiency
+  (`results/benchmark_*_model_1.5.csv`). Under model 1.6 the numerical arms were re-run and the LLM arms' recorded
+  recipes were re-scored without a new search (`benchmark.py` re-evaluates stored candidates when the ledger's model
+  version is older). That is not a fair race and is reported as a robustness check only. Re-running the LLM arms
+  would cost four more agent sessions and was not done.
+- Not done: a search for a heat-stable black pigment opacifier went no further than two web searches (P2-07, P2-08);
+  it is listed as an open direction, not evaluated.
+To undo: revert the four precursor rows, `SCEN["high"][0]` in `models/material.py` and `MODEL_VERSION`, then run
+`reevaluate-stale`.

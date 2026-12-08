@@ -1,0 +1,17 @@
+{
+ "outcome": "partly",
+ "cause": "0.051 [0.035-0.078] at $3.53/L against a forecast of 0.064 (inside my range, but 20 % better). Surrogate check (L021): the pooled surface area is 51 m2/g, almost all from the fumed silica; kaolin at 24 m2/g contributes 11. The fumed silica fills the voids between kaolin plates at 430 kg/m3, so the pores stay ~290 nm. That mixing rule is validated only on silica-fume bimodal bodies (26 % error). The conservative 0.078 is 'at the target within error' (L027), not a pass.",
+ "lessons": [
+  {
+   "text": "Kaolin can replace attapulgite as the extender for fumed silica at 816 C: FS20/KA47/ZR30/GF3 at 430 kg/m3 models at 0.051 [0.035-0.078], $3.5/L; with 30 % fumed silica 0.046 [0.032-0.077], $4.1/L. That is the price and centre of Phase I's T1 (0.052 [0.037-0.102], $4.18/L) with a tighter conservative case and no silica-fume sintering penalty. The $2.5-2.9/L leads (L018, L045, L047) needed attapulgite at 816 C and chromite or pigment iron oxide, and are withdrawn.",
+   "scope": "FS",
+   "confidence": "medium",
+   "supersedes": [
+    "L018",
+    "L045",
+    "L047"
+   ]
+  }
+ ],
+ "next": "30 % fumed silica version."
+}

@@ -64,7 +64,9 @@ BOND = {
 }
 ZBS_CONTACT = {"loose": 0.0, "pressed": 0.005, "bonded": 0.03, "cast": 0.06, "sintered": 0.06}
 SCEN = {  # scenario -> (opacifier efficiency, pore-factor multiplier, bond index, accommodation)
-    "low": (1.0, 0.7, 0, 0.8), "mid": (0.75, 1.0, 1, 1.0), "high": (0.4, 1.6, 2, 1.0),
+    # efficiency 0.75 fits commercial opacified boards (validation bias +2 %); the conservative 0.25 covers the one
+    # hot back-calculation in the record (0.25-0.33, Phase I source E44; independent audit F4)
+    "low": (1.0, 0.7, 0, 0.8), "mid": (0.75, 1.0, 1, 1.0), "high": (0.25, 1.6, 2, 1.0),
 }
 # Agglomerate voids in fine cohesive powders (model 1.3).  A fine powder at its loose density is a
 # packing of agglomerates with ~40 % inter-agglomerate voids; pressing removes them.  The voids are

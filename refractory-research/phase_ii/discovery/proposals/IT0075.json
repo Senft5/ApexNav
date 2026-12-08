@@ -1,0 +1,40 @@
+{
+ "candidate": {
+  "name": "Classic microporous recipe: fumed silica 60 / SiC 37 / fibre 3, pressed 300",
+  "lineage": "FS",
+  "category": "bonded_body",
+  "form": "dry-pressed tile",
+  "processing": [
+   "dry blend with fibre opening",
+   "press"
+  ],
+  "unknowns": [
+   "SiC grade size",
+   "press spring-back"
+  ],
+  "parents": [],
+  "material": {
+   "solids": {
+    "FS": 0.6,
+    "SC": 0.37,
+    "GF": 0.03
+   },
+   "bulk_density": 300,
+   "bond": "pressed"
+  }
+ },
+ "operator": "restart_family",
+ "hypothesis": "With the cheap extenders gone, how far is the commercial recipe from a conservative pass under the stricter opacifier efficiency (0.25)? Expect 0.036 [0.028-0.060] at ~$5.5/L: it passes, at the price that defines the problem.",
+ "forecast": {
+  "k816_mid": 0.036,
+  "k816_low": 0.028,
+  "k816_high": 0.06,
+  "cost_per_L": 5.5,
+  "expected_failure_mode": "cost",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (after the independent audit)",
+ "retrieved_lessons": [
+  "L014"
+ ]
+}

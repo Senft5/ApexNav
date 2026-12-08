@@ -23,7 +23,7 @@ python3 -m phase_ii.discovery.engine replay            # recompute every stored 
 python3 -m phase_ii.discovery.engine reevaluate-stale  # after a model revision: append new evaluations
 python3 -m phase_ii.discovery.engine benchmark         # search-policy comparison (see below)
 python3 -m phase_ii.tools.export_results               # flat CSV/JSON tables in ../data and ../results
-python3 -m pytest phase_ii/tests -q                    # 15 tests
+python3 -m pytest phase_ii/tests -q                    # 16 tests
 ```
 `--ledger DIR` points any command at another ledger directory (the benchmark arms each have their own).
 `session.py` holds the small Python helpers the investigator used; every proposal and reflection passed to the engine
@@ -73,6 +73,9 @@ material under each of k ≤ 0.05/0.08/0.10/0.12/0.15/0.20.
 One fixed task, the same for every policy: a dry powder body from 11 precursors; score = conservative k at 816 °C,
 counted only if the body costs ≤ $1.00/L, has no veto and is in domain (otherwise 0.30). Budget 24 evaluations.
 
+As run, on the evaluator of the time (model 1.5; `results/benchmark_summary_model_1.5.csv`,
+`results/benchmark_runs_model_1.5.csv`):
+
 | Policy | Runs | Median best score | Best / worst run | Median best after 8 | Median hypervolume | Runs reaching 0.105 |
 |---|---|---|---|---|---|---|
 | Random (sparse recipes) | 20 | 0.122 | 0.088 / 0.166 | 0.140 | 0.095 | 4 |
@@ -81,26 +84,43 @@ counted only if the body costs ≤ $1.00/L, has no veto and is in domain (otherw
 | LLM, no feedback (24 recipes written up front) | 2 | 0.086 | 0.084 / 0.089 | 0.097 | 0.109 | 2 |
 | LLM, closed loop with lessons | 2 | 0.076 | 0.076 / 0.076 | 0.090 | 0.100 | 2 |
 
-Source: `results/benchmark_summary.csv`, `results/benchmark_runs.csv`. Hypervolume is measured against ($1.00/L, 0.30).
+After the independent audit corrected three premises (model 1.6; `results/benchmark_summary.csv`,
+`results/benchmark_runs.csv`). The numerical arms were re-run. The LLM arms were **not** re-run: their recorded
+recipes were re-scored with the current evaluator, so this is a robustness check, not a race.
+
+| Policy | Runs | Median best score | Best / worst run | Median valid recipes out of 24 |
+|---|---|---|---|---|
+| Random | 20 | 0.171 | 0.115 / 0.300 | 1 |
+| Differential evolution | 20 | 0.300 | 0.135 / 0.300 | 0 |
+| Gaussian-process optimiser | 20 | 0.188 | 0.122 / 0.300 | 4.5 |
+| LLM, no feedback (re-scored) | 2 | 0.300 | 0.300 / 0.300 | 0 |
+| LLM, closed loop (re-scored) | 2 | 0.207 | 0.114 / 0.300 | 0.5 |
+
+Hypervolume is measured against ($1.00/L, 0.30).
 
 What can and cannot be concluded:
-- With 24 evaluations the LLM policies were clearly better than the numerical ones on this task, and feedback added
-  about 0.01 W/(m·K) over no feedback. Both closed-loop runs converged on the same recipe family.
-- n = 2 per LLM arm, one task, one evaluator: this is a demonstration, not a statistical result.
+- On a fixed surrogate, with 24 evaluations, the LLM policies were clearly better than the numerical ones, and
+  feedback added about 0.01 W/(m·K) over no feedback. Both closed-loop runs converged on the same recipe family.
+- That family sat on two limits of the task (40 % opacifier, $1/L) and used chromite and attapulgite, the two
+  ingredients whose data turned out to be wrong. After the correction three of four LLM runs had no valid recipe.
+  The agents shared the investigator's base model and, it turns out, its wrong beliefs about those ingredients.
+- n = 2 per LLM arm, one task, one evaluator: a demonstration, not a statistical result.
 - The LLM arms were told the evaluator's public rules (loose-density limit, 40 % opacifier limit); the numerical
   arms had to discover them through penalties. That favours the LLM arms.
-- The agents share a base model with the investigator. Their contexts were isolated (sandbox with only the
-  evaluator and precursor table); their prior knowledge was not.
 - The numerical optimisers were the ones that exposed an evaluator bug (a recipe scoring below the still-air bound);
   the closed-loop agents reverse-engineered the scoring ("loose bond is free", a linear fit of the conservative case).
   Both are forms of exploiting the surrogate, and both are reasons a surrogate optimum is a hypothesis, not a result.
 - The investigator's own lineage, which had history and reflection, was *worse* than a fresh no-feedback LLM on one
-  point: it had recorded "opacifier optimum 10–15 %" early (lesson L012) and kept applying it. Memory helps only if
-  lessons carry their scope and are re-tested (lessons L039, L040).
+  point: it had recorded "opacifier optimum 10-15 %" early (lesson L012) and kept applying it. Memory helps only if
+  lessons carry their scope and are re-tested (lesson L040).
 
 ## Limits of the engine
-- The evaluator is a physics surrogate with a held-out error of about 17 % and no measured anchor for the clay family.
-  Forecast accuracy in the ledger (median error 4 %) measures how well the proposer knows the surrogate, not nature.
+- The evaluator is a physics surrogate with a held-out error of about 17 % (8 of 24 hot points outside ±20 %) and no
+  measured anchor for any lead composition. Forecast accuracy in the ledger (median error 4-6 %) measures how well
+  the proposer knows the surrogate, not nature.
+- **The loop cannot see a wrong premise that the proposer and the evaluator share.** Three such premises (the
+  thermal stability of attapulgite, the retail price and size of chromite, the size of pigment iron oxide) went
+  through 53 candidates and were found only by an independent reviewer (REPORT.md section 9a, lesson L059).
 - No experiment feeds back into the loop. The fidelity ladder stops at model checks.
 - Architecture models exist only for isotropic bodies and layered walls; laminates and macro-cellular foams return
   `not_evaluable`.

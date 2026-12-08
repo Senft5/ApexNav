@@ -1,6 +1,6 @@
 family            role  n   MAE%  bias%  max|err|%  in-envelope
 nano_aggregate    cal    4   17.5   17.5     26.4   4/4
-nano_aggregate    test  11   15.6    2.1     48.0   9/11
+nano_aggregate    test  11   15.6    2.1     48.0   10/11
 nano_granulate    test   4   14.1   14.1     20.0   4/4
 dry_soil_RT       test   2    7.5    7.5     14.6   2/2
 fume_bimodal      test   3   25.6   13.0     42.8   2/3
@@ -13,30 +13,30 @@ fibre             test   8    3.3   -1.9      7.2   8/8
 calcium_silicate  cal    4   27.9  -27.9     31.2   0/4
 calcium_silicate  test  11   21.9  -21.9     33.1   3/11
 held-out points at >= 600 C: n=24 MAE 16.8 % bias -5.9 %
-  Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     200 ref 0.0220 model 0.0234 [0.016,0.032]   +6.4% cond 0.020 rad 0.003
-  Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     400 ref 0.0240 model 0.0282 [0.020,0.040]  +17.6% cond 0.020 rad 0.008
-  Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     600 ref 0.0290 model 0.0347 [0.025,0.051]  +19.7% cond 0.020 rad 0.015
-  Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     800 ref 0.0340 model 0.0430 [0.032,0.066]  +26.4% cond 0.020 rad 0.023
-  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    200 ref 0.0230 model 0.0237 [0.016,0.032]   +3.0% cond 0.020 rad 0.004
-  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    400 ref 0.0260 model 0.0297 [0.021,0.042]  +14.3% cond 0.020 rad 0.010
-  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    600 ref 0.0310 model 0.0367 [0.026,0.054]  +18.3% cond 0.020 rad 0.017
-  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    800 ref 0.0390 model 0.0444 [0.032,0.067]  +13.7% cond 0.020 rad 0.025
+  Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     200 ref 0.0220 model 0.0234 [0.016,0.033]   +6.4% cond 0.020 rad 0.003
+  Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     400 ref 0.0240 model 0.0282 [0.020,0.043]  +17.6% cond 0.020 rad 0.008
+  Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     600 ref 0.0290 model 0.0347 [0.025,0.059]  +19.7% cond 0.020 rad 0.015
+  Promat PROMALIGHT-1000R 320 (65 FS/30 ZR/5 fibre ASSUMED)     800 ref 0.0340 model 0.0430 [0.032,0.080]  +26.4% cond 0.020 rad 0.023
+  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    200 ref 0.0230 model 0.0237 [0.016,0.033]   +3.0% cond 0.020 rad 0.004
+  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    400 ref 0.0260 model 0.0297 [0.021,0.046]  +14.3% cond 0.020 rad 0.010
+  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    600 ref 0.0310 model 0.0367 [0.026,0.062]  +18.3% cond 0.020 rad 0.017
+  Promat MICROTHERM 1000R 240 (65 FS/30 RU 1um/5 fibre ASSUM    800 ref 0.0390 model 0.0444 [0.032,0.082]  +13.7% cond 0.020 rad 0.025
   NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa         77 ref 0.0201 model 0.0187 [0.013,0.025]   -7.3% cond 0.018 rad 0.001
-  NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa        227 ref 0.0221 model 0.0201 [0.013,0.028]   -8.9% cond 0.018 rad 0.002
-  NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa        427 ref 0.0269 model 0.0228 [0.015,0.033]  -15.3% cond 0.018 rad 0.005
-  Jo 2016 s1 82.67 FS312/12.67 SiC 4.4/4.67 fibre (rho 350 A    400 ref 0.0280 model 0.0257 [0.020,0.037]   -8.2% cond 0.017 rad 0.008
-  Jo 2016 s1 82.67 FS312/12.67 SiC 4.4/4.67 fibre (rho 350 A    600 ref 0.0260 model 0.0385 [0.030,0.057]  +48.0% cond 0.018 rad 0.021
-  Jo 2016 s5 96/2/2                                             400 ref 0.0540 model 0.0417 [0.033,0.053]  -22.8% cond 0.018 rad 0.024
-  Jo 2016 s5 96/2/2                                             600 ref 0.0920 model 0.0809 [0.065,0.101]  -12.1% cond 0.018 rad 0.063
-  Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/    200 ref 0.0260 model 0.0312 [0.025,0.037]  +20.0% cond 0.027 rad 0.004
-  Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/    400 ref 0.0360 model 0.0412 [0.033,0.050]  +14.4% cond 0.031 rad 0.010
-  Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/    600 ref 0.0490 model 0.0542 [0.043,0.066]  +10.7% cond 0.034 rad 0.020
-  Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/    800 ref 0.0640 model 0.0712 [0.057,0.088]  +11.2% cond 0.036 rad 0.035
+  NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa        227 ref 0.0221 model 0.0201 [0.013,0.029]   -8.9% cond 0.018 rad 0.002
+  NIST SRM board 60 FS/35 ilmenite/5 fibre 301, 83.6 kPa        427 ref 0.0269 model 0.0228 [0.015,0.036]  -15.3% cond 0.018 rad 0.005
+  Jo 2016 s1 82.67 FS312/12.67 SiC 4.4/4.67 fibre (rho 350 A    400 ref 0.0280 model 0.0257 [0.020,0.041]   -8.2% cond 0.017 rad 0.008
+  Jo 2016 s1 82.67 FS312/12.67 SiC 4.4/4.67 fibre (rho 350 A    600 ref 0.0260 model 0.0385 [0.030,0.067]  +48.0% cond 0.018 rad 0.021
+  Jo 2016 s5 96/2/2                                             400 ref 0.0540 model 0.0417 [0.033,0.057]  -22.8% cond 0.018 rad 0.024
+  Jo 2016 s5 96/2/2                                             600 ref 0.0920 model 0.0809 [0.065,0.109]  -12.1% cond 0.018 rad 0.063
+  Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/    200 ref 0.0260 model 0.0312 [0.025,0.038]  +20.0% cond 0.027 rad 0.004
+  Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/    400 ref 0.0360 model 0.0412 [0.033,0.052]  +14.4% cond 0.031 rad 0.010
+  Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/    600 ref 0.0490 model 0.0542 [0.043,0.071]  +10.7% cond 0.034 rad 0.020
+  Promat FREEFLOW-1000R granules 0.3-2.5 mm, 240 tap (65 FS/    800 ref 0.0640 model 0.0712 [0.057,0.097]  +11.2% cond 0.036 rad 0.035
   Dry mineral soil 850 kg/m3, Johansen 1975 correlation (kao     27 ref 0.0950 model 0.0955 [0.076,0.115]   +0.5% cond 0.095 rad 0.001
   Dry mineral soil 1300 kg/m3, Johansen                          27 ref 0.1640 model 0.1880 [0.150,0.226]  +14.6% cond 0.188 rad 0.000
   E44 Ex5 21 FS/63 SF/16 ZR 1um, 580                             30 ref 0.0275 model 0.0393 [0.029,0.069]  +42.8% cond 0.039 rad 0.001
-  E44 Ex5 21 FS/63 SF/16 ZR 1um, 580                            800 ref 0.0851 model 0.0690 [0.051,0.117]  -18.9% cond 0.043 rad 0.026
-  E08 Ex12 63 SF/17.8 FS/9.2 ilmenite/10 fibre, 380             300 ref 0.0390 model 0.0449 [0.032,0.077]  +15.0% cond 0.040 rad 0.005
+  E44 Ex5 21 FS/63 SF/16 ZR 1um, 580                            800 ref 0.0851 model 0.0690 [0.051,0.127]  -18.9% cond 0.043 rad 0.026
+  E08 Ex12 63 SF/17.8 FS/9.2 ilmenite/10 fibre, 380             300 ref 0.0390 model 0.0449 [0.032,0.079]  +15.0% cond 0.040 rad 0.005
   Loose natural DE 150 (NBS radial flow)                        100 ref 0.0526 model 0.0461 [0.037,0.055]  -12.4% cond 0.044 rad 0.002
   Loose natural DE 150 (NBS radial flow)                        500 ref 0.0989 model 0.0852 [0.068,0.102]  -13.8% cond 0.064 rad 0.022
   Loose natural DE 150 (NBS radial flow)                        800 ref 0.1351 model 0.1312 [0.105,0.157]   -2.9% cond 0.073 rad 0.058
@@ -86,8 +86,8 @@ held-out points at >= 600 C: n=24 MAE 16.8 % bias -5.9 %
   Xonotlite plain 100                                           650 ref 0.1740 model 0.1513 [0.121,0.181]  -13.1% cond 0.059 rad 0.093
   Xonotlite plain 100                                           850 ref 0.2790 model 0.2304 [0.184,0.277]  -17.4% cond 0.064 rad 0.167
   Xonotlite + 5 parts SiC 3 um, 200                             300 ref 0.0870 model 0.0622 [0.048,0.077]  -28.5% cond 0.055 rad 0.007
-  Xonotlite + 5 parts SiC 3 um, 200                             650 ref 0.1340 model 0.0940 [0.074,0.116]  -29.9% cond 0.065 rad 0.029
-  Xonotlite + 5 parts SiC 3 um, 200                             850 ref 0.1630 model 0.1217 [0.097,0.149]  -25.3% cond 0.069 rad 0.052
+  Xonotlite + 5 parts SiC 3 um, 200                             650 ref 0.1340 model 0.0940 [0.074,0.119]  -29.9% cond 0.065 rad 0.029
+  Xonotlite + 5 parts SiC 3 um, 200                             850 ref 0.1630 model 0.1217 [0.097,0.155]  -25.3% cond 0.069 rad 0.052
   PROMASIL-1000 245                                             200 ref 0.0750 model 0.0599 [0.046,0.074]  -20.2% cond 0.055 rad 0.005
   PROMASIL-1000 245                                             400 ref 0.1050 model 0.0757 [0.059,0.092]  -27.9% cond 0.062 rad 0.013
   PROMASIL-1000 245                                             600 ref 0.1450 model 0.0970 [0.078,0.116]  -33.1% cond 0.068 rad 0.029

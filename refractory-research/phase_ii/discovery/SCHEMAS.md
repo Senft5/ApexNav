@@ -45,6 +45,6 @@ merge_mechanisms, split_mechanisms, restart_family, change_density, change_atmos
 `supersedes` (ids). A superseded lesson stays in the ledger but is no longer returned by `next-context`.
 
 ## Scenarios
-`low` / `mid` / `high` = optimistic / central / conservative: opacifier efficiency 1.0 / 0.75 / 0.4, pore-size
+`low` / `mid` / `high` = optimistic / central / conservative: opacifier efficiency 1.0 / 0.75 / 0.25, pore-size
 multiplier 0.7 / 1.0 / 1.6, bond state index, compaction needed to remove agglomerate voids 1.5 / 2.0 / 3.0 × loose
 density. The reported range is widened to at least ±20 % of the central value for model form.

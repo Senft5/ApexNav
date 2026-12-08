@@ -196,3 +196,19 @@ def test_benchmark_encoding_is_always_valid_and_seeded():
     assert a == b
     assert B.score_result(dict(status="ok", vetoes=[], ood=["x"], cost_per_L=0.1, k816_high=0.05))[0] == B.PENALTY
     assert B.score_result(dict(status="ok", vetoes=[], ood=[], cost_per_L=1.5, k816_high=0.05))[0] == B.PENALTY
+
+
+def test_audit_rules_model_1_6():
+    """Rules added after the independent audit: attapulgite limit, chromate partners, proposer overrides."""
+    c = lambda m: dict(name="x", lineage="BENCH", category="dry_body", form="p", processing=[], unknowns=[], material=m)
+    ev = lambda m: E._evaluate_candidate(c(m))
+    at = ev(dict(solids={"AT": 0.7, "ZR": 0.3}, bulk_density=500.0, bond="loose"))
+    assert any("AT" in v or "ttapulgite" in v for v in at["vetoes"])            # surface area collapses above 750 C
+    cr = ev(dict(solids={"AT": 0.7, "CHR": 0.3}, bulk_density=500.0, bond="loose"))
+    assert any("hexavalent" in v for v in cr["vetoes"])                         # Ca/Mg-bearing clay + chromite
+    de = ev(dict(solids={"DE": 0.7, "CHR": 0.3}, bulk_density=210.0, bond="loose"))
+    assert not de["vetoes"] and any("leach test" in f for f in de["flags"])     # allowed, flagged
+    for key, val in (("e_override", 300.0), ("bet_override", {"DE": 150.0}), ("pore", {"d_nm": 200.0})):
+        o = ev(dict(solids={"DE": 1.0}, bulk_density=150.0, bond="loose", **{key: val}))
+        assert any(key in x for x in o["ood"]), key                              # never on the frontier
+    assert material.SCEN["high"][0] <= 0.25                                      # conservative opacifier efficiency

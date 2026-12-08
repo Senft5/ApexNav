@@ -1,0 +1,21 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.075 [0.058-0.091] at $0.54/L vs forecast 0.074. This is a search-policy lesson as much as a materials one: I had fixed the opacifier at 10-15 % on the strength of L012 and never revisited it; random search, which holds no beliefs, went there in its first 24 evaluations.",
+ "lessons": [
+  {
+   "text": "Attapulgite with 30 % chromite poured at its fill density (500 kg/m3) models at 0.075 [0.058-0.091] for $0.54/L, against 0.084 [0.064-0.106] at 10 % chromite. Dense opacifier at a fixed bulk density also removes clay volume and contacts. Supersedes the 10-15 % optimum.",
+   "scope": "CLAY",
+   "confidence": "medium",
+   "supersedes": [
+    "L012"
+   ]
+  },
+  {
+   "text": "Process lesson: a rule learned in one regime (L012, dense compacts) was applied to others without a test, and an uninformed random search found the better region. Each lineage's 'optimum' lessons need an occasional blind perturbation.",
+   "scope": "BENCH",
+   "confidence": "high",
+   "supersedes": []
+  }
+ ],
+ "next": "Whole wall with these two fills."
+}

@@ -1,0 +1,13 @@
+{
+ "outcome": "refuted",
+ "cause": "0.047 [0.033-0.094] against a forecast of 0.036 [0.028-0.060]. At 300 kg/m3 with 5 um SiC the radiation term is 0.026, more than the conduction (0.021). Commercial boards use finer opacifier at similar density and measure ~0.035-0.045 near 800 C, so the centre is plausible for a hobby-grade SiC; the conservative 0.094 comes from the 0.25 opacifier efficiency the audit asked for.",
+ "lessons": [
+  {
+   "text": "Under the conservative opacifier efficiency (0.25) even the commercial microporous recipe made with 5 um SiC fails the conservative test (0.094). The conservative bound of every fumed-silica body is now dominated by the opacifier as bought, not by the pore structure. No amount of modelling narrows it; a hot-side measurement does.",
+   "scope": "RAD",
+   "confidence": "high",
+   "supersedes": []
+  }
+ ],
+ "next": "The decisive experiment is opacifier quality (settling test, then the hold-power comparison)."
+}

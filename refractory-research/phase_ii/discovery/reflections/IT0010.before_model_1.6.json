@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.114 vs forecast 0.110: radiation 0.067 -> 0.039 as expected, conduction unchanged (0.075). 19 % better than plain DE for +$0.04/L.",
+ "lessons": [
+  {
+   "text": "Opacifying loose DE (10 % 2-um absorber) is worth ~0.025 W/mK and leaves it at ~0.11: the conduction term (0.075, inter-frustule voids) is then 2/3 of the total.",
+   "scope": "DE",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "Fill the voids."
+}

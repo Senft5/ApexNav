@@ -4,6 +4,9 @@ Nothing here was done. This project made no measurements. Each test lists what t
 would overturn it. They are ordered by information per dollar. None of this certifies a kiln lining: a first firing of
 any home-built kiln needs its own electrical and fire precautions, which are outside this document.
 
+Revised after the independent audit: the tests that concerned attapulgite, chromite and pigment iron oxide are closed
+by evidence (REPORT.md section 9a) and listed at the end.
+
 ## 1. Hold-power comparison in the kiln itself (decisive, nearly free)
 The kiln is a calorimeter. With the same chamber, element, lid and set-point, the electrical power needed to hold a
 steady temperature is close to proportional to the wall's effective conductivity (plus lid and floor losses, which stay
@@ -12,60 +15,57 @@ the same).
   for steady state (shell temperature constant within 2 °C over 30 min), and log the element duty cycle or energy
   (a plug-in energy meter) for one hour. Repeat with the next fill.
 - Model predictions for a 50 mm gap at an 816 °C hot face (wall only, flat-wall equivalent):
-  loose perlite about 1980 W/m² (1790-2160); loose DE + 10 % fine opacifier about 1070 (860-1270);
-  loose DE + 30 % fine opacifier about 990 (800-1180).
-- Falsified if: the DE fills do not reduce hold power by at least 25 % against perlite at 800 °C.
+  loose perlite about 1980 W/m² (1790-2160); plain loose natural DE about 1190 (960-1415);
+  DE + 30 % zircon opacifier about 1040 (840-1240).
+- Falsified if: plain DE does not reduce the wall's share of hold power by at least 20 % against perlite at 800 °C.
+  Because lid and floor losses do not change, the drop in total hold power will be smaller than the drop in wall loss.
 - Also shows: settling (look for a gap at the top after cooling) and smoke or smell on first heat.
 
-## 2. Is the opacifier fine enough? (free)
-Every opacifier number assumes 1-3 µm grains. Stokes settling gives a kitchen test: stir a teaspoon of the powder into a
-tall glass of water with one drop of dish soap. A 2 µm grain of density 4.5-5.2 g/cm³ falls about 3 cm per hour; a
-10 µm grain falls about 3 cm in 2-3 minutes; a 45 µm grain in seconds.
-- Pass: most of the colour is still suspended in the top 3 cm after 30 minutes.
-- Fail: the water clears in a few minutes. Then the powder needs milling (rock tumbler with steel or ceramic media,
-  wet, 24-72 h - untested here) or levigation (keep what is still suspended after 10 minutes, dry it).
-- Model consequence of failing: attapulgite + 30 % opacifier goes from 0.075 to 0.096; the fumed-silica lead from
-  0.046-0.049 to about 0.076.
-
-## 3. Shrinkage and sintering of each fill (cheap)
-Pack a steel can with each fill, mark the level, hold at 850 °C for 24 h, cool, measure the level and whether the
+## 2. Shrinkage and sintering of the DE fill (cheap)
+Pack a steel can with natural DE, mark the level, hold at 850 °C for 24 h, cool, measure the level and whether the
 powder is still free-flowing.
-- Model assumption: natural DE below 871 °C and attapulgite below 900 °C keep their texture; fumed silica blends do
-  not densify at 816 °C. Evidence: palygorskite keeps 61 m²/g after 4 h at 750 °C (A07, measured); all-fume discs gain
-  0.02-0.03 W/(m·K) after 30 min at 700 °C (H01, patent).
-- Falsified if: level drops more than 5 %, or the hot end cakes into a hard, shrunken plug. A loose fill that shrinks
-  leaves a gap at the top of the wall, which is a radiative short.
+- Model assumption: natural DE below 871 °C keeps its texture (vendor class value; one measured curve to 816 °C).
+- Falsified if: the level drops more than 5 %, or the hot end cakes into a hard, shrunken plug. A loose fill that
+  shrinks leaves a gap at the top of the wall, which is a radiative short.
 
-## 4. Chromium(VI) check before any chromite is used hot (cheap, safety)
-Chromite is a chromium(III) spinel. With lime, alkali or carbonate impurities and air at these temperatures it can
-form chromate. Cat-litter clays can contain carbonate.
-- Method: fire a thimble of the clay/chromite mix at 850 °C for 24 h outdoors; cool; shake a pinch in distilled water;
-  test the water with a hexavalent-chromium test strip (sold for plating and leather testing). Any positive: do not use
-  chromite with that clay. Handle the fired sample as hazardous until tested.
-- Default until tested: use red iron oxide instead (same modelled performance, about twice the cost per litre).
+## 3. Is an opacifier fine enough? (free; only if lead B or C is attempted)
+Every opacifier number assumes 1-3 µm grains. Stokes settling gives a kitchen test: stir a teaspoon of the powder into
+a tall glass of water with one drop of dish soap. A 2 µm grain of density 4.5-5.2 g/cm³ falls about 3 cm per hour; a
+10 µm grain falls about 3 cm in 2-3 minutes; a 45 µm grain in seconds.
+- Right size: most of the powder is still suspended in the top 3 cm after 30 minutes but has cleared after a day.
+- Too coarse: the water clears in a few minutes. Model consequence: most of the opacifier's benefit is lost.
+- Too fine (pigments of about 0.2 µm): still fully suspended after a day. Model consequence for iron oxide in DE:
+  0.129 instead of about 0.092.
 
-## 5. Attapulgite versus diatomite in the hot layer (needs test 1's rig)
-Run test 1 with (a) DE + opacifier throughout and (b) 40 mm milled attapulgite + opacifier against the pot, DE
-outside. Model: (b) is 5-8 % better and keeps DE under 560 °C. The attapulgite family has no measured anchor, so a
-result worse than (a) by more than 10 % would overturn lessons L020, L039 and L031 and close the clay lineage.
+## 4. Does an opacifier pay? (needs test 1's rig)
+Run test 1 with plain DE and with DE + 30 % zircon opacifier. Model: 12 % less wall loss (1190 → 1040 W/m²) for
+three times the fill cost. No difference within 5 % would show that the assumed zircon optics are too generous; a
+difference above 20 % would show the conservative opacifier efficiency (0.25) is too harsh.
 
-## 6. Does 10 % fumed silica do anything in a loose blend? (needs test 1's rig)
-Compare attapulgite 70 / opacifier 30 with attapulgite 60 / fumed silica 10 / opacifier 30, both loose. Model: 0.075
-against 0.062 (17 % lower). The model assumes the fumed silica is mixed intimately enough to subdivide the clay's
-pores; a loose dry blend may not achieve that. No difference within 5 % would refute the mixing assumption and with it
-lesson L048.
+## 5. Laboratory conductivity (not available to this project)
+A guarded-hot-plate or calibrated hot-wire measurement at 400, 600 and 800 °C mean on: the natural DE as bought;
+DE + 30 % zircon; the pressed fumed-silica/kaolin/zircon tile. Hot-wire readings on porous refractories at ambient
+pressure read 4-22 % high (G03, ch. 8.2), so the method must be stated. These three numbers would replace most of the
+model's uncertainty. The tile also needs a first-heating shrinkage measurement (kaolin loses about 13 % of its mass
+as water at 500-600 °C).
 
-## 7. Laboratory conductivity (not available to this project)
-A guarded-hot-plate or calibrated hot-wire measurement at 400, 600 and 800 °C mean on: milled attapulgite + 30 %
-iron oxide at 500 kg/m³; loose DE + 30 % iron oxide; the pressed fumed-silica/attapulgite tile. Hot-wire readings on
-porous refractories at ambient pressure read 4-22 % high (G03, ch. 8.2), so the method must be stated. These three
-numbers would replace most of the model's uncertainty.
+## 6. Open directions that need a measurement before any modelling is worth doing
+- **A cheap absorbing opacifier with a known sub-micrometre to micrometre size.** Heat-stable black pigments of
+  the manganese-ferrite class are described at 0.1-1 µm (US 5,164,007, seen as a search snippet). Whether one stays
+  black in air at 816 °C, what it costs at retail and how strongly it absorbs at 2-5 µm are unknown. A hot comparison
+  in test 1's rig would answer all three at once.
+- **Hot hematite.** The model treats hematite as non-absorbing below 8 µm, which is conservative and untested
+  above 350 °C. If hot hematite absorbs in the near infrared, cheap pigment would be a better opacifier than modelled.
+- Dried non-autoclaved C-S-H floc powder at 100-500 °C: the model has it better than DE in the cool zone.
+- Sheet laminates (mica flake, foil with spacers) in air: the engine cannot score them; the rigorous bound for
+  coarse gaps is the still-air value, 0.071 at 816 °C.
+- Vacuum: a sealed jacket test is an engineering project (hot seals, pressure relief) and is not proposed for home
+  construction. An argon purge is not worth it: it costs far more per hour than the heat saved.
 
-## 8. Smaller questions
-- Red iron oxide pigment at 0.2-0.5 µm: the model treats hematite as non-absorbing below 8 µm and so predicts a poor
-  opacifier at that size (0.097 against 0.076). A hot comparison of pigment-grade and 1-3 µm iron oxide would settle it.
-- Dried non-autoclaved C-S-H floc powder at 100-500 °C: the model has it better than DE in the cool zone (lesson L036).
-- Sheet laminates (mica flake, foil with spacers) in air: the engine cannot score them; the rigorous bound is the
-  still-air value, 0.071 at 816 °C.
-- Argon: a sealed jacket test is an engineering project (hot seals, pressure relief). A purge is not worth it: at
-  roughly $25-35 per m³ of welding argon (ASSUMED, not priced) a 1 L/min purge costs more per hour than the heat saved.
+## Closed by evidence after the audit
+| First-draft test | Why it is closed |
+|---|---|
+| Attapulgite versus diatomite in the hot layer | Palygorskite's surface area falls from 77 m²/g (500 °C) to 10 m²/g (800 °C), source P2-02 |
+| 10 % fumed silica in a loose attapulgite blend | Same |
+| Chromium(VI) strip test before using chromite | Chromite is not recommended at all: $9.5-28/kg, unsized, chromate risk with any Ca-, Mg- or alkali-bearing partner |
+| Pigment versus 1-3 µm iron oxide | No retail source for a 1-3 µm grade was found; see "hot hematite" above for what remains open |
