@@ -20,9 +20,9 @@
 | `results/validation_heldout.csv`, `calibration_report.json`, `calibration_fit.csv` | Model calibration and held-out validation |
 | `results/audit_sensitivity.csv` | Adversarial one-at-a-time and worst-case sensitivity |
 | `results/stability_sinter.csv` | Sintering screen: hours to 2 % shrinkage |
-| `results/wall_systems.csv` | Wall heat loss and interface temperatures, 816 °C hot face |
+| `results/wall_systems.csv`, `wall_optimum.csv` | Wall heat loss, interface temperatures and cheapest graded wall for a fixed heat loss, 816 °C hot face |
 | `results/cost_per_resistance.csv` | Cost per unit thermal resistance against controls |
-| `results/opacifier_rosseland.csv`, `inverse_design_*.{csv,png}` | Opacifier screening and inverse-design map |
+| `results/opacifier_rosseland.csv`, `opacifier_blend.csv`, `inverse_design_*.{csv,png}` | Opacifier screening, binary-blend scan and inverse-design map |
 | `results/log_*.txt` | Console output of each model from the last `run_all.sh` |
 | `run_all.sh`, `requirements.txt`, `environment.txt` | Reproduction command and environment |
 | `tools/build_sources.py`, `tools/build_tables.py` | Build the consolidated CSV tables |

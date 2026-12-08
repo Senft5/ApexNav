@@ -64,7 +64,7 @@ Optical constants are room-temperature data; zircon's are assumed (n = 1.92, no 
 
 Details and locators are in `research/notes/` (branches A–G) and `research/decision_log.md`.
 
-- **Opacifier size matters more than opacifier identity.** Mie optimum at 816 °C is 1.5–3 µm (model); the one direct experiment found 2.2 µm SiC best of seven sizes from 1.3 to 17.5 µm (measured, Jo 2016). Pigment-grade 0.2–0.3 µm titania or iron oxide is 10–25 times weaker (model). Unopacified fumed silica reaches 0.092 at only 600 °C (measured, Jo 2016).
+- **Opacifier size matters more than opacifier identity.** Mie optimum at 816 °C is 1.5–3 µm (model); the one direct experiment found 2.2 µm SiC best of seven sizes from 1.3 to 17.5 µm (measured, Jo 2016). Pigment-grade 0.2–0.3 µm titania or iron oxide is 10–25 times weaker (model). Unopacified fumed silica reaches 0.092 at only 600 °C (measured, Jo 2016). Blending two opacifiers gives at most a 3 % gain over the better one alone (model, `results/opacifier_blend.csv`), so a blend is only a hedge against one product being badly sized.
 - **Silica fume is cheap but thermally limited.** Retail white fume is $2.76/kg against $22.50/kg for fumed silica (listings opened 2026-12-08). Pressed fume shows no shrinkage to about 900 °C in a fast dilatometer run, about 1 % at 950 °C and 12 % in 70 min at 1000 °C (measured, Majling 1994). Granules with 12 % fume shrank 5.5 % after 24 h at 900 °C against 1.3–1.8 % without (patent). Alkali accelerates cristobalite formation.
 - **Fumed silica is stable to about 950–1000 °C**; about 5 % fumed alumina cuts 1000 °C shrinkage roughly threefold (literature); glass fibre lowers the shrinkage onset to 550–750 °C, so hot-zone fibre should be AES, RCF or silica.
 - **Precipitated silica is not a cheap substitute.** Room-temperature pressure-dependence measurements give 3.4 times larger effective pores and two to five times stronger gas–solid coupling than fumed silica (measured, KIT and IEA Annex 39). The only retail grade found is a 16 µm anti-caking powder. Model: 0.12 W/(m·K) at 816 °C.
@@ -153,6 +153,20 @@ Conclusions: T1 with zircon flour survives every single adverse assumption; T2 a
 | 64 mm K-23 hot face + 25 mm T1 backup | 89 | 717 | 83 | 0.73 |
 | 13 mm blanket + 75 mm S3 tamped fill (conservative) | 88 | 608 | 76 | 0.62 |
 | 13 mm blanket + 150 mm loose perlite | 163 | 613 | 77 | 0.62 |
+
+Cheapest wall for a fixed heat loss of 600 W/m² with every fume-bearing layer kept at or below 750 °C (`models/wall_opt.py`, `results/wall_optimum.csv`; model, ingredient cost per m² of wall):
+
+| Wall | Thickness mm | $/m² |
+|---|---|---|
+| Loose perlite alone | 171 | 33 |
+| 25 mm fibre blanket + 70 mm S3 tamped fume fill | 95 | 121 |
+| 6 mm P1z tile + 72 mm S3 tamped fume fill | 78 | 127 |
+| Fibre blanket alone | 124 | 145 |
+| 13 mm P1z tile + 37 mm T1 tile | 50 | 225 |
+| P1z tile alone | 46 | 254 |
+| K-23 firebrick alone | 191 | 563 |
+
+So the graded fume wall is the cheapest option under 100 mm, the fumed-silica tile wall is the thinnest (46 mm) at about twice that cost, and loose perlite is far cheaper than either whenever 170 mm of wall is acceptable.
 
 These are system results at a wall mean near 450 °C, not material-level passes at 816 °C mean. A 13 mm blanket facing only lowers the fume layer's hot side to about 750–775 °C; a 12 mm fumed-silica layer lowers it to about 625 °C; a 64 mm firebrick face lowers it to 555–570 °C. A graded wall (stable hot layer, cheap fume core) is therefore the practical way to use fume, and the powder bodies need a facing in any case because they are friable and some opacifiers conduct electricity.
 

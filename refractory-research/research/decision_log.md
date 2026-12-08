@@ -28,6 +28,8 @@ Hypotheses, the evidence that advanced or rejected them, prior-art notes and fai
 
 **D12 — Cost stretch not met.** Floor at verified retail prices is $1.31/L (S3). No bulk quote was obtained; cheaper bulk supply is unknown, not assumed.
 
+**D14 — Opacifier blends give no real synergy (negative result).** Because the Rosseland mean is a harmonic spectral mean, two opacifiers covering different windows could in principle be super-additive. A scan of binary blends of zircon, iron oxide, SiC and rutile at plausible sizes in the T1 matrix (`models/opacifier_blend.py`, `results/opacifier_blend.csv`) found at most 3.4 % improvement over the better single opacifier, and usually none (model). A blend is still a reasonable hedge against one product being badly sized. Rutile at 2 µm models slightly better than zircon (0.049 against 0.058 in T1), but retail milled rutile is 325 mesh and its size is unverified.
+
 **D13 — Stop at the experimental boundary.** After the audit (`results/audit_sensitivity.csv`) every remaining ranking uncertainty is a measurement: conductivity of a fume-majority body near 800 °C, moulding soundness, shrinkage, retail particle sizes, lime cure on coarse silica. Further modelling would only re-express the same assumptions. The cheapest decisive test is in `FIRST_TRIAL.md`.
 
 ## Hypotheses
