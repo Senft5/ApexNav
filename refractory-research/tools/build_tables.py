@@ -70,6 +70,15 @@ for r in kr:
     cands.append(dict(
         id=r["id"], name=r["name"], form=r["form"],
         composition_dry_wt_pct="; ".join(f"{k} {100 * v:.0f}" for k, v in c["mix"].items()), density_kg_m3=r["rho_kg_m3"],
+        wet_basis_and_process=(
+            "damp-rammed: water ~40-60 wt % of dry mass ASSUMED to reach a rammable crumb (untested); air-dry, then humid cure; drying shrinkage expected"
+            if "rammed" in r["form"] else
+            "loose fill: dry-blended, poured and tamped into a closed cavity; no water, no set"
+            if "fill" in r["form"] else
+            "crushed and sieved from cured T1 tiles; poured and tapped; no water"
+            if "granule" in r["form"] else
+            "dry process: tumble-blend powders, open fibre, uniaxially press ~1-2 MPa in a vented die (ASSUMED pressure, from D01/D02/D03: 2 MPa); no added water; as-pressed adsorbed moisture ~1-3 wt % (estimated)"
+            + ("; then 80 C / >=90 % RH for 3-6 h (per E13 for <=50 nm silica; untested with fume) and dry at 105 C" if "CH" in c["mix"] else "")),
         k25=r["k25"], k200=r["k200"], k400=r["k400"], k600=r["k600"], k700=r["k700"], k816=r["k816"],
         k816_low=r["k816_low"], k816_high=r["k816_high"], k816_conservative=r["k816_conservative"],
         k_evidence="model prediction (calibrated on 3 vendor boards; held-out MAE 13 %, n=21); NOT measured",

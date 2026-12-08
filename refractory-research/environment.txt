@@ -1,0 +1,7 @@
+Python 3.13.18 (Linux)
+numpy 2.5.3
+scipy 1.18.1
+matplotlib 3.11.2
+PyYAML 6.0.3
+pytest 9.1.1
+Recorded 2026-12-08 from the session that produced results/.

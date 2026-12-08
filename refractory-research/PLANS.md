@@ -3,7 +3,7 @@
 Read `AGENTS.md` and `RESEARCH_PROTOCOL.md`. This initial plan is a starting point, not a rigid sequence; revise it as evidence warrants. Preserve requirements and stopping rules.
 
 ## Current state
-- Status: IN PROGRESS (started 2026-12-08). See iteration log below for the live state.
+- Status: STOPPED AT THE EXPERIMENTAL BOUNDARY (protocol section 11, "scientific/resource boundary"), 2026-12-08. Literature, modelling, optimisation, audit and handoff are complete; every remaining ranking uncertainty needs a physical measurement. Start at `INDEX.md`, then `REPORT.md` and `FIRST_TRIAL.md`.
 - No experiments performed or material certified. Everything here is literature evidence plus modelling.
 - Prior conversation leads are enumerated in the protocol; all require independent verification.
 
@@ -14,13 +14,14 @@ Read `AGENTS.md` and `RESEARCH_PROTOCOL.md`. This initial plan is a starting poi
   Interpretation (amendment 2): k < 0.08 W/(m K) at 816 C mean is a stretch target expressing that insulating performance is the dominant objective; it is no longer a hard gate that rejects otherwise-best candidates. Every candidate is still reported against 0.08 (pass / margin / miss), conductivity at operating temperature stays the first ranking criterion after verified feasibility, and no candidate above 0.08 may be described as meeting the target.
 
 ## Milestones
-- [ ] Establish benchmark datasets; verify conductivity temperature basis, densities, shrinkage, strength and processes.
-- [ ] Implement and test inverse thermal feasibility model; calibrate with independent measurements and quantify uncertainties.
-- [ ] Broad chemistry and architecture search, including non-silica families; record prior art and rejects.
-- [ ] Build accessible precursor and price database; screen chemistry, thermal transitions, cost and process hazards.
-- [ ] Compare candidates with coupled thermal/chemical/process constraints; optimize robust survivors.
-- [ ] Independent adversarial audit; target the uncertainties that dominate rankings.
-- [ ] Produce report, reproducible artifacts and controlled coupon validation handoff, or document a genuine blocker.
+- [x] Benchmark datasets with temperature basis, density, shrinkage, strength (`data/measurements.csv`, 301 rows; branch A).
+- [x] Inverse feasibility model implemented, tested, calibrated and validated (`models/`, 12 tests, held-out MAE 12.9 %).
+- [x] Broad chemistry and architecture search with prior art and rejects (branches B, C, D, E, G; `data/candidates.csv` N01-N19).
+- [x] Precursor and price database (`data/precursors.csv`; 178 listings in `research/notes/F_prices.csv`).
+- [x] Coupled thermal / stability / process / cost comparison and optimisation (`models/analysis.py`, `models/candidates.py`).
+- [x] Adversarial audit (`models/audit.py`; REPORT section 7).
+- [x] Report, reproducible artifacts and coupon handoff (`REPORT.md`, `FIRST_TRIAL.md`, `run_all.sh`, `INDEX.md`).
+- [ ] Physical validation - NOT STARTED and outside this agent's remit (no purchases or experiments).
 
 ## Resume checklist
 1. Read this plan, protocol, last decision log and recent run results.
@@ -40,5 +41,21 @@ Each entry: date/time, question, method and actual commands, sources/results, ch
 - Parallel literature branches launched (agents A-G): benchmarks, binders, feedstocks, radiation data, prior art, prices, non-cement forms. Notes land in `research/notes/`.
 - Next: calibrate solid/gas/radiation model on benchmark k(T) data; sintering model for silica fume vs fumed silica; candidate generator + cost; falsification.
 
+### Iteration 2 - 2026-12-08 - What does the evidence say, and is the model good enough to rank candidates?
+- Method: seven parallel literature branches (A benchmarks, B binders, C feedstocks, D radiation, E prior art, F prices, G forms) -> `research/notes/`. All seven were cut off once by a usage limit; A, B, C, E, G had complete notes, D and F were resumed and finished. `python3 -m models.calibrate` (3 Promat boards, RMSE 0.0005), `python3 -m models.validate` (21 held-out points, MAE 12.9 %, bias +6.3 %). Added `models/thermo.py`, `moisture.py`, `capillary.py`, `sinter.py`, `zbs.py`, `inverse_design.py`.
+- Changed beliefs: (1) the target is reachable only by the opacified sub-micron-pore class (commercial boards 0.033-0.046 at 800 C); (2) my hypotheses H1 (fume substitution) and H2 (humid point bonds) are each already disclosed in patents, though not combined and not with a measured pass near 800 C; (3) the one measured fume-majority datum is 0.0851 at 800 C (patent), 18.5 % above my model, so fume-majority predictions carry a x1.23 conservative factor; (4) precipitated silica is much worse than assumed (coupling 2-5x, pores 3.4x); (5) contact binder is thermally expensive (decision D7).
+- Rejected: N01-N16 in `data/candidates.csv`.
+
+### Iteration 3 - 2026-12-08 - Which composition, form and wall are best, and do they survive an adversarial audit?
+- Method: `python3 -m models.candidates` (1,290-composition scan, Pareto front), `python3 -m models.analysis` (12 named candidates: k at six temperatures, sintering screen, 13 wall systems, cost per resistance), `python3 -m models.audit` (sensitivity), `tools/build_sources.py`, `tools/build_tables.py`. `bash run_all.sh` ran clean; `pytest tests -q` -> 12 passed.
+- Results (model): T1 (40 fume / 30 fumed silica / 25 zircon / 3 fibre / 2 lime, 400 kg/m3) 0.058 at 816 C, conservative 0.071, $4.14/L; T2 (55/18/22 iron oxide) 0.058, conservative 0.072, $3.16/L, fails if the iron oxide is pigment-fine; S2 all-fume 0.074, conservative 0.091, $2.09/L; S3 tamped fill 0.075, conservative 0.096, $1.31/L; rammed cement R1 0.10 (miss); granules G1 0.092 (miss); retail precipitated silica X1 0.124 (miss). Fume reaches 2 % shrinkage in 115-2,800 h at 816 C, so it needs a hot layer or <=750 C. 50 mm of T1 loses 0.63x the heat of 114 mm of K-23 firebrick at an 816 C hot face.
+- Changed beliefs: opacifier particle size, which I could not verify for any retail product, is the largest single risk; zircon flour is the most robust choice; the $0.25/L stretch cost is not reachable at verified retail prices.
+- Stop decision (D13 in `research/decision_log.md`): remaining uncertainty is experimental.
+
+### Next action (for whoever resumes)
+Run the gate sequence in `FIRST_TRIAL.md` with qualified equipment. If measurements arrive, add them to `data/measurements.csv`, re-run `python3 -m models.validate`, drop or refit the x1.23 fume correction, and re-run `bash run_all.sh`. Open modelling items of lower value: temperature-dependent optical constants, zircon and ilmenite optical data, a bulk-price quote for undensified fume, the parked leads N17-N19.
+
 ## Decisions and blockers
-None recorded yet. Proposed assumptions are in the protocol.
+- Decisions D1-D13: `research/decision_log.md`.
+- Blockers (all experimental or access): measured conductivity of fume-majority bodies near 800 C; moulding soundness; shrinkage at 750-900 C; retail opacifier and fume particle data; lime humid cure on >50 nm silica; several paywalled primary papers; no bulk price quotes; patent status of the humid-cure route unverified.
+- Housekeeping: this workspace lives in the unrelated `senft5/apexnav` repository under `refractory-research/` because that is the repository this session was attached to; it touches no app code.
