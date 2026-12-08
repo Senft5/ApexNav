@@ -1,35 +1,38 @@
 # Phase II state (checkpoint; update after every work cycle)
 
-Last update: 2026-12-08 (after iteration IT0053, model p2-model-1.5).
+Last update: 2026-12-08, after iteration IT0068 (model p2-model-1.5), report set written, independent audit commissioned.
 
 ## Where things stand
-- Research branches A-H and L are complete: `research/notes/`.
-- Evaluator (`models/`), whole-wall solver (`models/system.py`) and discovery engine (`discovery/engine.py`) are
-  written, tested (15 tests) and in use. Evaluator revisions and why: DECISIONS.md P2-D5.
-- Ledger: 53 iterations, 41 lessons, all evaluated with model 1.5 and all reflected. `python3 -m
-  phase_ii.discovery.engine resume` (run from `refractory-research/`) prints the integrity check and the next action;
-  `replay` re-computes every stored evaluation (about 2 minutes).
-- Search-policy benchmark: numerical arms done (`results/benchmark_summary.csv`); two no-feedback LLM arms scored
-  (`discovery/benchmark/llm_blind_*`); two closed-loop LLM arms were still running at this checkpoint (their sandboxes
-  are in the session scratchpad and are lost if the session ends: rerun them from DECISIONS.md P2-D8 if
-  `discovery/benchmark/llm_loop_*` is missing).
+- Research branches A-H and L: complete (`research/notes/`, merged into `data/sources.csv`, `data/measured_properties.csv`).
+- Evaluator, whole-wall solver, discovery engine: written, tested (15 tests), used. Revisions: DECISIONS.md P2-D5.
+- Ledger: 68 iterations, 48 lessons, every iteration evaluated with model 1.5 and reflected.
+  `python3 -m phase_ii.discovery.engine resume` (from `refractory-research/`) checks integrity and names the next
+  action; `replay` recomputes every stored evaluation (about 2 minutes).
+- Search-policy benchmark: complete at small n (`results/benchmark_summary.csv`, `discovery/benchmark/`).
+- Deliverables of protocol section 9: written. `INDEPENDENT_AUDIT.md` is written by a separate reviewer; the
+  investigator's response is REPORT.md section 9a. If either is missing, the audit was interrupted: rerun it from
+  `research/AUDIT_BRIEF.md`.
 
-## Findings so far (all model values unless marked; none measured by this project)
-- No cheap material in air passes 0.08 W/(m.K) at 816 C on the conservative case.
-- Cheap frontier in air: attapulgite + 30 % chromite poured at ~500 kg/m3, 0.075 [0.058-0.091], $0.54/L;
-  loose diatomaceous earth + 30 % chromite, 0.092 [0.074-0.111], $0.39/L (plain DE is anchored on a measured curve).
-- Strict-k leads: fumed silica 20-30 % + attapulgite + opacifier, 0.057-0.059 [0.041-0.081], $2.2-3.1/L.
-- Non-air: argon in the clay body 0.060 [0.046-0.077]; 10 hPa vacuum ~0.047.
-- Walls for 600 W/m2 (conservative): opacified DE 102-109 mm at $34-40/m2 vs loose perlite 188 mm at $36/m2.
+## Findings (model values unless marked; nothing measured by this project)
+- The 0.08 target at very low cost was not met. Floor: continuum pores in air cannot go below 0.071 at 816 C.
+- Cheapest improvement on perlite: loose natural DE + 30 % fine opacifier, 0.092-0.094 [0.074-0.113], $0.39-0.59/L.
+- New cheap direction (no measured anchor): milled attapulgite + 30 % opacifier 0.075 [0.058-0.091], $0.54-1.03/L;
+  with 10 % fumed silica, loose, 0.062-0.066 [0.045-0.083], about $1.0-1.2/L.
+- Strict-k lead: fumed silica 20 / attapulgite 47 / iron oxide 30 / fibre 3, pressed, 0.049 [0.033-0.067], $2.9/L.
+- All opacifier results assume 1-3 um grains; at 10 um most of the gain is lost.
+- Walls for 600 W/m2 (conservative): opacified DE 102-109 mm at $34-40/m2; loose perlite 188 mm at $36/m2.
 
 ## Exact next action
-1. Fold the closed-loop LLM benchmark ledgers into `discovery/benchmark/` and rerun
-   `python3 -m phase_ii.discovery.engine benchmark`.
-2. Independent audit of the claims above (`INDEPENDENT_AUDIT.md`), then the section-9 deliverables
-   (REPORT, EXECUTIVE_SUMMARY, LEAD_FORMULATIONS, LOCAL_SOURCING, PRIOR_ART, EXPERIMENTS, data tables).
-3. The next *scientific* action needs a measurement, not more modelling: hot-side conductivity (or a simple
-   comparative heat-flow test) of attapulgite/chromite and DE/chromite fills at 600-800 C. See EXPERIMENTS.md when written.
+Scientific: a measurement, not more modelling. In order (EXPERIMENTS.md): (1) hold-power comparison of perlite and
+opacified DE in the kiln; (2) opacifier settling test; (3) 850 C / 24 h shrinkage test of each fill; (4) chromium(VI)
+strip test before any chromite is used hot. With one measured k for an attapulgite fill, add it to
+`models/validate.py` as a new family, recalibrate the `fibrous_clay` constants in `models/material.py`, bump
+`MODEL_VERSION`, run `reevaluate-stale`, and continue the CLAY lineage from `next-context --lineage CLAY`.
 
-## Resource boundaries met so far
-- Usage limit on the session's default model stopped the first set of sub-agents (2026-12-08 17:20 UTC); sub-agents
-  have since run on other models.
+Computational, if a session continues without measurements: a laminate/foil-stack model with spacer conduction (the
+engine returns `not_evaluable` for it now), and a cylindrical wall solver for the real kiln geometry.
+
+## Resource boundaries met
+- A usage limit on the session's default model stopped the first set of research agents (2026-12-08 17:20 UTC);
+  later agents ran on other models. No scientific step was skipped because of it.
+- Retail sites that block automated access: prices from search snippets only, marked conditional.
