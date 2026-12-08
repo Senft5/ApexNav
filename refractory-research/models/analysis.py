@@ -22,6 +22,13 @@ from models.candidates import E44_ANCHOR, T25, rho_min  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 C = 273.15
 TEMPS_C = (25, 200, 400, 600, 700, 816)
+# Patent anchor for (nearly) all-fume bodies: Microtherm E03 Tables 1-2, fume bodies at 600-700 kg/m3
+# (compositions not in our notes): 0.064-0.078 W/mK at 400 C unfired and 0.089-0.105 after firing at
+# 700 C.  Our S2 (600 kg/m3) models at 0.0561 at 400 C, so reported/model = 1.14-1.39 unfired and
+# 1.59-1.87 after 700 C.  Applied (as a ratio, ASSUMED temperature-independent) to bodies whose silica
+# is >= 90 % fume.  Applicant data for lower-purity ferrosilicon dust; not independent measurements.
+E03_UNFIRED = (0.064 / 0.0561, 0.078 / 0.0561)
+E03_FIRED_700C = (0.089 / 0.0561, 0.105 / 0.0561)
 
 # ----------------------------------------------------------------------------------------
 # Candidate definitions.  granule_factor multiplies k for loose/crushed-granule forms; it is
@@ -110,6 +117,9 @@ def k_table():
         g = c.get("granule", (1, 1, 1))
         lo, mid, hi = lo * g[0], mid * g[1], hi * g[2]
         cons = max(hi, mid * E44_ANCHOR) if sf_share(c) >= 0.5 else hi
+        all_fume = sf_share(c) >= 0.9
+        if all_fume:
+            cons = max(cons, mid * E03_UNFIRED[1])
         if c.get("neck"):
             hi_n = Mix(dict(c["mix"]), c["rho"], neck_factor=2 * c["neck"]).k(816 + C, "B", efficiency=0.5)
             cons = max(cons, hi_n)
@@ -117,8 +127,11 @@ def k_table():
         r.update(k816_low=round(lo, 4), k816_high=round(hi, 4), k816_conservative=round(cons, 4),
                  solid816=round(pa["solid"], 4), gas816=round(pa["gas"], 4), rad816=round(pa["rad"], 4),
                  e_rosseland_816=round(m.e_rosseland(816 + C), 1),
-                 verdict_vs_008=("model pass, robust" if cons < 0.08 else "model pass at central estimate only" if mid < 0.08
-                                 else "model miss"),
+                 k816_after_700C_service_patent_anchor=(f"{mid * E03_FIRED_700C[0]:.3f}-{mid * E03_FIRED_700C[1]:.3f}" if all_fume else "no data"),
+                 verdict_vs_008=("model miss" if mid >= 0.08 else
+                                 "model central pass; patent-anchored estimates miss" if all_fume else
+                                 "model pass at central and conservative estimates" if cons < 0.08 else
+                                 "model pass at central estimate only"),
                  below_min_mouldable_density=bool(c["rho"] < rho_min(sf_share(c)) - 1e-9 and "fill" not in c["form"]),
                  cost_usd_per_L_project=round(m.cost_per_L() * c.get("fill_fraction", 1.0) / c.get("fill_fraction", 1.0), 2),
                  cost_usd_per_L_trial=round(m.cost_per_L("trial"), 2), novelty=c["novelty"])
@@ -141,9 +154,9 @@ def stability():
             (150e-9, sinter.calibrate_eta(0.12, T_ref, 70.0 / 60.0, 150e-9)),
     }
     for label, (d, eta_ref) in cal.items():
-        for E in (400e3, 500e3, 600e3):
+        for E in (322e3, 400e3, 500e3, 600e3):   # 322 kJ/mol = 77 kcal/mol measured for OH-rich aerogel silica (C19)
             row = dict(material=label, E_kJ_mol=E / 1e3, eta_ref_Pa_s_at_1000C=f"{eta_ref:.3g}")
-            for t in (650, 700, 750, 816, 850, 900):
+            for t in (600, 650, 700, 750, 816, 850, 900):
                 rate = sinter.shrinkage(t + C, 1.0, d, eta_ref, T_ref, E)  # fraction per hour
                 row[f"hours_to_2pct_at_{t}C"] = f"{0.02 / rate:.3g}"
             row["T_for_2pct_in_24h_C"] = round(sinter.temperature_for_shrinkage(0.02, 24.0, d, eta_ref, T_ref, E) - C)
@@ -172,15 +185,16 @@ def walls():
         "W0a control: 114 mm K-23 IFB": [L("K-23 IFB", 0.114, ifb)],
         "W0b control: 76 mm RCF blanket 128": [L("blanket", 0.076, blanket)],
         "W0c control: 64 mm K-23 IFB + 25 mm blanket": [L("K-23 IFB", 0.064, ifb), L("blanket", 0.025, blanket)],
-        "W1: 25 mm P1 fumed-silica tile": [L("P1", 0.025, kfun("P1"))],
-        "W2: 50 mm P1 fumed-silica tile": [L("P1", 0.050, kfun("P1"))],
+        "W1: 25 mm P1z fumed-silica/zircon tile": [L("P1z", 0.025, kfun("P1z"))],
+        "W2: 50 mm P1z fumed-silica/zircon tile": [L("P1z", 0.050, kfun("P1z"))],
         "W3: 50 mm T1 tri-modal tile": [L("T1", 0.050, kfun("T1"))],
-        "W4: 50 mm S2 all-fume block (conservative k x1.23)": [L("S2", 0.050, kfun("S2", scale=E44_ANCHOR))],
-        "W5: 13 mm blanket hot face + 50 mm S2 (x1.23)": [L("blanket", 0.013, blanket), L("S2", 0.050, kfun("S2", scale=E44_ANCHOR))],
-        "W6: 12 mm P1 hot layer + 40 mm S2 (x1.23)": [L("P1", 0.012, kfun("P1")), L("S2", 0.040, kfun("S2", scale=E44_ANCHOR))],
+        "W4: 50 mm S2 all-fume block (x1.39), no hot layer": [L("S2", 0.050, kfun("S2", scale=E03_UNFIRED[1]))],
+        "W5: 38 mm blanket hot face + 50 mm S2 (x1.39)": [L("blanket", 0.038, blanket), L("S2", 0.050, kfun("S2", scale=E03_UNFIRED[1]))],
+        "W6: 19 mm P1z hot layer + 40 mm S2 (x1.39)": [L("P1z", 0.019, kfun("P1z")), L("S2", 0.040, kfun("S2", scale=E03_UNFIRED[1]))],
         "W7: 64 mm K-23 IFB hot face + 25 mm T1 backup": [L("K-23 IFB", 0.064, ifb), L("T1", 0.025, kfun("T1"))],
-        "W8: 64 mm K-23 IFB hot face + 40 mm S2 (x1.23) backup": [L("K-23 IFB", 0.064, ifb), L("S2", 0.040, kfun("S2", scale=E44_ANCHOR))],
-        "W9: 75 mm S3 tamped loose fill (x1.23) behind 13 mm blanket": [L("blanket", 0.013, blanket), L("S3", 0.075, kfun("S3", scale=E44_ANCHOR))],
+        "W8: 64 mm K-23 IFB hot face + 40 mm S2 (x1.39) backup": [L("K-23 IFB", 0.064, ifb), L("S2", 0.040, kfun("S2", scale=E03_UNFIRED[1]))],
+        "W9: 75 mm S3 tamped loose fill (x1.39) behind 38 mm blanket": [L("blanket", 0.038, blanket), L("S3", 0.075, kfun("S3", scale=E03_UNFIRED[1]))],
+        "W11: 19 mm P1z hot layer + 40 mm T1": [L("P1z", 0.019, kfun("P1z")), L("T1", 0.040, kfun("T1"))],
         "W10: 150 mm loose perlite behind 13 mm blanket": [L("blanket", 0.013, blanket), L("perlite", 0.150, perl)],
     }
     rows = []
@@ -230,11 +244,11 @@ if __name__ == "__main__":
     write("candidate_kT.csv", kr)
     for r in kr:
         print(r["id"], r["rho_kg_m3"], [r[f"k{t}"] for t in TEMPS_C], "env", r["k816_low"], r["k816_high"], "cons", r["k816_conservative"],
-              "s/g/r", r["solid816"], r["gas816"], r["rad816"], "e", r["e_rosseland_816"], "$", r["cost_usd_per_L_project"], r["verdict_vs_008"])
+              "s/g/r", r["solid816"], r["gas816"], r["rad816"], "e", r["e_rosseland_816"], "$", r["cost_usd_per_L_project"], r["verdict_vs_008"], "| after 700C:", r["k816_after_700C_service_patent_anchor"])
     st = stability()
     write("stability_sinter.csv", st)
     for r in st:
-        print(r["material"][:28], r["E_kJ_mol"], "eta", r["eta_ref_Pa_s_at_1000C"], "h to 2%:", {t: r[f"hours_to_2pct_at_{t}C"] for t in (700, 750, 816, 850)},
+        print(r["material"][:28], r["E_kJ_mol"], "eta", r["eta_ref_Pa_s_at_1000C"], "h to 2%:", {t: r[f"hours_to_2pct_at_{t}C"] for t in (600, 700, 750, 816, 850)},
               "T2(24h)", r["T_for_2pct_in_24h_C"], "T2(1000h)", r["T_for_2pct_in_1000h_C"])
     w = walls()
     write("wall_systems.csv", w)

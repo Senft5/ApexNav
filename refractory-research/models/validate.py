@@ -24,9 +24,11 @@ CASES = [
     ("E44 Ex5: 21% 14nm + 63% 150nm silica + 16% zircon 1um, 580 kg/m3 (patent, GHP)",
      Mix({"FS": 0.21, "SF": 0.63, "ZR": 0.16}, 580, opacifier_d50={"ZR": 1.0}, bet_override={"FS": 195, "SF": 18}),
      [(30, 0.0275), (800, 0.0851)], "patent example"),
-    ("E08 Ex12: ~43% FeSi fume + 18.5% pyrogenic + 31% ilmenite + 7% fibre, 380 kg/m3 (patent)",
-     Mix({"SF": 0.435, "FS": 0.185, "FE": 0.31, "GF": 0.07}, 380, opacifier_d50={"FE": 2.0}, bet_override={"SF": 15}),
-     [(300, 0.039)], "patent example; ilmenite represented by hematite optics (ASSUMPTION); body heated 2 h 750 C"),
+    ("E08 Ex12: 63% FeSi fume + 17.8% pyrogenic + 9.2% ilmenite + 10% fibre, 380 kg/m3 (patent)",
+     Mix({"SF": 0.63, "FS": 0.178, "FE": 0.092, "GF": 0.10}, 380, opacifier_d50={"FE": 2.0}, bet_override={"SF": 15}),
+     [(300, 0.039)], "patent example: 45.4 g fume + 19.4 g co-agglomerate (pyrogenic silica with ~34 % ilmenite) + 7.2 g fibre, "
+     "as read in research/notes/E_prior_art.md; an alternative reading with 31 % ilmenite gives 0.0376 (-3.6 %); "
+     "ilmenite represented by hematite optics (ASSUMPTION); body heated 2 h at 750 C"),
     ("Jo 2016 s1: 82.67 FS(312) / 12.67 SiC 4.4um / 4.67 glass fibre (GHP; rho ASSUMED 350)",
      Mix({"FS": 0.8267, "SC": 0.1267, "GF": 0.0466}, 350, opacifier_d50={"SC": 4.4}, bet_override={"FS": 312}),
      [(400, 0.028), (600, 0.026)], "measured, density assumed"),

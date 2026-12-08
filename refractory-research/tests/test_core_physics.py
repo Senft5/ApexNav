@@ -120,7 +120,8 @@ def test_candidate_verdicts_are_not_overstated():
     from models import analysis
     rows = {r["id"]: r for r in analysis.k_table()}
     # the fume-majority cost leaders must NOT be labelled robust passes
-    assert rows["S2"]["verdict_vs_008"] != "model pass, robust"
+    assert "conservative estimates" not in rows["S2"]["verdict_vs_008"]
+    assert "patent-anchored estimates miss" in rows["S3"]["verdict_vs_008"]
     assert rows["R1"]["verdict_vs_008"] == "model miss"
     for r in rows.values():
         assert r["k816_low"] <= r["k816"] <= r["k816_conservative"] + 1e-9

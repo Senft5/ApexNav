@@ -5,9 +5,9 @@ P1f Dry-pressed fumed silica + red iron oxide + fibre tile,model,0.0536,5.42,291
 "T1 Tri-modal 40 SF / 30 FS / 25 zircon / 3 fibre / 2 lime, vapour-cured",model,0.0575,4.14,238.0,292.0,58
 "T2 Tri-modal 55 SF / 18 FS / 22 red iron oxide / 3 fibre / 2 lime, vapour-cured",model,0.0583,3.16,184.0,226.0,58
 "T3 Tri-modal 55 SF / 18 FS / 22 SiC '1000' / 3 fibre / 2 lime, vapour-cured",model,0.0646,3.83,247.0,304.0,65
-S1 Fume-majority 70 SF / 5 FS / 20 zircon / 3 fibre / 2 lime,model,0.0709,2.81,199.0,245.0,71
-S2 All-fume 73 SF / 22 red iron oxide / 3 fibre / 2 lime (cost leader),model,0.0737,2.09,154.0,189.0,74
-S3 Loose tamped fill 76 SF / 22 red iron oxide / 2 fibre in a closed cavity,model,0.0753,1.31,99.0,125.0,75
+S1 Fume-majority 70 SF / 5 FS / 20 zircon / 3 fibre / 2 lime,model,0.0709,2.81,199.0,277.0,71
+S2 All-fume 73 SF / 22 red iron oxide / 3 fibre / 2 lime (cost leader),model,0.0737,2.09,154.0,214.0,74
+S3 Loose tamped fill 76 SF / 22 red iron oxide / 2 fibre in a closed cavity,model,0.0753,1.31,99.0,137.0,75
 R1 Damp-rammed 'cement-like' 60 SF / 10 FS / 20 zircon / 4 fibre / 6 lime,model,0.0986,3.66,361.0,687.0,99
 G1 Crushed T1 granules (0.3-3 mm) poured and tapped,model,0.0919,4.14,380.0,515.0,92
 X1 Precipitated silica (retail anti-caking grade) + SiC + fibre,model,0.1238,2.12,262.0,390.0,124

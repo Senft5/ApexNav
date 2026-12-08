@@ -32,6 +32,7 @@ ROOT = Path(__file__).resolve().parents[1]
 C = 273.15
 T25 = 300.0  # "25 C" column is evaluated at 300 K (26.85 C), the lower bound of the NIST air table; no extrapolation
 E44_ANCHOR = 0.0851 / 0.0693  # reported / model-A for the one fume-majority body measured at 800 C
+E03_UNFIRED_UPPER = 0.078 / 0.0561  # Microtherm E03 unfired fume bodies at 400 C / model for S2; applied at fume share >= 0.9 (see models/analysis.py)
 
 
 def rho_min(x_sf):
@@ -71,6 +72,8 @@ def scan():
             lo, mid, hi = m.k_range(816 + C)
             fume_major = x_sf >= 0.5
             cons = mid * (E44_ANCHOR if fume_major else 1.0)
+            if x_sf >= 0.9:
+                cons = max(cons, mid * E03_UNFIRED_UPPER)
             cost = m.cost_per_L()
             rows.append(dict(
                 x_sf=x_sf, nano=nano, opacifier=op, w_opacifier=w_op, rho=rho,

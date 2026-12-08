@@ -1,7 +1,9 @@
-material,E_kJ_mol,eta_ref_Pa_s_at_1000C,hours_to_2pct_at_650C,hours_to_2pct_at_700C,hours_to_2pct_at_750C,hours_to_2pct_at_816C,hours_to_2pct_at_850C,hours_to_2pct_at_900C,T_for_2pct_in_24h_C,T_for_2pct_in_1000h_C
-"fumed silica board (d = 12 nm), calibrated on '<3 % / 24 h at 1000 C' (upper bound)",400.0,5.4e+13,2.67e+07,1.83e+06,1.64e+05,9.47e+03,2.49e+03,401,986,874
-"fumed silica board (d = 12 nm), calibrated on '<3 % / 24 h at 1000 C' (upper bound)",500.0,5.4e+13,9.58e+08,3.37e+07,1.65e+06,4.67e+04,8.79e+03,897,989,898
-"fumed silica board (d = 12 nm), calibrated on '<3 % / 24 h at 1000 C' (upper bound)",600.0,5.4e+13,3.44e+10,6.21e+08,1.66e+07,2.31e+05,3.1e+04,2.01e+03,991,913
-"silica fume compact (d = 150 nm), calibrated on C01 '12 % / 70 min at 1000 C'",400.0,5.25e+10,3.24e+05,2.23e+04,1.99e+03,115,30.2,4.87,856,765
-"silica fume compact (d = 150 nm), calibrated on C01 '12 % / 70 min at 1000 C'",500.0,5.25e+10,1.16e+07,4.1e+05,2e+04,568,107,10.9,882,805
-"silica fume compact (d = 150 nm), calibrated on C01 '12 % / 70 min at 1000 C'",600.0,5.25e+10,4.19e+08,7.54e+06,2.01e+05,2.8e+03,377,24.4,900,833
+material,E_kJ_mol,eta_ref_Pa_s_at_1000C,hours_to_2pct_at_600C,hours_to_2pct_at_650C,hours_to_2pct_at_700C,hours_to_2pct_at_750C,hours_to_2pct_at_816C,hours_to_2pct_at_850C,hours_to_2pct_at_900C,T_for_2pct_in_24h_C,T_for_2pct_in_1000h_C
+"fumed silica board (d = 12 nm), calibrated on '<3 % / 24 h at 1000 C' (upper bound)",322.0,5.4e+13,1.8e+07,1.63e+06,1.89e+05,2.7e+04,2.73e+03,930,214,983,848
+"fumed silica board (d = 12 nm), calibrated on '<3 % / 24 h at 1000 C' (upper bound)",400.0,5.4e+13,5.27e+08,2.67e+07,1.83e+06,1.64e+05,9.47e+03,2.49e+03,401,986,874
+"fumed silica board (d = 12 nm), calibrated on '<3 % / 24 h at 1000 C' (upper bound)",500.0,5.4e+13,4e+10,9.58e+08,3.37e+07,1.65e+06,4.67e+04,8.79e+03,897,989,898
+"fumed silica board (d = 12 nm), calibrated on '<3 % / 24 h at 1000 C' (upper bound)",600.0,5.4e+13,3.03e+12,3.44e+10,6.21e+08,1.66e+07,2.31e+05,3.1e+04,2.01e+03,991,913
+"silica fume compact (d = 150 nm), calibrated on C01 '12 % / 70 min at 1000 C'",322.0,5.25e+10,2.19e+05,1.98e+04,2.3e+03,329,33.2,11.3,2.6,826,721
+"silica fume compact (d = 150 nm), calibrated on C01 '12 % / 70 min at 1000 C'",400.0,5.25e+10,6.41e+06,3.24e+05,2.23e+04,1.99e+03,115,30.2,4.87,856,765
+"silica fume compact (d = 150 nm), calibrated on C01 '12 % / 70 min at 1000 C'",500.0,5.25e+10,4.86e+08,1.16e+07,4.1e+05,2e+04,568,107,10.9,882,805
+"silica fume compact (d = 150 nm), calibrated on C01 '12 % / 70 min at 1000 C'",600.0,5.25e+10,3.68e+10,4.19e+08,7.54e+06,2.01e+05,2.8e+03,377,24.4,900,833

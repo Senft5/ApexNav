@@ -1,7 +1,7 @@
 case,T_C,k_reported,k_model_A,k_model_low,k_model_high,err_pct_A,within_envelope,solid,gas,rad,D_h_nm,note
 "E44 Ex5: 21% 14nm + 63% 150nm silica + 16% zircon 1um, 580 kg/m3 (patent, GHP)",30,0.0275,0.0322,0.0322,0.0385,17.3,False,0.0187,0.0128,0.0007,99.1,patent example
 "E44 Ex5: 21% 14nm + 63% 150nm silica + 16% zircon 1um, 580 kg/m3 (patent, GHP)",800,0.0851,0.0693,0.0648,0.079,-18.5,False,0.0268,0.0157,0.0269,99.1,patent example
-"E08 Ex12: ~43% FeSi fume + 18.5% pyrogenic + 31% ilmenite + 7% fibre, 380 kg/m3 (patent)",300,0.039,0.0376,0.0371,0.0443,-3.6,True,0.0111,0.0237,0.0028,200.7,patent example; ilmenite represented by hematite optics (ASSUMPTION); body heated 2 h 750 C
+"E08 Ex12: 63% FeSi fume + 17.8% pyrogenic + 9.2% ilmenite + 10% fibre, 380 kg/m3 (patent)",300,0.039,0.0397,0.0389,0.0465,1.9,True,0.0116,0.0228,0.0054,194.0,"patent example: 45.4 g fume + 19.4 g co-agglomerate (pyrogenic silica with ~34 % ilmenite) + 7.2 g fibre, as read in research/notes/E_prior_art.md; an alternative reading with 31 % ilmenite gives 0.0376 (-3.6 %); ilmenite represented by hematite optics (ASSUMPTION); body heated 2 h at 750 C"
 Jo 2016 s1: 82.67 FS(312) / 12.67 SiC 4.4um / 4.67 glass fibre (GHP; rho ASSUMED 350),400,0.028,0.0294,0.0269,0.0332,5.1,True,0.0097,0.0088,0.0109,37.6,"measured, density assumed"
 Jo 2016 s1: 82.67 FS(312) / 12.67 SiC 4.4um / 4.67 glass fibre (GHP; rho ASSUMED 350),600,0.026,0.0432,0.038,0.0516,66.2,False,0.0106,0.0084,0.0241,37.6,"measured, density assumed"
 Jo 2016 s2: 80 / 10 / 10,400,0.034,0.0318,0.0293,0.0355,-6.6,True,0.0105,0.009,0.0123,38.8,"measured, density assumed"
