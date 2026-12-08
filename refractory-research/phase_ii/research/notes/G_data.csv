@@ -1,0 +1,52 @@
+source_id,material,composition,density_kg_m3,property,value,unit,temperature_C,temperature_basis,method,label,locator,note
+G01,argon,Ar dilute gas,,thermal conductivity,0.0436,W/(m.K),727,gas temperature,kinetic-theory correlation fitted to data (m-6-8),measured,"Table 3, row 1000 K (0.4359e-3 W/cm-K)",
+G01,argon,Ar dilute gas,,thermal conductivity,0.0462,W/(m.K),817,gas temperature,kinetic-theory correlation fitted to data (m-6-8),measured,"Table 3, row 1090 K (0.4617e-3 W/cm-K)",reference-correlation value; at 816 C air is 0.0708 so Ar = 0.65x air
+G01,krypton,Kr dilute gas,,thermal conductivity,0.0264,W/(m.K),817,gas temperature,kinetic-theory correlation fitted to data (m-6-8),measured,"Table 4, row 1090 K (0.2642e-3 W/cm-K)",= 0.37x air
+G01,xenon,Xe dilute gas,,thermal conductivity,0.0166,W/(m.K),817,gas temperature,kinetic-theory correlation fitted to data (m-6-8),measured,"Table 5, row 1090 K (0.1656e-3 W/cm-K)",= 0.23x air
+G02,carbon dioxide,CO2 gas,,thermal conductivity,0.07078,W/(m.K),727,gas temperature,reference correlation,measured,"Table 8, 0.1 MPa, 1000 K (70.78 mW/m.K)",
+G02,carbon dioxide,CO2 gas,,thermal conductivity,0.07753,W/(m.K),827,gas temperature,reference correlation,measured,"Table 8, 0.1 MPa, 1100 K (77.53 mW/m.K)",interpolated ~0.0768 at 816 C = 1.08x air (0.0708): CO2 is WORSE than air at 816 C
+G03,expanded perlite P-1.5 (Stauss Technoperl C1.5),expanded perlite <=1.5 mm,53,bulk density / max grain,53 kg/m3; 1.5 mm,,20,,vendor,vendor,Tab. 4.1,sinter temp 850-900 C (vendor); melt 1200-1400 C
+G03,expanded perlite P-0.14 (Stauss Eurocell 140),expanded perlite <=0.14 mm (20-100 um grains),180,bulk density,180,kg/m3,20,,vendor,vendor,Tab. 4.1,sinter ca. 850-900 C
+G03,expanded perlite P-1.5,,53,extinction coefficient E_R* (calorimetric),1600,1/m,100-600,mean,GHP evacuated fit,measured,Tab. 6.1,specific = 30 m2/kg (derived)
+G03,expanded perlite P-0.14,,180,extinction coefficient E_R* (calorimetric),5677,1/m,100-600,mean,GHP evacuated fit,measured,Tab. 6.1,specific = 31.5 m2/kg (derived); FTIR Rosseland e_R* is ~50 m2/kg at 816 C but calibration factor F=0.65 (Tab 6.2)
+G03,perlite P-0.14 + 40 wt% SiC (1-3 um) = P-0.14-T,60/40 wt perlite/SiC,263,extinction coefficient E_R* (calorimetric),14780,1/m,100-600,mean,GHP evacuated fit,measured,Tab. 6.5,specific = 56 m2/kg (derived); F=0.28 vs FTIR (Tab 6.6)
+G03,P-0.14-T,60/40 perlite/SiC,263,effective k evacuated,0.013,W/(m.K),400,mean,GHP,measured,Abstract,
+G03,P-0.14-T,60/40 perlite/SiC,263,effective k evacuated,0.03,W/(m.K),800,mean,GHP (to 600 C) + THW/model,measured,Abstract ("between 0.004 (20 C) and 0.03 (800 C)"),
+G03,P-0.14-T,60/40 perlite/SiC,263,effective k ambient pressure,0.087,W/(m.K),400,mean,GHP in N2 + model,measured,Abstract,
+G03,P-0.14 pure perlite,,180,effective k ambient pressure,0.096,W/(m.K),400,mean,GHP in N2 + model,measured,Abstract,
+G03,P-0.14-T,60/40 perlite/SiC,263,effective k model 980 hPa air,0.117,W/(m.K),816,mean (local T),thesis model Gl. 8.12 re-evaluated by branch G,model,Gl. 8.12 with Tabs 6.1-8.4/B.1,"breakdown rad 0.028, solid 0.004, gas 0.086; model reproduces thesis 400 C values 0.087/0.096 and 800 C vacuum 0.030; validated 20-800 C, +-5%"
+G03,P-0.14 pure perlite,,180,effective k model 980 hPa air,0.153,W/(m.K),816,mean (local T),thesis model Gl. 8.12,model,as above,"rad 0.066, gas 0.085"
+G03,P-1.5 coarse perlite,,53,effective k model 980 hPa air,0.313,W/(m.K),816,mean (local T),thesis model Gl. 8.12,model,as above,"rad 0.239, gas 0.072; consistent with Phase I loose-perlite 0.26"
+G03,P-0.14-T,60/40 perlite/SiC,263,effective k model 50 hPa air,0.065,W/(m.K),816,mean (local T),thesis model Gl. 8.12,model,as above,NON-AIR CONTROL (rough vacuum)
+G03,P-0.14-T,60/40 perlite/SiC,263,effective k model 30 hPa air,0.058,W/(m.K),816,mean (local T),thesis model,model,as above,NON-AIR CONTROL
+G03,P-0.14-T,60/40 perlite/SiC,263,effective k model 10 hPa air,0.045,W/(m.K),816,mean (local T),thesis model,model,as above,NON-AIR CONTROL
+G03,P-0.14-T,60/40 perlite/SiC,263,effective k model 1 hPa air,0.033,W/(m.K),816,mean (local T),thesis model,model,as above,NON-AIR CONTROL
+G03,P-0.14 pure perlite,,180,effective k model 10 hPa air,0.081,W/(m.K),816,mean (local T),thesis model,model,as above,NON-AIR CONTROL
+G03,P-0.14 pure perlite,,180,effective k model 1 hPa air,0.070,W/(m.K),816,mean (local T),thesis model,model,as above,NON-AIR CONTROL; radiation-limited
+G03,P-0.14-T,60/40 perlite/SiC,263,effective k estimate argon 1 atm,0.087,W/(m.K),816,mean,"model gas term scaled by lambda0 ratio (Ar 0.0462/air 0.0717), Z change ignored",derived,G01 + Gl. 8.12,NON-AIR CONTROL; crude
+G03,P-0.14-T,60/40 perlite/SiC,263,effective k estimate krypton 1 atm,0.063,W/(m.K),816,mean,as above (Kr 0.0264),derived,G01 + Gl. 8.12,NON-AIR CONTROL; crude
+G03,P-0.14-T,60/40 perlite/SiC,263,effective k estimate CO2 1 atm,0.123,W/(m.K),816,mean,as above (CO2 0.0768),derived,G02 + Gl. 8.12,CO2 is worse than air hot
+G03,perlite P-0.14,,180,solid-gas coupling parameter H (GHP),1.51,-,816,local,"Tab 8.4: H=1.982-5.843e-4*T",measured,Tab. 8.4,gas term at 1 atm = Phi*H*lambda0 => exceeds still-air k by ~20%
+G03,perlite P-0.14-T,,263,"effective pore diameters d_c,I / d_c,Z",5.12 / 109,um,25,,fit to THW p-series,measured,Tab. 8.1,half-value pressure at 800 C for 109 um pores ~ Z/d = 0.25 N/m /1.09e-4 m = 23 hPa (derived)
+G03,calcium silicate / opacified fumed silica boards,commercial,"260-285",price,"1000 / 4000 / 600 (perlite-SiC mix)",EUR/m3,,,author estimate,vendor,Footnote 94 p.171,"= EUR 1.0 / 4.0 / 0.6 per litre"
+G05,LI-900 shuttle tile,silica fibre rigid tile uncoated,144,k thru-thickness 101330 Pa,0.163,W/(m.K),816,local T (property table; 1088.89 K),Rockwell design data (curve fit to measurements; +-18%),measured,TPSX LI-900 property 4 table,1 atm 950 K: 0.135; 811 K: 0.114
+G05,LI-900 shuttle tile,silica fibre rigid tile uncoated,144,k thru-thickness 10133 Pa,0.151,W/(m.K),816,local T,as above,measured,TPSX table,NON-AIR (0.1 atm)
+G05,LI-900 shuttle tile,silica fibre rigid tile uncoated,144,k thru-thickness 1013 Pa,0.107,W/(m.K),816,local T,as above,measured,TPSX table,NON-AIR (10 hPa)
+G05,LI-900 shuttle tile,silica fibre rigid tile uncoated,144,k thru-thickness 101 Pa,0.0795,W/(m.K),816,local T,as above,measured,TPSX table,NON-AIR (1 hPa)
+G05,LI-900 shuttle tile,silica fibre rigid tile uncoated,144,k thru-thickness 10 Pa,0.072,W/(m.K),816,local T,as above,measured,TPSX table,NON-AIR (0.1 hPa): radiation+solid floor of unopacified silica fibre at 144 kg/m3
+G06,AETB-8 shuttle tile,alumina-silica-aluminoborosilicate fibre tile,128,k thru-thickness 101362 Pa,0.231,W/(m.K),816,local T (interp 1033-1144 K: 0.211-0.251),JSC cert curve fit,measured,TPSX AETB-8 property 4,interpolated by branch G
+G06,AETB-8 shuttle tile,,128,k thru-thickness 1013 Pa,0.141,W/(m.K),816,local T (interp 0.130-0.152),as above,measured,TPSX,NON-AIR
+G07,LI-2200 shuttle tile,silica fibre rigid tile,352,k thru-thickness 101330 Pa,0.206,W/(m.K),816,local T (1088.71 K),design data +-18%,measured,TPSX LI-2200 property 4,
+G07,LI-2200 shuttle tile,,352,k thru-thickness 1013 Pa,0.123,W/(m.K),816,local T,as above,measured,TPSX,NON-AIR
+G08,hollow Al2O3 / Al2O3-Cr2O3 / PSZ sphere beds,"2.1-3.5 mm spheres, 55-160 um walls",240-900,k in air 1 atm,0.5-0.6,W/(m.K),727,specimen temperature (~1000 K),radial heat flow ORNL-8,measured,Conclusions p.16 and Fig. 5,"300 K: 0.2-0.3; Rosseland fit E = 800-1200 1/m; ~2x commercial fibre insulation -> big hollow ceramic spheres are NOT a route"
+G09,hollow glass microsphere beds (3 kinds incl. aluminized),glass bubbles,unknown,k relative to stagnant air,~1.5x,-,"wide range (not in abstract)",unknown,radial heat flow,measured,Abstract,"radiation minor; adding microspheres to silica aerogel cut its k ~2x (synergy); glass bubbles soften above ~600 C (not checked)"
+G10,calcium silicate board + 5 parts SiC 3 um (Ex.1),Ca-silicate hydrate (xonotlite-type) + SiC,200,k hot wire,0.163,W/(m.K),850,isothermal specimen T (hot wire; patent says 'at each temperature'),hot wire,patent,"Table 1 (0.140 kcal/m.h.C x1.163)",
+G10,calcium silicate board + 5 parts SiC (Ex.1),,100,k hot wire,0.204,W/(m.K),850,isothermal,hot wire,patent,Table 1 (0.175 kcal),lighter board is worse at 850 C (radiation)
+G10,calcium silicate board no opacifier (Comp.1),,100,k hot wire,0.279,W/(m.K),850,isothermal,hot wire,patent,Table 1 (0.240 kcal),
+G10,calcium silicate board no opacifier (Comp.1),,200,k hot wire,0.215,W/(m.K),850,isothermal,hot wire,patent,Table 1 (0.185 kcal),"opacifier gain at 850 C only 0.215->0.163 at 200 kg/m3; 5 parts SiC is too little; 20 C values 0.034-0.048 kcal => 0.040-0.056 W/mK"
+G10,calcium silicate board + SiC (Ex.1),,200,k hot wire,0.101,W/(m.K),450,isothermal,hot wire,patent,Table 1 (0.087 kcal),
+G11,MgO smoke from Mg burning in air,MgO,unknown,primary particle size,~100,nm,flame,,TEM,measured,Abstract,"specific surface ~6/(rho a)=17 m2/g (derived, rho 3580); deposit bulk density not found"
+G12,HVAC two-stage rotary vane pump,,,ultimate vacuum,15-25,micron Hg,20,,vendor rating,vendor,search snippets,= 0.02-0.033 hPa
+G15,silicate-gel porous silica + TiO2/Fe3O4 + fibre fired 950 C (Ex. X),K-silicate/colloidal silica,400,k,0.065,W/(m.K),204,unknown basis,unknown,patent,"Ex. X: 0.448 Btu.in/h.ft2.F at 400 F",500 A pores
+G17,cenosphere loose fill (~90 % fly-ash cenospheres + 8 % B2O3 + 2 % CaF2),cenospheres,400-480,k,0.262,W/(m.K),650,MEAN (table labelled mean temperature),not stated,patent,Table in description (1.82 Btu.in/ft2.h.F at 1202 F),"0.205 at 516 C mean; 0.122 at 135 C; extrapolates to ~0.33 at 816 C (derived, linear in T^3 not checked)"
+G03,fumed silica + 30 wt% Fe3O4 (Caps et al. 1997 as cited),fumed silica/Fe3O4,253,extinction coefficient,26000,1/m,<=250,mean,cited literature (Caps et al. [31]),measured,"G03 p.59 text and Tab. 3.1","specific ~103 m2/kg (derived); 30 % FeTiO3 gave 5600 1/m; evacuated k 4.5 mW/mK at 250 C; Fe3O4 rejected for HT air use (oxidises to Fe2O3, G03 sec 2.5.2)"

@@ -1,0 +1,68 @@
+source_id,material,composition,density_kg_m3,property,value,unit,temperature_C,temperature_basis,method,label,locator,note
+F01,rock wool slab ProRox SL 960,stone wool + organic binder (content not stated),100,k,0.039,W/m.K,50,mean,EN 12667 / ASTM C177,vendor,PDS 007 table,max service 660 C (EN 14706) / 600 C (ASTM C411)
+F01,rock wool slab ProRox SL 960,stone wool,100,k,0.06,W/m.K,200,mean,EN 12667 / ASTM C177,vendor,PDS 007 table,
+F01,rock wool slab ProRox SL 960,stone wool,100,k,0.081,W/m.K,300,mean,EN 12667 / ASTM C177,vendor,PDS 007 table,
+F01,rock wool slab ProRox SL 960,stone wool,100,k,0.107,W/m.K,400,mean,EN 12667 / ASTM C177,vendor,PDS 007 table,
+F01,rock wool slab ProRox SL 960,stone wool,100,k,0.14,W/m.K,500,mean,EN 12667 / ASTM C177,vendor,PDS 007 table,
+F01,rock wool slab ProRox SL 960,stone wool,100,k,0.175,W/m.K,600,mean,EN 12667 / ASTM C177,vendor,PDS 007 table,mean 600 implies hot face above 660 limit in a real wall
+F01,rock wool slab ProRox SL 960,stone wool,100,k,0.2,W/m.K,660,mean,EN 12667 / ASTM C177,vendor,PDS 007 table,
+F02,rock wool slab ProRox SL 930,stone wool,55,k,0.04,W/m.K,50,mean,EN 12667 / ASTM C177,vendor,PDS 004 table,max service 350 C EN 14706 / 450 C ASTM C411
+F02,rock wool slab ProRox SL 930,stone wool,55,k,0.07,W/m.K,200,mean,EN 12667 / ASTM C177,vendor,PDS 004 table,
+F02,rock wool slab ProRox SL 930,stone wool,55,k,0.103,W/m.K,300,mean,EN 12667 / ASTM C177,vendor,PDS 004 table,
+F02,rock wool slab ProRox SL 930,stone wool,55,k,0.122,W/m.K,350,mean,EN 12667 / ASTM C177,vendor,PDS 004 table,
+F03,rock wool ProRox SL 920 NA,stone wool,40 actual (48 nominal),k,0.039,W/m.K,38,mean,ASTM C177,vendor,table,max 650 C hot surface ASTM C411; shrinkage <=1% at 650 C
+F03,rock wool ProRox SL 920 NA,stone wool,40,k,0.074,W/m.K,204,mean,ASTM C177,vendor,table,
+F03,rock wool ProRox SL 920 NA,stone wool,40,k,0.089,W/m.K,260,mean,ASTM C177,vendor,table,
+F04,rock wool ProRox SL 930 NA,stone wool,56 actual (64 nominal),k,0.074,W/m.K,204,mean,ASTM C177,vendor,table,max use 650 C; shrinkage <=2% at 650 C
+F04,rock wool ProRox SL 930 NA,stone wool,56,k,0.116,W/m.K,316,mean,ASTM C177,vendor,table,
+F05,rock wool ProRox SL 940 NA,stone wool,70 actual (80 nominal),k,0.061,W/m.K,204,mean,ASTM C177,vendor,table,max use 650 C
+F05,rock wool ProRox SL 940 NA,stone wool,70,k,0.088,W/m.K,316,mean,ASTM C177,vendor,table,
+F05,rock wool ProRox SL 940 NA,stone wool,70,k,0.105,W/m.K,371,mean,ASTM C177,vendor,table,
+F06,rock wool ProRox SL 960 NA,stone wool,93 actual (128 nominal),k,0.059,W/m.K,204,mean,ASTM C177,vendor,table,max use 650 C; shrinkage <=2% at 650 C
+F06,rock wool ProRox SL 960 NA,stone wool,93,k,0.081,W/m.K,316,mean,ASTM C177,vendor,table,
+F06,rock wool ProRox SL 960 NA,stone wool,93,k,0.098,W/m.K,371,mean,ASTM C177,vendor,table,
+F07,calcium silicate pipe/block Thermo-1200,"hydrous calcium silicate (xonotlite type implied), inorganic binders",<240 (C302 avg),k,0.0496,W/m.K,38,mean,ASTM C335 (pipe),vendor,"p.2 thermal table, Btu.in/hr.ft2.F x 0.1442",orig 0.344 Btu.in/hr.ft2.F; max 650 C; shrinkage <2% 24 h at 650 C
+F07,calcium silicate pipe/block Thermo-1200,"hydrous calcium silicate (xonotlite type implied), inorganic binders",<240 (C302 avg),k,0.0561,W/m.K,93,mean,ASTM C335 (pipe),vendor,"p.2 thermal table, Btu.in/hr.ft2.F x 0.1442",orig 0.389 Btu.in/hr.ft2.F; max 650 C; shrinkage <2% 24 h at 650 C
+F07,calcium silicate pipe/block Thermo-1200,"hydrous calcium silicate (xonotlite type implied), inorganic binders",<240 (C302 avg),k,0.063,W/m.K,149,mean,ASTM C335 (pipe),vendor,"p.2 thermal table, Btu.in/hr.ft2.F x 0.1442",orig 0.437 Btu.in/hr.ft2.F; max 650 C; shrinkage <2% 24 h at 650 C
+F07,calcium silicate pipe/block Thermo-1200,"hydrous calcium silicate (xonotlite type implied), inorganic binders",<240 (C302 avg),k,0.0701,W/m.K,204,mean,ASTM C335 (pipe),vendor,"p.2 thermal table, Btu.in/hr.ft2.F x 0.1442",orig 0.486 Btu.in/hr.ft2.F; max 650 C; shrinkage <2% 24 h at 650 C
+F07,calcium silicate pipe/block Thermo-1200,"hydrous calcium silicate (xonotlite type implied), inorganic binders",<240 (C302 avg),k,0.0776,W/m.K,260,mean,ASTM C335 (pipe),vendor,"p.2 thermal table, Btu.in/hr.ft2.F x 0.1442",orig 0.538 Btu.in/hr.ft2.F; max 650 C; shrinkage <2% 24 h at 650 C
+F07,calcium silicate pipe/block Thermo-1200,"hydrous calcium silicate (xonotlite type implied), inorganic binders",<240 (C302 avg),k,0.0852,W/m.K,316,mean,ASTM C335 (pipe),vendor,"p.2 thermal table, Btu.in/hr.ft2.F x 0.1442",orig 0.591 Btu.in/hr.ft2.F; max 650 C; shrinkage <2% 24 h at 650 C
+F07,calcium silicate pipe/block Thermo-1200,"hydrous calcium silicate (xonotlite type implied), inorganic binders",<240 (C302 avg),k,0.0933,W/m.K,371,mean,ASTM C335 (pipe),vendor,"p.2 thermal table, Btu.in/hr.ft2.F x 0.1442",orig 0.647 Btu.in/hr.ft2.F; max 650 C; shrinkage <2% 24 h at 650 C
+F08,calcium silicate block Super Caltemp Gold 1700,"hydrous calcium silicate, no organic binder",288,k,0.0779,W/m.K,93,mean,not stated on sheet (ASTM C533 Type II),vendor,thermal conductivity table,"orig 0.54; max 927 C; 24 h at 927 C shrink 1.0% L/W, 2.1% thickness, 9.6% weight loss"
+F08,calcium silicate block Super Caltemp Gold 1700,"hydrous calcium silicate, no organic binder",288,k,0.088,W/m.K,204,mean,not stated on sheet (ASTM C533 Type II),vendor,thermal conductivity table,"orig 0.61; max 927 C; 24 h at 927 C shrink 1.0% L/W, 2.1% thickness, 9.6% weight loss"
+F08,calcium silicate block Super Caltemp Gold 1700,"hydrous calcium silicate, no organic binder",288,k,0.0966,W/m.K,316,mean,not stated on sheet (ASTM C533 Type II),vendor,thermal conductivity table,"orig 0.67; max 927 C; 24 h at 927 C shrink 1.0% L/W, 2.1% thickness, 9.6% weight loss"
+F08,calcium silicate block Super Caltemp Gold 1700,"hydrous calcium silicate, no organic binder",288,k,0.1053,W/m.K,427,mean,not stated on sheet (ASTM C533 Type II),vendor,thermal conductivity table,"orig 0.73; max 927 C; 24 h at 927 C shrink 1.0% L/W, 2.1% thickness, 9.6% weight loss"
+F08,calcium silicate block Super Caltemp Gold 1700,"hydrous calcium silicate, no organic binder",288,k,0.1111,W/m.K,538,mean,not stated on sheet (ASTM C533 Type II),vendor,thermal conductivity table,"orig 0.77; max 927 C; 24 h at 927 C shrink 1.0% L/W, 2.1% thickness, 9.6% weight loss"
+F09,calcium silicate board Super Firetemp H,"lime, silica, reinforcing fibres",561,k,0.088,W/m.K,93,mean,not stated,vendor,thermal conductivity table,"orig 0.61; max 927 C; 24 h 649 C shrink 0.5/0.5/1.0%, 8% wt loss"
+F09,calcium silicate board Super Firetemp H,"lime, silica, reinforcing fibres",561,k,0.0952,W/m.K,204,mean,not stated,vendor,thermal conductivity table,"orig 0.66; max 927 C; 24 h 649 C shrink 0.5/0.5/1.0%, 8% wt loss"
+F09,calcium silicate board Super Firetemp H,"lime, silica, reinforcing fibres",561,k,0.1053,W/m.K,316,mean,not stated,vendor,thermal conductivity table,"orig 0.73; max 927 C; 24 h 649 C shrink 0.5/0.5/1.0%, 8% wt loss"
+F09,calcium silicate board Super Firetemp H,"lime, silica, reinforcing fibres",561,k,0.1154,W/m.K,427,mean,not stated,vendor,thermal conductivity table,"orig 0.8; max 927 C; 24 h 649 C shrink 0.5/0.5/1.0%, 8% wt loss"
+F10,exfoliated vermiculite loose,vermiculite,56-64,k,0.058,W/m.K,,unstated,unstated,vendor,Typical thermal conductivity table,trade association; temperature not stated (presumably ambient)
+F10,exfoliated vermiculite loose,vermiculite,80-96,k,0.064,W/m.K,,unstated,unstated,vendor,same table,
+F10,exfoliated vermiculite loose,vermiculite,160-192,k,0.071,W/m.K,,unstated,unstated,vendor,same table,
+F10,exfoliated vermiculite,vermiculite,64-160,sintering temperature,1150-1250,C,,,,vendor,Typical physical properties table,fusion point 1200-1320 C
+F11,vermiculite granules (Thermal Ceramics),vermiculite,unknown,k,0.0865,W/m.K,316,unstated (ASTM C201),ASTM C201,vendor,search snippet of MatWeb page,SNIPPET ONLY; page not opened (403); 'not recently verified' per snippet
+F11,vermiculite granules (Thermal Ceramics),vermiculite,unknown,k,0.11,W/m.K,538,unstated (ASTM C201),ASTM C201,vendor,search snippet of MatWeb page,SNIPPET ONLY
+F12,bonded vermiculite HIRM (Borovichi),expanded vermiculite + binder,400-600,k,0.09-0.16,W/m.K,350,unstated,unstated,vendor,Table 2 (secondary citation of Russian work),service 1100-1150 C
+F12,bonded vermiculite HIRM (Borovichi),expanded vermiculite + binder,400-600,k,0.11-0.18,W/m.K,650,unstated,unstated,vendor,Table 2,
+F13,Skutt KM-614-3 kiln,3 in insulating firebrick (F14),,rated power,2300,W,,,,vendor,KM spec table,115 V; chamber ~0.8 ft3 = 22.7 L (F14 snippet) => ~101 W/L; cone 6 / 2250 F
+F15,Paragon Caldera kiln,unknown lining,,rated power,1680,W,,,,vendor,retailer snippet,0.25 ft3 = 7.1 L => ~237 W/L; max 2350 F (1287 C)
+F15,Paragon SC-2 kiln,ceramic fibre chamber,,rated power,1440,W,,,,vendor,retailer snippet,0.21 ft3 = 5.9 L => ~242 W/L; max 2000 F (1093 C); 1680 W variant listed
+F16,Rockwool Safe'n'Sound batt,stone wool,38-40,price per litre,0.18,USD/L,,,$70.36-83.98 / (59.7 sq ft x 3 in = 14.9 ft3 = 423 L),derived,search snippet prices,"CONDITIONAL (snippet); 0.17-0.20 $/L; batts, not rigid; no k(T) above 260 C for this density"
+F17,Rockwool Comfortboard 80,stone wool board,128 nominal (8 pcf class; actual not stated),price per litre,0.52,CAD/L,,,CAD 88.12 / (48 sq ft x 1.5 in = 6 ft3 = 170 L),derived,search snippet (Home Depot Canada),CONDITIONAL; CAD not USD; out of stock online
+F19,75 L Skutt electric kiln,unknown,,firing energy cone 6,33.5,kWh,1200 peak,,owner measurement,measured,blog text,32-35 kWh measured vs 15.6 kWh sensible heat of kiln+ware (author estimate): 40-50 % efficiency
+F20,aluminium (unoxidised),Al,,total emissivity,0.06,-,500,surface,handbook,vendor,snippet,SNIPPET ONLY
+F20,aluminium (oxidised),Al,,total emissivity,0.19,-,599,surface,handbook,vendor,snippet,SNIPPET ONLY; heavily oxidised 0.31 at 504 C
+F22,expanded perlite (generic),volcanic glass expanded,various,service temperature (claim),1100,C,,hot face (application statement),none,vendor,p.2 'Service to 1100 C' box,'thermal conductivity increases appreciably above 980 C'; expansion occurs when crude rock is quickly heated above 870 C; no shrinkage data given
+model:F,"4-gal kiln, 2 in K-23 + 0.4 in pot",see notes,513,steady heat loss,1565,W,1000,chamber (hot face),"1-D shell model, Langmuir edges, h_out free conv+rad eps 0.9",model,F_notes F-5 table,"Tmax 717 C at 1000 W, 872 C at 1300 W"
+model:F,"4-gal kiln, 2 in ceramic fibre 128",see notes,128,steady heat loss,1223,W,1000,chamber,same,model,F-5,"Tmax 902 C at 1000 W, 1026 C at 1300 W"
+model:F,"4-gal kiln, 1 in CF128 + 1 in perlite 128",see notes,128/128,steady heat loss,1298,W,1000,chamber,same,model,F-5,+6 % vs all-fibre; CF/perlite interface ~594 C
+model:F,"4-gal kiln, 2 in perlite 128 loose",see notes,128,steady heat loss,1594,W,1000,chamber,same,model,F-5,Tmax 788 / 897 C at 1000 / 1300 W
+model:F,"4-gal kiln, 2 in perlite 46 loose",see notes,46,steady heat loss,2248,W,1000,chamber,same,model,F-5,horticultural-density perlite is 1.8x worse than fibre
+model:F,"4-gal kiln, 1 in CF128 + 1 in rock wool 100",see notes,128/100,steady heat loss,1270,W,1000,chamber,same,model,F-5,rock wool hot face ~607 C at 1000 C (limit 650); exceeds limit at 1200 C chamber (736 C)
+model:F,"4-gal kiln, 2 in vermiculite (snippet k)",see notes,~90?,steady heat loss,1136,W,1000,chamber,same,model,F-5,rests on unverified F11 snippet + extrapolation
+model:F,"4-gal kiln, 1 in CF128 + 1 in microporous 1000R",see notes,128/240,steady heat loss,576,W,1000,chamber,same,model,F-5,microporous hot face ~855 C; 799 W at 1200 C but hot face 1045 > 1000 limit
+model:F,"4-gal kiln, 1.5 in CF128 + 0.5 in Al foil gaps (4 x 3.2 mm, eps 0.1)",see notes,,steady heat loss,1114,W,1000,chamber,"same; foil gap = k_air + 4 sigma T3 s/(2/eps-1), no convection",model,F-5,foil hot face ~523 C > assumed 500 C limit
+model:F,"required wall k for 1000 C on 700 W (2 in, 4 gal)",,,required k scaling vs CF128,0.54,-,1000,chamber,same,model,F-5,k(800 mean) ~0.10 needed
+model:F,"required wall k for 1200 C on 900 W (2 in, 4 gal)",,,required k scaling vs CF128,0.45,-,1200,chamber,same,model,F-5,"k(800 mean) ~0.086, k(1000) ~0.12 needed"
+model:F,"Skutt KM-614-3 validation (21 L, 3 in K-23)",,513,steady heat loss,1988,W,1232,chamber,same,model,F-5,86 % of rated 2300 W (F13): plausible for a kiln that is slow near peak
