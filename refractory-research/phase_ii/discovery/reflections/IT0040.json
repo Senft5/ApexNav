@@ -1,0 +1,13 @@
+{
+ "outcome": "refuted",
+ "cause": "531 W/m2 vs forecast 480 (+11 %), and the interface is 463 C, over the 450 C foil limit. The foil stack is cheap ($22/m2) but its modelled k is a derived estimate without spacer conduction, so the honest result is 'not better, and not validated'.",
+ "lessons": [
+  {
+   "text": "An aluminium-foil stack behind DE does not beat DE itself in the model and exceeds the foil temperature limit unless the DE layer is at least ~70 mm; the foil-stack k is derived, not measured.",
+   "scope": "SYS",
+   "confidence": "low",
+   "supersedes": []
+  }
+ ],
+ "next": "closed unless measured"
+}

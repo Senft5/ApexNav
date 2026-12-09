@@ -1,0 +1,87 @@
+{
+ "candidate": {
+  "name": "Exfoliated vermiculite as poured (random flake orientation), lamellar model",
+  "lineage": "LAM",
+  "category": "architecture",
+  "form": "loose fill",
+  "processing": [
+   "pour"
+  ],
+  "unknowns": [
+   "lamella thickness and gap assumed 0.5 um / 7 um"
+  ],
+  "parents": [],
+  "arch": {
+   "type": "lamellar",
+   "sheet": {
+    "t_um": 0.5,
+    "through": "mica_through",
+    "inplane": "exfoliated_inplane",
+    "absorb": [
+     0.3,
+     0.2,
+     0.1
+    ]
+   },
+   "gap_um": 7.0,
+   "path": {
+    "L_um": [
+     1000,
+     500,
+     250
+    ],
+    "contact_nm": null
+   },
+   "orientation": "random",
+   "bed": {
+    "void_frac": 0.4,
+    "void_um": 600
+   },
+   "t_limit_C": 1050,
+   "t_limit_basis": "precursors.csv VM",
+   "ingredients": [
+    {
+     "name": "exfoliated vermiculite",
+     "kg_per_kg_body": 1.0,
+     "usd_kg": [
+      1.8,
+      2.6,
+      3.5
+     ],
+     "basis": "precursors.csv VM"
+    }
+   ],
+   "evidence": {
+    "structure": "assumed: lamella dimensions",
+    "stability": "sourced: vendor boards to 1000-1100 C",
+    "price": "sourced: precursors.csv"
+   }
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [],
+   "steps": 2,
+   "active_hours": 0.5,
+   "elapsed_hours": 0.5,
+   "skill": 0,
+   "hazard": 1,
+   "min_purchase_usd": 40,
+   "process_kWh_per_L": 0.0,
+   "install": 0,
+   "maintenance": 0,
+   "durability": 2
+  }
+ },
+ "operator": "seed",
+ "hypothesis": "Random flakes let heat run along the lamellae: about 0.16 at 816 C, near the powder model's 0.144 for the same fill (evaluator output seen in a model test; in-plane conductivity was set on the 25 C value).",
+ "forecast": {
+  "k816_mid": 0.162,
+  "k816_low": 0.12,
+  "k816_high": 0.21,
+  "cost_per_L": 0.29,
+  "expected_failure_mode": "in-plane conduction along lamellae",
+  "confidence": "high"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

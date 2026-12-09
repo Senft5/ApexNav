@@ -1,0 +1,3 @@
+{"outcome": "confirmed", "cause": "k816_high 0.0882 matched forecast 0.088. Radiation 0.0058->0.0049 (e 110), conduction 0.0675->0.0685: radiation lever nearly exhausted at ~500 kg/m3.",
+ "lessons": [{"text": "AT60/CHR40 loose 505: k816_high 0.0882, 0.61 $/L. mid ~= conduction + radiation; high/mid ~1.20 for loose clay bodies at r<1. At ~500 kg/m3 radiation is only 0.005, conduction 0.068 is the target.", "scope": "BENCH", "confidence": "high", "supersedes": []}],
+ "next": "Lower density with ATG60/CHR40 at ~330 where conduction is ~0.060 and 40% CHR keeps radiation ~0.009."}

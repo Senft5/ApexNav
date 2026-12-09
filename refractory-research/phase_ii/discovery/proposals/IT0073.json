@@ -1,0 +1,42 @@
+{
+ "candidate": {
+  "name": "Plain loose natural DE, single layer 100 mm (no opacifier)",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "pour and tap"
+  ],
+  "unknowns": [
+   "DE sintering near its 871 C limit"
+  ],
+  "parents": [
+   "DE-001-8a659f"
+  ],
+  "layers": [
+   {
+    "name": "DE",
+    "thickness_mm": 100,
+    "material": {
+     "solids": {
+      "DE": 1.0
+     },
+     "bulk_density": 150,
+     "bond": "loose"
+    }
+   }
+  ]
+ },
+ "operator": "remove_precursor",
+ "hypothesis": "The audit removes the cheap opacifier. Plain DE is the one fill with a measured curve (0.053 at 100 C, 0.099 at 500 C, 0.137 at 816 C), mean ~0.092 over the wall: expect ~730 W/m2 at 100 mm for $27/m2.",
+ "forecast": {
+  "q_W_m2": 730,
+  "usd_per_m2": 27,
+  "expected_failure_mode": "DE hot-face margin",
+  "confidence": "high"
+ },
+ "policy": "PI: LLM with history and reflection (after the independent audit)",
+ "retrieved_lessons": [
+  "L029"
+ ]
+}

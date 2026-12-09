@@ -1,0 +1,15 @@
+{
+ "outcome": "partly",
+ "cause": "0.099 [0.079-0.119] at $0.81/L against a forecast of 0.113: zircon at 1.5 um does a little better than I expected because its extinction (assumed optics) adds to the diatomite's own. It is a 26 % cut in k for three times the price of plain DE.",
+ "lessons": [
+  {
+   "text": "With a properly sourced opacifier (zircon glaze opacifier ~1.5 um, optics assumed) loose DE models at 0.099 [0.079-0.119] for $0.81/L, against plain DE at 0.134 for $0.27/L. The cheap opacified DE of L038 existed only because chromite was priced at $0.4/kg and assumed to be 2 um; at US pottery retail it is $9.5-28/kg with no stated grain size.",
+   "scope": "DE",
+   "confidence": "medium",
+   "supersedes": [
+    "L038"
+   ]
+  }
+ ],
+ "next": "Wall-level test: does the zircon pay for itself?"
+}

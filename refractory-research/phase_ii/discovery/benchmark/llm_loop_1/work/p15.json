@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG50 GF10 CHR40 loose 230", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-013-cd703d"],
+   "material": {"solids": {"ATG": 0.50, "GF": 0.10, "CHR": 0.40}, "bulk_density": 230, "bond": "loose"}},
+ "operator": "substitute_precursor",
+ "hypothesis": "Glass fibre (loose 60, 1/3 the price of fumed silica) lowers mix loose density similarly; at 230 kg/m3 conduction ~0.052 and radiation ~0.012, with some extra fibre extinction.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.065, "k816_low": 0.05, "k816_high": 0.081, "cost_per_L": 0.6, "expected_failure_mode": "fibre low BET enlarges pores, conduction higher", "confidence": "low"},
+ "retrieved_lessons": ["L016", "L017"]}

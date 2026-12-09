@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG60 CHR25 FE15 loose 330", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-011-64462a"],
+   "material": {"solids": {"ATG": 0.60, "CHR": 0.25, "FE": 0.15}, "bulk_density": 330, "bond": "loose"}},
+ "operator": "substitute_precursor",
+ "hypothesis": "1 um hematite is a strong Mie scatterer in the 2-5 um band, so it may give more Rosseland extinction per kg than 2 um chromite and cut radiation below 0.008.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.068, "k816_low": 0.054, "k816_high": 0.083, "cost_per_L": 0.89, "expected_failure_mode": "FE (k=0 optics) scatters less than chromite absorbs; radiation rises", "confidence": "low"},
+ "retrieved_lessons": ["L014"]}

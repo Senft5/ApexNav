@@ -1,0 +1,43 @@
+{
+ "candidate": {
+  "name": "Gel-grade attapulgite 80 / fumed silica 10 / chromite 10, pressed 450 kg/m3",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "dry-pressed powder",
+  "processing": [
+   "dry blend",
+   "press"
+  ],
+  "unknowns": [
+   "as above"
+  ],
+  "parents": [
+   "CLAY-004-e35c52",
+   "CLAY-008-54f7c2"
+  ],
+  "material": {
+   "solids": {
+    "ATG": 0.8,
+    "FS": 0.1,
+    "CHR": 0.1
+   },
+   "bulk_density": 450,
+   "bond": "pressed"
+  }
+ },
+ "operator": "merge_mechanisms",
+ "hypothesis": "L014 + L019: 10 % fumed silica in a void-free clay compact. Expect ~0.064 [0.046-0.088] at ~$1.9/L.",
+ "forecast": {
+  "k816_mid": 0.064,
+  "k816_low": 0.046,
+  "k816_high": 0.088,
+  "cost_per_L": 1.9,
+  "expected_failure_mode": "cost",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L014",
+  "L019"
+ ]
+}

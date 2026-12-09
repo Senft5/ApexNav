@@ -1,0 +1,46 @@
+{
+ "candidate": {
+  "name": "Attapulgite 60 / fumed silica 10 / chromite 30, loose at fill density 300",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "loose dry fill, tapped",
+  "processing": [
+   "mill clay",
+   "blend fumed silica and opacifier into the clay (high shear or long tumble)",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "mixing intimacy of fumed silica with clay in a loose blend",
+   "settling and shrinkage of a loose fill",
+   "2 um chromite assumed"
+  ],
+  "parents": [
+   "CLAY-014-e42050"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.6,
+    "FS": 0.1,
+    "CHR": 0.3
+   },
+   "bulk_density": 300,
+   "bond": "loose"
+  }
+ },
+ "operator": "change_processing",
+ "hypothesis": "The closed-loop benchmark agent found that a loose blend near fill density scores better than my pressed bodies (its best: AT50/FS10/CHR40 at 288 kg/m3, conservative 0.076, $0.99/L - known to me). Inside the validated opacifier range (30 %) I expect 0.062 [0.047-0.078] at ~$0.98/L.",
+ "forecast": {
+  "k816_mid": 0.062,
+  "k816_low": 0.047,
+  "k816_high": 0.078,
+  "cost_per_L": 0.98,
+  "expected_failure_mode": "loose fill settles; mixing intimacy",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (taking a lesson from benchmark arm llm_loop_2)",
+ "retrieved_lessons": [
+  "L039",
+  "L014",
+  "L044"
+ ]
+}

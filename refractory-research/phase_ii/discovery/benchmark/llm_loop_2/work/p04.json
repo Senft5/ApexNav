@@ -1,0 +1,8 @@
+{"candidate": {"name": "gel attapulgite + chromite pressed", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": [],
+   "material": {"solids": {"ATG": 0.8, "CHR": 0.2}, "bulk_density": 480, "bond": "pressed"}},
+ "operator": "restart_family",
+ "hypothesis": "ATG fibres (BET 60 m2/g, ~40 nm) form much finer pores than DE/SF, cutting gas conduction via Knudsen effect; 480 kg/m3 keeps cost ~0.96.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.085, "k816_low": 0.065, "k816_high": 0.105, "cost_per_L": 0.96, "expected_failure_mode": "solid conduction through clay at 480 kg/m3 and agglomerate voids at 1.6x loose", "confidence": "low"},
+ "retrieved_lessons": ["L001", "L002", "L004"]}

@@ -1,0 +1,3 @@
+{"outcome": "confirmed", "cause": "k816_high 0.0763 vs forecast 0.0765: radiation fell 0.0113->0.0098 and D1 362->345 nm, while conduction rose 0.0489->0.0508 from lower porosity (0.904). Net flat.",
+ "lessons": [{"text": "On the 1 $/L budget line (AT/FS/CHR40), 250 kg/m3 FS12 (0.0765) and 280 kg/m3 FS10 (0.0763) are equal: the density-vs-FS trade-off is a flat ridge around 250-300 kg/m3.", "scope": "BENCH", "confidence": "medium", "supersedes": []}],
+ "next": "Probe 320 kg/m3 with FS8 to locate the far side of the ridge."}

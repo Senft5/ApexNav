@@ -1,0 +1,45 @@
+{
+ "candidate": {
+  "name": "Opacified loose DE, single layer 100 mm",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "chromite optics",
+   "DE sintering near 871 C limit"
+  ],
+  "parents": [
+   "DE-002-4f9c74"
+  ],
+  "layers": [
+   {
+    "name": "DE+chromite",
+    "thickness_mm": 100,
+    "material": {
+     "solids": {
+      "DE": 0.9,
+      "CHR": 0.1
+     },
+     "bulk_density": 170,
+     "bond": "loose"
+    }
+   }
+  ]
+ },
+ "operator": "change_architecture",
+ "hypothesis": "DE+chromite is ~0.07 averaged from 816 C down to the shell (k falls steeply with T). Expect ~520 W/m2 at 100 mm for ~$31/m2: thinner and cheaper than perlite.",
+ "forecast": {
+  "q_W_m2": 520,
+  "usd_per_m2": 31,
+  "expected_failure_mode": "DE at 816 C is 55 C below its 871 C limit",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L010"
+ ]
+}

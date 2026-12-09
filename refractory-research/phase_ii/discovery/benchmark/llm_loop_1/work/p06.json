@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT65 CHR35 loose 480", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-003-f123a5"],
+   "material": {"solids": {"AT": 0.65, "CHR": 0.35}, "bulk_density": 480, "bond": "loose"}},
+ "operator": "adjust_blend",
+ "hypothesis": "Chromite is dense, so 35 wt% adds little solid volume while nearly doubling extinction; radiation should fall from 0.011 to ~0.006 at similar porosity.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.073, "k816_low": 0.057, "k816_high": 0.089, "cost_per_L": 0.53, "expected_failure_mode": "chromite lowers mix BET and raises D1, gas conduction up", "confidence": "low"},
+ "retrieved_lessons": ["L004", "L005", "L006"]}

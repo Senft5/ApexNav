@@ -1,0 +1,20 @@
+branch,material,property,value,unit,temperature_C,bulk_density_kg_m3,conditions,basis,source_id
+F,K23 insulating firebrick,thermal conductivity,0.20,W/(m.K),815,513,ASTM C182 mean temp; 0.13 at 260 C and 0.17 at 540 C,snippet,F01
+F,K23 insulating firebrick,thermal conductivity,0.20,W/(m.K),815,,older datasheet; 0.16 at 538 C,snippet,F02
+F,CT-23 Chinese IFB,thermal conductivity,0.22,W/(m.K),800,~500,vendor table,snippet,F03
+F,alumina foam,thermal conductivity,0.12,W/(m.K),20,100,room temperature; rises with T above 510 C (783 K) due to radiation,snippet,F05
+F,alumina ceramic foams 80 um pores,regime,conduction-dominated; radiation small,,to 1200,porosity 75-92%,cells 80 um vs 190-400 um for others,snippet,F04
+F,sodium silicate microwave foam 100 wt%,thermal conductivity,0.065,W/(m.K),unstated (likely near room),~180,porosity ~91%; volume +500%,snippet,F06
+F,sodium silicate foam boric acid modified,thermal conductivity,<0.044,W/(m.K),unstated (likely room),<100,compressive strength >0.7 MPa; building insulation,snippet,F08
+F,sodium silicate water glass foam,hydrated Na silicate water release,600-620,C,600,,water release observed in glass foaming,snippet,F09
+F,sodium silicate foam unmodified,collapse,melts to bead in seconds at red-orange heat,,700-900,,hobbyist torch observation; MgCl2 exchanged foam survived minutes,snippet,F09
+F,H2O2 foamed fly ash geopolymer,thermal conductivity,0.1-0.2,W/(m.K),20,700-1400,room temperature; strength 3 MPa at 400 C then 11 MPa at 800 C,snippet,F10
+F,metakaolin geopolymer foam with coal fly ash,thermal conductivity,0.087-0.094,W/(m.K),20,259-350,room temperature,snippet,F11
+F,metakaolin biomass-ash geopolymer foam,thermal conductivity,0.073,W/(m.K),20,310,room temperature; dilatometry to 1000 C,snippet,F12
+F,K-metakaolin geopolymer foam with basalt fibre,shrinkage trend,increases with temperature,,400-1200,,density also rises,snippet,F13
+F,foam glass (CRT glass) Ar- or N2-sintered,cell gas,binary Ar-CO2 or N2-CO2,,20,<600,GC analysis; Ar-rich lower k at low density,snippet,F14
+F,basic aluminium sulfate,SO3 release range,360-950 (peak 880-950),C,360-950,,thermal analysis,snippet,F15
+F,aluminium sulfate from kaolin,optimum calcination for SO3,877,C,877,,earlier work 700-900 C,snippet,F16
+F,sodium silicate solution,price,15.36,USD per US gallon,,,chemistry store 1 gal; Etsy 40% 1 gal $19.99,snippet,F18
+F,sodium silicate solution bulk,price,0.86,USD per lb,,,Univar IBC 100-299 gal,snippet,F18
+F,metakaolin wholesale,price,160-180,USD per metric ton,,,Alibaba; not US retail,snippet,F19

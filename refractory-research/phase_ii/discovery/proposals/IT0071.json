@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "name": "Fumed silica 20 / kaolin 47 / zircon opacifier 30 / fibre 3, pressed 430",
+  "lineage": "FS",
+  "category": "bonded_body",
+  "form": "dry-pressed tile",
+  "processing": [
+   "dry blend with fibre opening",
+   "press"
+  ],
+  "unknowns": [
+   "kaolin surface area after dehydroxylation",
+   "zircon optics assumed"
+  ],
+  "parents": [
+   "FS-009-4eb725"
+  ],
+  "material": {
+   "solids": {
+    "FS": 0.2,
+    "KA": 0.47,
+    "ZR": 0.3,
+    "GF": 0.03
+   },
+   "bulk_density": 430,
+   "bond": "pressed"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "Attapulgite is out above 750 C (audit F1). Kaolin survives to 1000 C but has 24 m2/g against 60, so pores are about a third wider: expect 0.064 [0.043-0.092] at ~$3.5/L. If so, the cheap extender no longer buys a conservative pass and the strict-k lead falls back toward Phase I's T1.",
+ "forecast": {
+  "k816_mid": 0.064,
+  "k816_low": 0.043,
+  "k816_high": 0.092,
+  "cost_per_L": 3.46,
+  "expected_failure_mode": "extender too coarse",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (after the independent audit)",
+ "retrieved_lessons": [
+  "L045",
+  "L018"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "480 [380-573] W/m2 vs forecast 460 (+4 %); conservative 95 mm, $43/m2 against SYS-005's 102 mm, $34/m2. Thirty percent chromite buys 7 % of thickness for 26 % more money.",
+ "lessons": [
+  {
+   "text": "At wall level the 30 % chromite fills cut thickness only 6-7 % (95-102 mm vs 102-109 mm for 600 W/m2, conservative) and cost 18-26 % more per m2 than the 10 % versions: radiation matters only in the hottest third of the wall. Put the extra opacifier in the hot layer only, if at all.",
+   "scope": "SYS",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "none"
+}

@@ -1,0 +1,8 @@
+{"candidate": {"name": "PF + AT + FS + CHR pressed 300", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-019-683c29"],
+   "material": {"solids": {"PF": 0.3, "AT": 0.25, "FS": 0.08, "CHR": 0.37}, "bulk_density": 300, "bond": "pressed"}},
+ "operator": "add_precursor",
+ "hypothesis": "Fine perlite lowers mix loose density to ~204 so 300 kg/m3 is 1.47x compaction; AT/FS fines fill the perlite inter-grain space, cutting agglomerate voids at the same cost.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.062, "k816_low": 0.046, "k816_high": 0.079, "cost_per_L": 0.985, "expected_failure_mode": "perlite cells are micron-scale free-gas pores and grains add contact like DE did", "confidence": "low"},
+ "retrieved_lessons": ["L009", "L003", "L022"]}

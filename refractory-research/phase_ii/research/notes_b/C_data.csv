@@ -1,0 +1,4 @@
+branch,material,property,value,unit,temperature_C,bulk_density_kg_m3,conditions,basis,source_id
+C,rapid-setting cement neat 88 lb bag,price,45.00,USD per 88 lb,,,one distributor page; other pages of the same seller disagree,snippet,C01
+C,calcium sulfoaluminate cement paste,residual compressive strength,8,MPa,800,,normal water ratio paste (dense); after heating,snippet,C02
+C,calcium sulfoaluminate cement paste,density after heating / initial,65.5,%,800,,second paper in the same search,snippet,C02

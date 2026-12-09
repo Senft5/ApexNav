@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT + 8% FS + 39% CHR loose 330", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pour"], "unknowns": [], "parents": ["BENCH-014-61cb6d"],
+   "material": {"solids": {"AT": 0.53, "FS": 0.08, "CHR": 0.39}, "bulk_density": 330, "bond": "loose"}},
+ "operator": "substitute_precursor",
+ "hypothesis": "Cheap AT (same BET as ATG) frees budget for 8% FS, giving more nano-pores; loose density 320 keeps it near loose fill at cost ~0.98.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.064, "k816_low": 0.048, "k816_high": 0.08, "cost_per_L": 0.98, "expected_failure_mode": "AT coarser 3 um grains with grain porosity give larger pores than ATG", "confidence": "low"},
+ "retrieved_lessons": ["L017", "L007", "L006"]}

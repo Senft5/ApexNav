@@ -1,0 +1,42 @@
+{
+ "candidate": {
+  "name": "Attapulgite 90 / chromite 10 at 450 kg/m3 in ARGON (purged steel jacket)",
+  "lineage": "NONAIR",
+  "category": "non_air",
+  "form": "dry powder in a purged enclosure",
+  "processing": [
+   "fill a sealed double wall",
+   "purge with welding argon; maintain a slow purge"
+  ],
+  "unknowns": [
+   "leak rate; argon consumption",
+   "safety of an inert-gas purge indoors"
+  ],
+  "parents": [
+   "CLAY-004-e35c52"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.9,
+    "CHR": 0.1
+   },
+   "bulk_density": 450,
+   "bond": "pressed",
+   "gas": "argon"
+  }
+ },
+ "operator": "change_atmosphere",
+ "hypothesis": "Argon is 0.046 against air's 0.071 at 816 C. The coupled conduction term should scale by roughly 0.7: expect ~0.065. Non-air control, reported separately.",
+ "forecast": {
+  "k816_mid": 0.065,
+  "k816_low": 0.05,
+  "k816_high": 0.085,
+  "cost_per_L": 0.37,
+  "expected_failure_mode": "needs a gas-tight jacket and a purge",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L020"
+ ]
+}

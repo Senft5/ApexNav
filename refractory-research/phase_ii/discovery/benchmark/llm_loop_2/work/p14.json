@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG + 5% FS + 39% CHR loose 300", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pour"], "unknowns": [], "parents": ["BENCH-013-51b973"],
+   "material": {"solids": {"ATG": 0.56, "FS": 0.05, "CHR": 0.39}, "bulk_density": 300, "bond": "loose"}},
+ "operator": "add_precursor",
+ "hypothesis": "5% fumed silica adds nano-scale (Knudsen) pores in the agglomerate voids and lowers the loose density; at 300 kg/m3 cost ~0.96.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.066, "k816_low": 0.05, "k816_high": 0.081, "cost_per_L": 0.96, "expected_failure_mode": "5% FS too little to change pore structure; lower density raises rad", "confidence": "low"},
+ "retrieved_lessons": ["L016", "L010", "L015"]}

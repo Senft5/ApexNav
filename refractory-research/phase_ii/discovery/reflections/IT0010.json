@@ -1,0 +1,15 @@
+{
+ "outcome": "partly",
+ "cause": "Re-evaluated under model 1.6: k unchanged (0.109 [0.087-0.131]) but the price is $0.44/L at retail chromite prices, the grain size as sold is unknown and the fired body needs a chromium(VI) leach test.",
+ "lessons": [
+  {
+   "text": "Chromite is not a cheap hobby opacifier: US pottery suppliers sell it as 'iron chromate' at $9.5-28/kg with no particle size (sources P2-03, P2-04); the $0.4/kg figure was a bulk foundry-sand price for 200+ um grain. With lime-, alkali-, carbonate- or Mg-bearing partners it is vetoed for chromate formation (Mao 2015). Chromite results stay in the ledger as what-ifs only.",
+   "scope": "RAD",
+   "confidence": "high",
+   "supersedes": [
+    "L042"
+   ]
+  }
+ ],
+ "next": "none"
+}

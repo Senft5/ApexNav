@@ -1,0 +1,43 @@
+{
+ "candidate": {
+  "name": "Loose attapulgite + 30 % red iron oxide at fill density",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "mill clay",
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "hematite particle size (assumed 1 um)",
+   "pigment price"
+  ],
+  "parents": [
+   "CLAY-012-acabf1"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.7,
+    "FE": 0.3
+   },
+   "bulk_density": 480,
+   "bond": "loose"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "Chromium-free version of CLAY-012. Hematite is a slightly weaker absorber per kg in the model, so expect 0.078 [0.061-0.095]; pigment-grade price makes it ~$1.0/L.",
+ "forecast": {
+  "k816_mid": 0.078,
+  "k816_low": 0.061,
+  "k816_high": 0.095,
+  "cost_per_L": 1.0,
+  "expected_failure_mode": "cost",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L039",
+  "L017"
+ ]
+}

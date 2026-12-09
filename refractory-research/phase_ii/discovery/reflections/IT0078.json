@@ -1,0 +1,6 @@
+{
+ "outcome": "partly",
+ "cause": "740 W [669-811] against 640 forecast (+16 %): I used a mean perlite conductivity of 0.11; the vendor curve is nearer 0.135 at these mean temperatures. Wall 497, lid 114, floor 129 W.",
+ "lessons": [],
+ "next": "K2"
+}

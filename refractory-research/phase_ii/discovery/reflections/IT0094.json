@@ -1,0 +1,13 @@
+{
+ "outcome": "inconclusive",
+ "cause": "0.074 [0.055-0.103] at $1.10/L as forecast (output seen beforehand). The number is conditional: lamella thickness, gap and alignment are assumed, and branch P found no measurement of any binder-free aligned vermiculite. Model check: random flakes at 824 kg/m3 give 0.247 at 800 C against 0.29 on an opened board data sheet (750 kg/m3), but the model falls with temperature where the board rises.",
+ "lessons": [
+  {
+   "text": "Orientation is the hidden variable in lamellar minerals. With the same lamellae the model gives 0.162 for poured vermiculite (random), 0.074 [0.055-0.103] for flakes laid flat across the heat flow at 420 kg/m3 with no opacifier, and 0.111 if the lamella packets are 2 um instead of 0.5 um and tilted 20 degrees. Commercial pressed boards (0.29 at 800 C) are close to the random case. No measurement of a binder-free aligned vermiculite mat exists, so this is the first thing to measure, not a result.",
+   "scope": "LAM",
+   "confidence": "low",
+   "supersedes": []
+  }
+ ],
+ "next": "kiln-level test; lower density"
+}

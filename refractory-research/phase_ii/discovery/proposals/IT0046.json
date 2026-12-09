@@ -1,0 +1,32 @@
+{
+ "candidate": {
+  "name": "Loose perlite 50 mm (user's 2-inch gap, vendor table)",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "pour"
+  ],
+  "unknowns": [],
+  "parents": [
+   "SYS-001-c3ec81"
+  ],
+  "layers": [
+   {
+    "name": "perlite",
+    "thickness_mm": 50,
+    "component": "PERLITE_LOOSE_128"
+   }
+  ]
+ },
+ "operator": "change_density",
+ "hypothesis": "171 mm gives 601 W/m2, so 50 mm should give ~2050 W/m2, $9.5/m2.",
+ "forecast": {
+  "q_W_m2": 2050,
+  "usd_per_m2": 9.5,
+  "expected_failure_mode": "flux",
+  "confidence": "high"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": []
+}

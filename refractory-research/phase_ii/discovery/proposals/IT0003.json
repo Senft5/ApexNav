@@ -1,0 +1,41 @@
+{
+ "candidate": {
+  "name": "Phase I lead T1: 40 SF/30 FS/25 zircon/3 fibre/2 lime, 400 kg/m3",
+  "lineage": "REF",
+  "category": "bonded_body",
+  "form": "dry-pressed tile, humid-cured",
+  "processing": [
+   "dry blend",
+   "press to 400 kg/m3",
+   "humid cure 24 h"
+  ],
+  "unknowns": [
+   "neck growth of the fume fraction above 650 C",
+   "opacifier dispersion"
+  ],
+  "parents": [],
+  "material": {
+   "solids": {
+    "SF": 0.4,
+    "FS": 0.3,
+    "ZR": 0.25,
+    "GF": 0.03,
+    "HL": 0.02
+   },
+   "bulk_density": 400,
+   "bond": "pressed"
+  }
+ },
+ "operator": "seed",
+ "hypothesis": "Phase I central value was 0.0575 (conservative 0.0706). With the Phase II evaluator (stronger gas-solid coupling, wider opacifier band, fume fired-penalty in the high case) I expect a higher centre, ~0.065, and a high case near 0.09: T1 no longer passes 0.08 conservatively.",
+ "forecast": {
+  "k816_mid": 0.065,
+  "k816_low": 0.048,
+  "k816_high": 0.092,
+  "cost_per_L": 4.2,
+  "expected_failure_mode": "fired fume necks; under-performing opacifier",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": []
+}

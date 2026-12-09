@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG60 CHR40 loose 330", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-005-738305", "BENCH-010-91e1bf"],
+   "material": {"solids": {"ATG": 0.60, "CHR": 0.40}, "bulk_density": 330, "bond": "loose"}},
+ "operator": "substitute_precursor",
+ "hypothesis": "Gel-grade attapulgite allows 330 kg/m3 where conduction is ~0.060, and 40% chromite (e ~110) holds radiation near 0.009.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.069, "k816_low": 0.055, "k816_high": 0.085, "cost_per_L": 0.71, "expected_failure_mode": "radiation rises more than expected at low density", "confidence": "medium"},
+ "retrieved_lessons": ["L006", "L010", "L013"]}

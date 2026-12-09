@@ -1,0 +1,74 @@
+{
+ "candidate": {
+  "name": "Stone-wool board compressed to 200 kg/m3 (hot-face use)",
+  "lineage": "FELT",
+  "category": "architecture",
+  "form": "compressed mineral wool",
+  "processing": [
+   "stack",
+   "clamp"
+  ],
+  "unknowns": [
+   "basalt wool crystallises and shrinks from about 800 C"
+  ],
+  "parents": [
+   "FELT-001-f368c9"
+  ],
+  "arch": {
+   "type": "fibre_felt",
+   "fibre": {
+    "d_um": 5.0,
+    "solid": "basalt_glass",
+    "shot_frac": 0.3,
+    "opaque": false
+   },
+   "bulk_density": 200,
+   "orientation": "planar",
+   "t_limit_C": 750,
+   "t_limit_basis": "K11: crystallisation of basalt wool from about 800 C; vendor rating 700-850 C",
+   "ingredients": [
+    {
+     "name": "stone wool board",
+     "kg_per_kg_body": 1.0,
+     "usd_kg": [
+      1.5,
+      2.3,
+      4.0
+     ],
+     "basis": "K15 stale forum price, 128 kg/m3 board"
+    }
+   ],
+   "evidence": {
+    "structure": "sourced: vendor F01",
+    "stability": "sourced: K11 snippet",
+    "price": "assumed: stale snippet"
+   }
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [],
+   "steps": 2,
+   "active_hours": 0.5,
+   "elapsed_hours": 0.5,
+   "skill": 0,
+   "hazard": 1,
+   "min_purchase_usd": 115,
+   "process_kWh_per_L": 0.0,
+   "install": 1,
+   "maintenance": 0,
+   "durability": 3
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "Cheapest felt, but its limit is below 816 C, so it can only be a cooler layer; about 0.13 at 816 C if it survived.",
+ "forecast": {
+  "k816_mid": 0.13,
+  "k816_low": 0.1,
+  "k816_high": 0.17,
+  "cost_per_L": 0.46,
+  "expected_failure_mode": "service limit 750 C",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

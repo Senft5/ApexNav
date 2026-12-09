@@ -1,0 +1,56 @@
+P1 300 [0.0203, 0.0247, 0.0318, 0.044, 0.0529, 0.0661] env 0.0549 0.0826 cons 0.0826 s/g/r 0.0086 0.0151 0.0424 e 30.7 $ 5.94 model pass at central estimate only | after 700C: no data
+P1z 320 [0.0227, 0.0285, 0.0351, 0.0425, 0.0465, 0.0516] env 0.0444 0.0613 cons 0.0613 s/g/r 0.0097 0.0167 0.0253 e 48.4 $ 5.54 model pass at central and conservative estimates | after 700C: no data
+P1f 320 [0.0229, 0.03, 0.0378, 0.0453, 0.0491, 0.0536] env 0.0464 0.0627 cons 0.0627 s/g/r 0.0097 0.0157 0.0282 e 43.3 $ 5.42 model pass at central and conservative estimates | after 700C: no data
+T1 400 [0.0261, 0.0322, 0.0394, 0.0474, 0.0518, 0.0575] env 0.0523 0.0654 cons 0.0706 s/g/r 0.0144 0.0201 0.0229 e 42.6 $ 4.14 model pass at central and conservative estimates | after 700C: no data
+T2 450 [0.0288, 0.0355, 0.0428, 0.0501, 0.0539, 0.0583] env 0.055 0.0647 cons 0.0716 s/g/r 0.0178 0.0224 0.018 e 48.2 $ 3.16 model pass at central and conservative estimates | after 700C: no data
+T3 450 [0.0282, 0.0338, 0.0406, 0.05, 0.0561, 0.0646] env 0.0595 0.0739 cons 0.0793 s/g/r 0.0178 0.0221 0.0246 e 35.3 $ 3.83 model pass at central and conservative estimates | after 700C: no data
+S1 550 [0.0346, 0.0424, 0.0511, 0.0602, 0.065, 0.0709] env 0.0673 0.0813 cons 0.0986 s/g/r 0.0256 0.0267 0.0186 e 38.2 $ 2.81 model central pass; patent-anchored estimates miss | after 700C: 0.112-0.133
+S2 600 [0.0382, 0.0469, 0.0561, 0.0647, 0.0689, 0.0737] env 0.0713 0.0861 cons 0.1025 s/g/r 0.0299 0.0307 0.013 e 50.1 $ 2.09 model central pass; patent-anchored estimates miss | after 700C: 0.117-0.138
+S3 380 [0.0299, 0.0403, 0.0519, 0.0632, 0.0688, 0.0753] env 0.0715 0.0958 cons 0.1047 s/g/r 0.013 0.0418 0.0206 e 50.0 $ 1.31 model central pass; patent-anchored estimates miss | after 700C: 0.120-0.141
+R1 600 [0.0571, 0.0659, 0.0758, 0.0863, 0.0919, 0.0986] env 0.0953 0.1141 cons 0.1877 s/g/r 0.0608 0.0207 0.0172 e 37.8 $ 3.66 model miss | after 700C: no data
+G1 400 [0.0418, 0.0515, 0.063, 0.0758, 0.083, 0.0919] env 0.068 0.1243 cons 0.1243 s/g/r 0.0144 0.0201 0.0229 e 42.6 $ 4.14 model miss | after 700C: no data
+X1 300 [0.046, 0.0614, 0.0776, 0.0964, 0.108, 0.1238] env 0.0884 0.184 cons 0.184 s/g/r 0.0086 0.0728 0.0424 e 30.7 $ 2.12 model miss | after 700C: no data
+fumed silica board (d = 12 n 322.0 eta 5.4e+13 h to 2%: {600: '1.8e+07', 700: '1.89e+05', 750: '2.7e+04', 816: '2.73e+03', 850: '930'} T2(24h) 983 T2(1000h) 848
+fumed silica board (d = 12 n 400.0 eta 5.4e+13 h to 2%: {600: '5.27e+08', 700: '1.83e+06', 750: '1.64e+05', 816: '9.47e+03', 850: '2.49e+03'} T2(24h) 986 T2(1000h) 874
+fumed silica board (d = 12 n 500.0 eta 5.4e+13 h to 2%: {600: '4e+10', 700: '3.37e+07', 750: '1.65e+06', 816: '4.67e+04', 850: '8.79e+03'} T2(24h) 989 T2(1000h) 898
+fumed silica board (d = 12 n 600.0 eta 5.4e+13 h to 2%: {600: '3.03e+12', 700: '6.21e+08', 750: '1.66e+07', 816: '2.31e+05', 850: '3.1e+04'} T2(24h) 991 T2(1000h) 913
+silica fume compact (d = 150 322.0 eta 5.25e+10 h to 2%: {600: '2.19e+05', 700: '2.3e+03', 750: '329', 816: '33.2', 850: '11.3'} T2(24h) 826 T2(1000h) 721
+silica fume compact (d = 150 400.0 eta 5.25e+10 h to 2%: {600: '6.41e+06', 700: '2.23e+04', 750: '1.99e+03', 816: '115', 850: '30.2'} T2(24h) 856 T2(1000h) 765
+silica fume compact (d = 150 500.0 eta 5.25e+10 h to 2%: {600: '4.86e+08', 700: '4.1e+05', 750: '2e+04', 816: '568', 850: '107'} T2(24h) 882 T2(1000h) 805
+silica fume compact (d = 150 600.0 eta 5.25e+10 h to 2%: {600: '3.68e+10', 700: '7.54e+06', 750: '2.01e+05', 816: '2.8e+03', 850: '377'} T2(24h) 900 T2(1000h) 833
+/home/user/ApexNav/refractory-research/models/wall.py:34: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  return quad(layer.k_of_T, t_cold, t_hot, limit=200)[0] - target
+{'system': 'W0a control: 114 mm K-23 IFB', 'total_thickness_mm': 114, 'q_W_m2': 983.7, 'cold_face_C': 99.1, 'interface_temps_C': '816; 99', 'k_eff_system_W_mK': 0.1564, 'flux_vs_114mm_IFB': 1.0}
+{'system': 'W0b control: 76 mm RCF blanket 128', 'total_thickness_mm': 76, 'q_W_m2': 965.9, 'cold_face_C': 98.1, 'interface_temps_C': '816; 98', 'k_eff_system_W_mK': 0.1022, 'flux_vs_114mm_IFB': 0.98}
+{'system': 'W0c control: 64 mm K-23 IFB + 25 mm blanket', 'total_thickness_mm': 89, 'q_W_m2': 964.0, 'cold_face_C': 98.0, 'interface_temps_C': '816; 476; 98', 'k_eff_system_W_mK': 0.1195, 'flux_vs_114mm_IFB': 0.98}
+{'system': 'W1: 25 mm P1z fumed-silica/zircon tile', 'total_thickness_mm': 25, 'q_W_m2': 1072.5, 'cold_face_C': 104.0, 'interface_temps_C': '816; 104', 'k_eff_system_W_mK': 0.0377, 'flux_vs_114mm_IFB': 1.09}
+{'system': 'W2: 50 mm P1z fumed-silica/zircon tile', 'total_thickness_mm': 50, 'q_W_m2': 551.8, 'cold_face_C': 72.6, 'interface_temps_C': '816; 73', 'k_eff_system_W_mK': 0.0371, 'flux_vs_114mm_IFB': 0.56}
+{'system': 'W3: 50 mm T1 tri-modal tile', 'total_thickness_mm': 50, 'q_W_m2': 616.0, 'cold_face_C': 76.9, 'interface_temps_C': '816; 77', 'k_eff_system_W_mK': 0.0417, 'flux_vs_114mm_IFB': 0.63}
+{'system': 'W4: 50 mm S2 all-fume block (x1.39), no hot layer', 'total_thickness_mm': 50, 'q_W_m2': 1152.2, 'cold_face_C': 108.2, 'interface_temps_C': '816; 108', 'k_eff_system_W_mK': 0.0814, 'flux_vs_114mm_IFB': 1.17}
+{'system': 'W5: 38 mm blanket hot face + 50 mm S2 (x1.39)', 'total_thickness_mm': 88, 'q_W_m2': 814.5, 'cold_face_C': 89.3, 'interface_temps_C': '816; 631; 89', 'k_eff_system_W_mK': 0.0986, 'flux_vs_114mm_IFB': 0.83}
+{'system': 'W6: 19 mm P1z hot layer + 40 mm S2 (x1.39)', 'total_thickness_mm': 59, 'q_W_m2': 742.1, 'cold_face_C': 84.9, 'interface_temps_C': '816; 502; 85', 'k_eff_system_W_mK': 0.0599, 'flux_vs_114mm_IFB': 0.75}
+{'system': 'W7: 64 mm K-23 IFB hot face + 25 mm T1 backup', 'total_thickness_mm': 89, 'q_W_m2': 717.1, 'cold_face_C': 83.3, 'interface_temps_C': '816; 570; 83', 'k_eff_system_W_mK': 0.0871, 'flux_vs_114mm_IFB': 0.73}
+{'system': 'W8: 64 mm K-23 IFB hot face + 40 mm S2 (x1.39) backup', 'total_thickness_mm': 104, 'q_W_m2': 808.3, 'cold_face_C': 88.9, 'interface_temps_C': '816; 536; 89', 'k_eff_system_W_mK': 0.1156, 'flux_vs_114mm_IFB': 0.82}
+{'system': 'W9: 75 mm S3 tamped loose fill (x1.39) behind 38 mm blanket', 'total_thickness_mm': 113, 'q_W_m2': 580.5, 'cold_face_C': 74.5, 'interface_temps_C': '816; 691; 75', 'k_eff_system_W_mK': 0.0885, 'flux_vs_114mm_IFB': 0.59}
+{'system': 'W11: 19 mm P1z hot layer + 40 mm T1', 'total_thickness_mm': 59, 'q_W_m2': 506.8, 'cold_face_C': 69.5, 'interface_temps_C': '816; 612; 69', 'k_eff_system_W_mK': 0.0401, 'flux_vs_114mm_IFB': 0.52}
+{'system': 'W10: 150 mm loose perlite behind 13 mm blanket', 'total_thickness_mm': 163, 'q_W_m2': 613.1, 'cold_face_C': 76.7, 'interface_temps_C': '816; 774; 77', 'k_eff_system_W_mK': 0.1352, 'flux_vs_114mm_IFB': 0.62}
+P1 Dry-pressed fumed silica + SiC '1000' + fibre tile 0.0661 5.94 393.0 491.0
+P1z Dry-pressed fumed silica + zircon + fibre tile 0.0516 5.54 286.0 340.0
+P1f Dry-pressed fumed silica + red iron oxide + fibre tile 0.0536 5.42 291.0 340.0
+T1 Tri-modal 40 SF / 30 FS / 25 zircon / 3 fibre / 2 lime, v 0.0575 4.14 238.0 292.0
+T2 Tri-modal 55 SF / 18 FS / 22 red iron oxide / 3 fibre / 2 0.0583 3.16 184.0 226.0
+T3 Tri-modal 55 SF / 18 FS / 22 SiC '1000' / 3 fibre / 2 lim 0.0646 3.83 247.0 304.0
+S1 Fume-majority 70 SF / 5 FS / 20 zircon / 3 fibre / 2 lime 0.0709 2.81 199.0 277.0
+S2 All-fume 73 SF / 22 red iron oxide / 3 fibre / 2 lime (co 0.0737 2.09 154.0 214.0
+S3 Loose tamped fill 76 SF / 22 red iron oxide / 2 fibre in  0.0753 1.31 99.0 137.0
+R1 Damp-rammed 'cement-like' 60 SF / 10 FS / 20 zircon / 4 f 0.0986 3.66 361.0 687.0
+G1 Crushed T1 granules (0.3-3 mm) poured and tapped 0.0919 4.14 380.0 515.0
+X1 Precipitated silica (retail anti-caking grade) + SiC + fi 0.1238 2.12 262.0 390.0
+Commercial microporous board (Promat PROMALIGHT-1000R, vendo 0.034 not priced (no USD retail listing found)  
+Microporous granules (Promat FREEFLOW-1000R, vendor) 0.064 not priced (no USD retail listing found)  
+RCF blanket 128 kg/m3 (Morgan Cerablanket, vendor) 0.196 1.17 230 
+Insulating firebrick K-23 (Morgan, vendor) 0.2 2.95 590 
+Calcium silicate board (Promat PROMASIL-1000, vendor) 0.175 not priced (no USD retail listing found)  
+Loose expanded perlite 128 kg/m3 (Perlite Institute chart) 0.264 0.19 50 

@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT + 12% FS + 39% CHR loose 255", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pour"], "unknowns": [], "parents": ["BENCH-015-00ba1f"],
+   "material": {"solids": {"AT": 0.49, "FS": 0.12, "CHR": 0.39}, "bulk_density": 255, "bond": "loose"}},
+ "operator": "adjust_blend",
+ "hypothesis": "More FS further shrinks pores (D1 toward ~250 nm) and cuts conduction ~0.006; density must drop to 255 for cost so radiation rises ~0.002.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.059, "k816_low": 0.044, "k816_high": 0.074, "cost_per_L": 0.985, "expected_failure_mode": "radiation increase at low density cancels conduction gain", "confidence": "low"},
+ "retrieved_lessons": ["L018", "L017"]}

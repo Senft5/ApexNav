@@ -1,0 +1,47 @@
+{
+ "candidate": {
+  "name": "Fumed silica 10 / attapulgite 57 / chromite 30 / fibre 3, pressed 470",
+  "lineage": "FS",
+  "category": "bonded_body",
+  "form": "dry-pressed tile or rammed fill",
+  "processing": [
+   "mill clay",
+   "dry blend",
+   "press"
+  ],
+  "unknowns": [
+   "chromite optics (proxy)",
+   "chromate risk if the clay carries carbonates"
+  ],
+  "parents": [
+   "CLAY-012-acabf1",
+   "FS-004-c0730e"
+  ],
+  "material": {
+   "solids": {
+    "FS": 0.1,
+    "AT": 0.57,
+    "CHR": 0.3,
+    "GF": 0.03
+   },
+   "bulk_density": 470,
+   "bond": "pressed"
+  }
+ },
+ "operator": "merge_mechanisms",
+ "hypothesis": "Half the fumed silica. L014: each 1 % fumed silica is worth ~0.001. Expect 0.060 [0.044-0.078] at ~$1.6/L: a conservative pass, barely, for half the price of FS-003.",
+ "forecast": {
+  "k816_mid": 0.06,
+  "k816_low": 0.044,
+  "k816_high": 0.078,
+  "cost_per_L": 1.61,
+  "expected_failure_mode": "margin inside model error",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L039",
+  "L014",
+  "L027"
+ ]
+}

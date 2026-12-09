@@ -1,0 +1,27 @@
+source_id,material,composition,density_kg_m3,property,value,unit,temperature_C,temperature_basis,method,label,locator,note
+H01,volatilised silica body Ex4,98 volatilised silica (0.8-2 % C) / 2 E-glass,700,thermal conductivity,0.058,W/(m.K),200,mean (as labelled),not stated,patent,Table 1 Ex4 unfired,discs
+H01,volatilised silica body Ex4,98 volatilised silica / 2 E-glass,700,thermal conductivity,0.074,W/(m.K),400,mean (as labelled),not stated,patent,Table 1 Ex4 unfired,
+H01,volatilised silica body Ex4,98 volatilised silica / 2 E-glass,700,thermal conductivity,0.081,W/(m.K),200,mean (as labelled),not stated,patent,Table 1 Ex4 after 30 min 700 C,discs fired 30 min at 700 C
+H01,volatilised silica body Ex4,98 volatilised silica / 2 E-glass,700,thermal conductivity,0.105,W/(m.K),400,mean (as labelled),not stated,patent,Table 1 Ex4 after 30 min 700 C,
+H01,volatilised silica body Ex5,88 volatilised silica / 2 E-glass / 10 rutile,700,thermal conductivity,0.056,W/(m.K),200,mean (as labelled),not stated,patent,Table 1 Ex5 unfired,
+H01,volatilised silica body Ex5,88 volatilised silica / 2 E-glass / 10 rutile,700,thermal conductivity,0.064,W/(m.K),400,mean (as labelled),not stated,patent,Table 1 Ex5 unfired,
+H01,volatilised silica body Ex5,88 volatilised silica / 2 E-glass / 10 rutile,700,thermal conductivity,0.076,W/(m.K),200,mean (as labelled),not stated,patent,Table 1 Ex5 after 30 min 700 C,
+H01,volatilised silica body Ex5,88 volatilised silica / 2 E-glass / 10 rutile,700,thermal conductivity,0.089,W/(m.K),400,mean (as labelled),not stated,patent,Table 1 Ex5 after 30 min 700 C,
+H01,volatilised silica body Ex4,98 volatilised silica / 2 E-glass,700,flexural strength,480,kN/m2,25,after 10 min steps,not stated,patent,Table 1 Ex4 unfired and after 400 C,blocks
+H01,volatilised silica body Ex4,98 volatilised silica / 2 E-glass,700,flexural strength,1450,kN/m2,600,after 10 min at each step to 600 C,not stated,patent,Table 1 Ex4,blocks
+H01,volatilised silica body Ex4,98 volatilised silica / 2 E-glass,700,flexural strength,3200,kN/m2,800,after 10 min steps to 800 C,not stated,patent,Table 1 Ex4,blocks
+H01,volatilised silica body Ex14,98 volatilised silica / 2 glass,700,thermal conductivity,0.105,W/(m.K),unknown,not stated,not stated,patent,Ex14 (800 C 20 min),temperature of measurement not stated
+H01,volatilised silica body Ex16,93 vol. silica / 2 glass / 5 pyrogenic,500,thermal conductivity,0.061,W/(m.K),unknown,not stated,not stated,patent,Ex16 (800 C 20 min),temperature of measurement not stated
+H01,pyrogenic silica/rutile comparative Ex13,58.2 A200 / 38.8 rutile / 2 glass,350,thermal conductivity,0.028,W/(m.K),400,mean (as labelled),not stated,patent,Table 2 Ex13,model gives 0.034 (ratio 0.81)
+H02,E44 Example 5,21 % 14 nm silica / 63 % 150 nm silica / 16 % zircon 1 um,580,thermal conductivity,0.0851,W/(m.K),800,mean (GHP),guarded hot plate JIS A 1421-1,patent,Example 5,specimen held hours at ~800 C during test; source of 150 nm silica not stated
+H02,E44 Example 5,21 % 14 nm / 63 % 150 nm / 16 % zircon 1 um,580,thermal conductivity,0.0275,W/(m.K),30,mean,heat flow meter HFM 436 (JIS A 1412-2),patent,Example 5,
+H02,E44 Example 5,21 % 14 nm / 63 % 150 nm / 16 % zircon 1 um,580,pore volume fraction in pores >0.1 um (R0.1),59,%,25,n/a,not stated (porosimetry),patent,Example 5,V0.1 1.0 mL/g; V0.003 1.7 mL/g
+H03,E08 Example 12,45.4 g FeSi filter dust / 19.4 g pyrogenic silica+34 % ilmenite co-agglomerate / 7.2 g mineral fibre,380,thermal conductivity,0.039,W/(m.K),300,not stated,not stated,patent,Example 12,heated 2 h at 750 C before measurement
+H03,SiO2-filler N (ferrosilicon filter dust),SiO2 84-92 %; free C 1-6 %; Fe2O3 0.9-6 %; CaO 0.7-3.2 %; MgO 1.2-2.5 %,,BET specific surface,10-20,m2/g,25,n/a,BET,patent,description,
+H04,Nichias Example 1,90 silica fine particles / 10 glass fibre (+0-10 parts Ca(OH)2),,compressive strength uncured,0.25,MPa,25,n/a,compression,patent,Example 1 text,cured values only in figures
+H04,Nichias Example 2,75 silica fine particles / 5 glass fibre / 20 SiC (+0-10 parts Ca(OH)2),240-300,thermal conductivity cured vs uncured,no significant change,qualitative,200-600,not stated,cyclic heat method,patent,Example 2 text (FIG. 7),values only in FIG. 7
+derived (NIST WebBook via models/air.py),argon,Ar,,gas thermal conductivity,0.0461,W/(m.K),816,n/a,NIST isobar table 0.101325 MPa interpolated,derived,data/raw/nist_webbook_Ar_isobar_0p101325MPa.tsv,
+derived (NIST WebBook via models/air.py),dry air,N2/O2/Ar,,gas thermal conductivity,0.0708,W/(m.K),816,n/a,Wassiljewa/Mason-Saxena mix of NIST tables,derived,models/air.py,
+derived (A30 fit),PROMASIL-1000 calcium silicate,xonotlite board,245,effective Rosseland extinction,14-41,m2/kg,25-800,mean,two-form fit to 4 vendor points,derived,H_notes item 10,non-identifiable split
+derived (A36 fit),loose expanded perlite,perlite,128,effective Rosseland extinction,14-20,m2/kg,93-816,mean,two-form fit to digitised chart,derived,H_notes item 9/11,
+H06,xonotlite insulation,xonotlite,,specific spectral extinction (lower bound over measured spectrum),>7,m2/kg,25,n/a,FTIR transmission of thin sample,measured,abstract (snippet),full text not opened

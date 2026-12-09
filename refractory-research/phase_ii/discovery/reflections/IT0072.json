@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.046 [0.032-0.077] at $4.14/L. Ten more points of fumed silica move the centre by 0.005 and the conservative case by 0.001: radiation, not pore size, sets the conservative bound.",
+ "lessons": [
+  {
+   "text": "Above ~20 % fumed silica the conservative case stops improving (0.078 -> 0.077 for +$0.6/L): it is set by opacifier quality. More fumed silica is the wrong lever; a measured opacifier is the right one.",
+   "scope": "FS",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "none"
+}

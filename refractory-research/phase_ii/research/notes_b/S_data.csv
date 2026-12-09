@@ -1,0 +1,23 @@
+branch,material,property,value,unit,temperature_C,bulk_density_kg_m3,conditions,basis,source_id
+S,5Mg(OH)2.MgSO4.7H2O whiskers,whisker length,10-20,um,35,,MgSO4 20wt% + NH3 + 0.8wt% sodium citrate; 1 atm; powder not a body,measured,S01
+S,5Mg(OH)2.MgSO4.7H2O whiskers,whisker diameter,0.1-0.2,um,35,,same,measured,S01
+S,5-1-7 whiskers,cumulative mass loss to 450 C (water + Mg(OH)2 -> MgO),40.5,%,450,,TG in N2 10 C/min,measured,S01
+S,5-1-7 whiskers,cumulative mass loss at MgSO4 breakdown,54.6,%,981,,TG in N2; MgSO4 -> MgO + SO2 + O2 peak,measured,S01
+S,MgSO4 anhydrous,decomposition onset in N2 (equilibrium about 1080 C),1100,C,1100,,TG-DSC in N2 (not air),snippet,S06
+S,Foamed MOS cement with iron tailings,dry density range,600-900,kg/m3,20,600-900,foaming agent; pores 10-200 um,measured,S04
+S,Foamed MOS cement with iron tailings,compressive strength,5.27-7.69,MPa,20,600-900,40% iron tailings,measured,S04
+S,Light-burned MgO,active MgO content,66.93,%,,,MgO 86.41 wt%; hydration method,measured,S04
+S,MOS cement,compressive strength peak,133.8,MPa,400,,dense mix; sharp drop by 600 C,snippet,S07
+S,Hydromagnesite particles,bulk density,100-250,kg/m3,,100-250,patent claim,patent,S12
+S,Hydromagnesite mixed phase,thermal conductivity,25-45,mW/(m.K),20,100-250,patent claim; room temperature,patent,S12
+S,Hydromagnesite,decomposition range,220-550,C,,,loses H2O and CO2 to MgO,snippet,S14
+S,Nesquehonite,crystal size,100 x 5 (needles) or <2 (plates),um,,,low-temperature precipitation; reagents unconfirmed,snippet,S15
+S,Ettringite whiskers,size,20-30 x 2-5,um,,,patent,patent,S16
+S,Satin white,crystal size,1.5 x 0.15 (units unclear) or 1-20 plates,um,,,patents/papers,snippet,S17
+S,Ettringite,dehydration onset,40-150,C,,,to monosulfate/metaettringite,snippet,S18
+S,Gypsum board after 1000 C exposure,thermal conductivity,0.27,W/(m.K),20,,room temperature measurement of dense board,snippet,S20
+S,Anhydrite wallboard,linear shrinkage near 1000 C,>10,%,1000,,patent statement,patent,S20
+S,MAP cement,residual strength after 1000 C,4.8-9.2,MPa,1000,,porosity 30-43%,snippet,S21
+S,Epsom salt 50 lb ag grade,price,1.2,USD/kg,,,$27.60 per 50 lb bag at farm shop (range $20-70),vendor,S09
+S,MgO supplement powder 1 lb,price,33,USD/kg,,,$14.99 per 1 lb Target listing,vendor,S10
+S,MgO light lab grade 1 kg,price,94.7,USD/kg,,,Scientific Labs 1 kg,vendor,S10

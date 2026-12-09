@@ -1,0 +1,40 @@
+hot_layer,hot_mm,core,core_mm,total_mm,core_hot_side_C,usd_per_m2,fume_within_600C,acceptable
+none,0,loose perlite 128 (single material),171,171,816,33.0,n/a,True
+none,0,fibre blanket 128 (single material),124,124,816,145.0,n/a,True
+fibre blanket 128,64,S3 tamped fume fill (x1.39),55,119,574,147.0,True,True
+fibre blanket 128,76,S3 tamped fume fill (x1.39),46,122,512,149.0,True,True
+P1z fumed-silica/zircon tile,19,S3 tamped fume fill (x1.39),54,73,570,176.0,True,True
+P1z fumed-silica/zircon tile,25,S3 tamped fume fill (x1.39),42,67,479,193.0,True,True
+fibre blanket 128,76,T1 tri-modal tile,26,102,512,196.0,True,True
+fibre blanket 128,76,S2 all-fume block (x1.39),52,128,512,197.0,True,True
+fibre blanket 128,64,T1 tri-modal tile,31,95,574,201.0,True,True
+fibre blanket 128,64,S2 all-fume block (x1.39),61,125,574,202.0,True,True
+P1z fumed-silica/zircon tile,19,T1 tri-modal tile,30,49,570,230.0,True,True
+P1z fumed-silica/zircon tile,19,S2 all-fume block (x1.39),60,79,570,231.0,True,True
+P1z fumed-silica/zircon tile,38,S3 tamped fume fill (x1.39),15,53,249,231.0,True,True
+P1z fumed-silica/zircon tile,25,T1 tri-modal tile,23,48,479,236.0,True,True
+P1z fumed-silica/zircon tile,25,S2 all-fume block (x1.39),47,72,479,237.0,True,True
+P1z fumed-silica/zircon tile,38,S2 all-fume block (x1.39),18,56,249,248.0,True,True
+none,0,P1z fumed-silica/zircon tile (single material),46,46,816,254.0,n/a,True
+none,0,K-23 firebrick (single material),191,191,816,563.0,n/a,True
+none,0,S3 tamped fume fill (x1.39),93,93,816,122.0,False,False
+fibre blanket 128,13,S3 tamped fume fill (x1.39),86,99,775,128.0,False,False
+fibre blanket 128,19,S3 tamped fume fill (x1.39),83,102,755,131.0,False,False
+fibre blanket 128,25,S3 tamped fume fill (x1.39),79,104,734,133.0,False,False
+fibre blanket 128,38,S3 tamped fume fill (x1.39),72,110,686,138.0,False,False
+fibre blanket 128,50,S3 tamped fume fill (x1.39),64,114,638,143.0,False,False
+P1z fumed-silica/zircon tile,13,S3 tamped fume fill (x1.39),67,80,654,159.0,False,False
+fibre blanket 128,50,S2 all-fume block (x1.39),70,120,637,205.0,False,False
+fibre blanket 128,50,T1 tri-modal tile,36,86,638,206.0,False,False
+none,0,S2 all-fume block (x1.39),99,99,816,207.0,False,False
+fibre blanket 128,38,S2 all-fume block (x1.39),78,116,686,207.0,False,False
+fibre blanket 128,13,S2 all-fume block (x1.39),92,105,775,208.0,False,False
+fibre blanket 128,19,S2 all-fume block (x1.39),89,108,755,208.0,False,False
+fibre blanket 128,25,S2 all-fume block (x1.39),85,110,734,208.0,False,False
+fibre blanket 128,38,T1 tri-modal tile,40,78,686,208.0,False,False
+fibre blanket 128,25,T1 tri-modal tile,44,69,734,210.0,False,False
+fibre blanket 128,19,T1 tri-modal tile,46,65,755,211.0,False,False
+fibre blanket 128,13,T1 tri-modal tile,47,60,775,212.0,False,False
+none,0,T1 tri-modal tile,51,51,816,213.0,False,False
+P1z fumed-silica/zircon tile,13,S2 all-fume block (x1.39),73,86,654,224.0,False,False
+P1z fumed-silica/zircon tile,13,T1 tri-modal tile,37,50,654,225.0,False,False

@@ -1,0 +1,3 @@
+{"outcome": "confirmed", "cause": "k816_high 0.0759 vs forecast 0.0760: conduction 0.0501, radiation 0.0101, D1 340 nm at 0.992 $/L. The ridge maximum is ~275 kg/m3.",
+ "lessons": [{"text": "AT49.2/FS10.8/CHR40 loose 275: k816_high 0.0759, 0.992 $/L, the best counting body; it sits at the ridge maximum of the cost-capped AT/FS/CHR family.", "scope": "BENCH", "confidence": "high", "supersedes": []}],
+ "next": "Final check: does finer gel-grade attapulgite (d50 1 um) beat 0.8% extra FS at equal cost?"}

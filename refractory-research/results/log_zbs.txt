@@ -1,0 +1,33 @@
+glass beads 1 mm, 300 K: 0.1674
+d= 0.15 um psi=0.5 T=  300.0  k_ZBS(no rad, phi=0)=0.0124  phi=0.005: 0.0173
+d= 0.15 um psi=0.5 T= 1089.2  k_ZBS(no rad, phi=0)=0.0089  phi=0.005: 0.0159
+d= 0.15 um psi=0.6 T=  300.0  k_ZBS(no rad, phi=0)=0.0118  phi=0.005: 0.0161
+d= 0.15 um psi=0.6 T= 1089.2  k_ZBS(no rad, phi=0)=0.0088  phi=0.005: 0.0150
+d= 0.15 um psi=0.7 T=  300.0  k_ZBS(no rad, phi=0)=0.0113  phi=0.005: 0.0150
+d= 0.15 um psi=0.7 T= 1089.2  k_ZBS(no rad, phi=0)=0.0087  phi=0.005: 0.0142
+d= 0.15 um psi=0.8 T=  300.0  k_ZBS(no rad, phi=0)=0.0109  phi=0.005: 0.0139
+d= 0.15 um psi=0.8 T= 1089.2  k_ZBS(no rad, phi=0)=0.0088  phi=0.005: 0.0133
+d= 0.30 um psi=0.5 T=  300.0  k_ZBS(no rad, phi=0)=0.0214  phi=0.005: 0.0262
+d= 0.30 um psi=0.5 T= 1089.2  k_ZBS(no rad, phi=0)=0.0170  phi=0.005: 0.0239
+d= 0.30 um psi=0.6 T=  300.0  k_ZBS(no rad, phi=0)=0.0197  phi=0.005: 0.0240
+d= 0.30 um psi=0.6 T= 1089.2  k_ZBS(no rad, phi=0)=0.0165  phi=0.005: 0.0228
+d= 0.30 um psi=0.7 T=  300.0  k_ZBS(no rad, phi=0)=0.0182  phi=0.005: 0.0219
+d= 0.30 um psi=0.7 T= 1089.2  k_ZBS(no rad, phi=0)=0.0162  phi=0.005: 0.0216
+d= 0.30 um psi=0.8 T=  300.0  k_ZBS(no rad, phi=0)=0.0168  phi=0.005: 0.0198
+d= 0.30 um psi=0.8 T= 1089.2  k_ZBS(no rad, phi=0)=0.0161  phi=0.005: 0.0206
+d= 1.00 um psi=0.5 T=  300.0  k_ZBS(no rad, phi=0)=0.0462  phi=0.005: 0.0509
+d= 1.00 um psi=0.5 T= 1089.2  k_ZBS(no rad, phi=0)=0.0470  phi=0.005: 0.0538
+d= 1.00 um psi=0.6 T=  300.0  k_ZBS(no rad, phi=0)=0.0394  phi=0.005: 0.0436
+d= 1.00 um psi=0.6 T= 1089.2  k_ZBS(no rad, phi=0)=0.0439  phi=0.005: 0.0500
+d= 1.00 um psi=0.7 T=  300.0  k_ZBS(no rad, phi=0)=0.0334  phi=0.005: 0.0371
+d= 1.00 um psi=0.7 T= 1089.2  k_ZBS(no rad, phi=0)=0.0411  phi=0.005: 0.0465
+d= 1.00 um psi=0.8 T=  300.0  k_ZBS(no rad, phi=0)=0.0283  phi=0.005: 0.0313
+d= 1.00 um psi=0.8 T= 1089.2  k_ZBS(no rad, phi=0)=0.0388  phi=0.005: 0.0431
+d=10.00 um psi=0.5 T=  300.0  k_ZBS(no rad, phi=0)=0.1056  phi=0.005: 0.1100
+d=10.00 um psi=0.5 T= 1089.2  k_ZBS(no rad, phi=0)=0.1749  phi=0.005: 0.1811
+d=10.00 um psi=0.6 T=  300.0  k_ZBS(no rad, phi=0)=0.0798  phi=0.005: 0.0839
+d=10.00 um psi=0.6 T= 1089.2  k_ZBS(no rad, phi=0)=0.1431  phi=0.005: 0.1488
+d=10.00 um psi=0.7 T=  300.0  k_ZBS(no rad, phi=0)=0.0596  phi=0.005: 0.0632
+d=10.00 um psi=0.7 T= 1089.2  k_ZBS(no rad, phi=0)=0.1162  phi=0.005: 0.1212
+d=10.00 um psi=0.8 T=  300.0  k_ZBS(no rad, phi=0)=0.0439  phi=0.005: 0.0468
+d=10.00 um psi=0.8 T= 1089.2  k_ZBS(no rad, phi=0)=0.0938  phi=0.005: 0.0979

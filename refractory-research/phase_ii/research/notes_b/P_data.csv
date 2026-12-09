@@ -1,0 +1,23 @@
+branch,material,property,value,unit,temperature_C,bulk_density_kg_m3,conditions,basis,source_id
+P,vermiculite board (Vitcas),thermal conductivity,0.22,W/(m.K),400,750,datasheet table,vendor,P10
+P,vermiculite board (Vitcas),thermal conductivity,0.25,W/(m.K),600,750,datasheet table,vendor,P10
+P,vermiculite board (Vitcas),thermal conductivity,0.29,W/(m.K),800,750,datasheet table,vendor,P10
+P,vermiculite board (Vitcas),thermal conductivity,0.30,W/(m.K),1000,750,datasheet table,vendor,P10
+P,vermiculite board (Dinboard DC600),thermal conductivity,0.296,W/(m.K),800,650,density given as 600-700,snippet,P11
+P,vermiculite board (Pumica K),thermal conductivity,0.29,W/(m.K),800,750,,snippet,P11
+P,montmorillonite film,cross-plane thermal conductivity,0.26,W/(m.K),25,2400,vacuum-filtered 101 um film laser flash,measured,P06
+P,montmorillonite film,in-plane thermal conductivity,2.2,W/(m.K),25,2400,same film; text says ~2.5,measured,P06
+P,vermiculite-ceramic composite,k across press direction (in lamella plane),0.81,W/(m.K),,,35% vermiculite 30% SiO2 10% Al2O3 25% cellulose; temp unstated,snippet,P07
+P,vermiculite-ceramic composite,k parallel to press direction (through lamellae),0.52,W/(m.K),,,same,snippet,P07
+P,liquid-exfoliated vermiculite,thermal conductivity,<0.1,W/(m.K),,,direction and density unknown,snippet,P08
+P,uncompacted calcined kaolin,loose bulk density,160-240,kg/m3,25,,10-15 lb/ft3 from patent,patent,P16
+P,uncompacted air-floated kaolin,loose bulk density,320-480,kg/m3,25,,20-30 lb/ft3 from patent,patent,P16
+P,kaolin powder (Sigma-Aldrich),bulk density,470,kg/m3,25,,catalogue,snippet,P17
+P,talc BT2213 Fabi,price,1.18,USD/lb,,,50 lb bag Clay King; $1.32/lb small lots; mesh not stated,vendor,P21
+P,Glomax LL calcined kaolin,price,2.21,USD/lb,,,50 lb tier The Ceramic Shop; $3.94/lb at 1 lb,vendor,P22
+P,Glomax LL calcined kaolin,price,1.84,USD/lb,,,50 lb Archie Bray,snippet,P24b
+P,Glomax LL calcined kaolin,particle size,99.5% <325 mesh; 14-20% <2 um,,,,digitalfire,vendor,P23
+P,muscovite mica 325 mesh water ground (Spectrum),price,33,USD/kg,,,45 kg $1497.44 lab reagent,snippet,P24
+P,talc,decomposition onset,800,C,800,,to enstatite + amorphous silica; peak ~895 C,measured,P18
+P,kaolinite,dehydroxylation range,550-900,C,,,spinel ~980 C,snippet,P20
+P,ideal 1 um solid/1 um gap series stack,k at 816 C,0.06-0.07,W/(m.K),816,~1300,assumes solid 0.3 and gap 0.034; no contacts or radiation,estimate,

@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "name": "Attapulgite 75 / fumed silica 15 / chromite 10, pressed 420 kg/m3",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "dry-pressed powder",
+  "processing": [
+   "mill",
+   "blend",
+   "press"
+  ],
+  "unknowns": [
+   "whether fumed silica disperses between needles"
+  ],
+  "parents": [
+   "CLAY-002-87e48d"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.75,
+    "FS": 0.15,
+    "CHR": 0.1
+   },
+   "bulk_density": 420,
+   "bond": "pressed"
+  }
+ },
+ "operator": "add_precursor",
+ "hypothesis": "A small dose of 200 m2/g silica raises the mix surface from 54 to 75 m2/g and should cut the pore size by a third. Expect ~0.063 at ~$1.7/L: better k, but the fumed silica triples the cost.",
+ "forecast": {
+  "k816_mid": 0.063,
+  "k816_low": 0.045,
+  "k816_high": 0.088,
+  "cost_per_L": 1.7,
+  "expected_failure_mode": "cost; dispersion",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L002",
+  "L005",
+  "L006"
+ ]
+}

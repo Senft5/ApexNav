@@ -1,0 +1,38 @@
+{
+ "candidate": {
+  "name": "Loose natural diatomite 150 (measured anchor, NBS 1963)",
+  "lineage": "DE",
+  "category": "dry_body",
+  "form": "loose fill",
+  "processing": [
+   "pour dry; tap"
+  ],
+  "unknowns": [
+   "grade of DE"
+  ],
+  "parents": [],
+  "material": {
+   "solids": {
+    "DE": 1.0
+   },
+   "bulk_density": 150,
+   "bond": "loose",
+   "macro": {
+    "void_frac": 0.55,
+    "grain_d_um": 12
+   }
+  }
+ },
+ "operator": "seed",
+ "hypothesis": "Seed for the DE lineage. Measured 0.137 at 816 C mean; model calibrated on it, so the forecast is the measurement.",
+ "forecast": {
+  "k816_mid": 0.137,
+  "k816_low": 0.12,
+  "k816_high": 0.155,
+  "cost_per_L": 0.26,
+  "expected_failure_mode": "radiation ~half, gas in 5-10 um inter-frustule voids the rest",
+  "confidence": "high"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": []
+}

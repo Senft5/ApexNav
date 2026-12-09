@@ -1,0 +1,43 @@
+{
+ "candidate": {
+  "name": "Attapulgite + 30 % chromite at 5 um (2500-mesh class)",
+  "lineage": "RAD",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "chromite optics (proxy)"
+  ],
+  "parents": [
+   "CLAY-012-acabf1"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.7,
+    "CHR": 0.3
+   },
+   "bulk_density": 500,
+   "bond": "loose",
+   "optics_override": {
+    "CHR": "mie:Fe3O4:5.0"
+   }
+  }
+ },
+ "operator": "change_grade",
+ "hypothesis": "Finest grade listed for sale: extinction ~0.4 x the 2 um value, radiation ~0.015: expect 0.085 [0.067-0.104].",
+ "forecast": {
+  "k816_mid": 0.085,
+  "k816_low": 0.067,
+  "k816_high": 0.104,
+  "cost_per_L": 0.54,
+  "expected_failure_mode": "coarse opacifier",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L042"
+ ]
+}

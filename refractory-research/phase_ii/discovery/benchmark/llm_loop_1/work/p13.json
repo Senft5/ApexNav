@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG55 FS5 CHR40 loose 255", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-011-64462a"],
+   "material": {"solids": {"ATG": 0.55, "FS": 0.05, "CHR": 0.40}, "bulk_density": 255, "bond": "loose"}},
+ "operator": "add_precursor",
+ "hypothesis": "5% fumed silica cuts mix loose density to ~294 and raises BET 38->48, so a 255 kg/m3 body has porosity ~0.91 and smaller pores; radiation rises to ~0.010.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.067, "k816_low": 0.053, "k816_high": 0.082, "cost_per_L": 0.83, "expected_failure_mode": "radiation increase at low density cancels conduction gain", "confidence": "low"},
+ "retrieved_lessons": ["L014", "L015"]}

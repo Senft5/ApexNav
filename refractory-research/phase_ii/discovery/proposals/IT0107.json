@@ -1,0 +1,211 @@
+{
+ "candidate": {
+  "name": "Owner's kiln: aligned vermiculite sheets wrapped round the pot (55 mm), laid flat in floor (60 mm) and lid (50 mm)",
+  "lineage": "KILN",
+  "category": "kiln",
+  "form": "cylindrical kiln",
+  "processing": [
+   "make wet-laid vermiculite sheets",
+   "wrap layers round the pot",
+   "stack flat sheets for floor and lid"
+  ],
+  "unknowns": [
+   "pot wall neglected",
+   "lid construction assumed",
+   "aligned vermiculite sheet is unmeasured (L3)"
+  ],
+  "parents": [
+   "KILN-002-d496b9",
+   "LAM-004-c35392"
+  ],
+  "kiln": {
+   "r_chamber_mm": 130,
+   "height_mm": 280,
+   "t_hot_C": 816,
+   "power_W": 1300,
+   "wall": [
+    {
+     "name": "mat",
+     "thickness_mm": 55,
+     "arch": {
+      "type": "lamellar",
+      "sheet": {
+       "t_um": 0.5,
+       "through": "mica_through",
+       "inplane": "exfoliated_inplane",
+       "absorb": [
+        0.3,
+        0.2,
+        0.1
+       ]
+      },
+      "gap_um": 2.8,
+      "path": {
+       "L_um": [
+        1000,
+        500,
+        250
+       ],
+       "contact_nm": null
+      },
+      "misalign_deg": [
+       5,
+       12,
+       25
+      ],
+      "t_limit_C": 1050,
+      "t_limit_basis": "precursors.csv VM",
+      "ingredients": [
+       {
+        "name": "exfoliated vermiculite",
+        "kg_per_kg_body": 1.0,
+        "usd_kg": [
+         1.8,
+         2.6,
+         3.5
+        ],
+        "basis": "precursors.csv VM"
+       }
+      ],
+      "evidence": {
+       "structure": "assumed: lamella thickness, gap and alignment",
+       "stability": "sourced: vendor boards to 1000-1100 C",
+       "price": "sourced: precursors.csv"
+      }
+     }
+    }
+   ],
+   "lid": [
+    {
+     "name": "mat",
+     "thickness_mm": 50,
+     "arch": {
+      "type": "lamellar",
+      "sheet": {
+       "t_um": 0.5,
+       "through": "mica_through",
+       "inplane": "exfoliated_inplane",
+       "absorb": [
+        0.3,
+        0.2,
+        0.1
+       ]
+      },
+      "gap_um": 2.8,
+      "path": {
+       "L_um": [
+        1000,
+        500,
+        250
+       ],
+       "contact_nm": null
+      },
+      "misalign_deg": [
+       5,
+       12,
+       25
+      ],
+      "t_limit_C": 1050,
+      "t_limit_basis": "precursors.csv VM",
+      "ingredients": [
+       {
+        "name": "exfoliated vermiculite",
+        "kg_per_kg_body": 1.0,
+        "usd_kg": [
+         1.8,
+         2.6,
+         3.5
+        ],
+        "basis": "precursors.csv VM"
+       }
+      ],
+      "evidence": {
+       "structure": "assumed: lamella thickness, gap and alignment",
+       "stability": "sourced: vendor boards to 1000-1100 C",
+       "price": "sourced: precursors.csv"
+      }
+     }
+    }
+   ],
+   "floor": [
+    {
+     "name": "mat",
+     "thickness_mm": 60,
+     "arch": {
+      "type": "lamellar",
+      "sheet": {
+       "t_um": 0.5,
+       "through": "mica_through",
+       "inplane": "exfoliated_inplane",
+       "absorb": [
+        0.3,
+        0.2,
+        0.1
+       ]
+      },
+      "gap_um": 2.8,
+      "path": {
+       "L_um": [
+        1000,
+        500,
+        250
+       ],
+       "contact_nm": null
+      },
+      "misalign_deg": [
+       5,
+       12,
+       25
+      ],
+      "t_limit_C": 1050,
+      "t_limit_basis": "precursors.csv VM",
+      "ingredients": [
+       {
+        "name": "exfoliated vermiculite",
+        "kg_per_kg_body": 1.0,
+        "usd_kg": [
+         1.8,
+         2.6,
+         3.5
+        ],
+        "basis": "precursors.csv VM"
+       }
+      ],
+      "evidence": {
+       "structure": "assumed: lamella thickness, gap and alignment",
+       "stability": "sourced: vendor boards to 1000-1100 C",
+       "price": "sourced: precursors.csv"
+      }
+     }
+    }
+   ]
+  },
+  "build": {
+   "build_class": "passive_architecture",
+   "equipment": [
+    "blender",
+    "cloth filter"
+   ],
+   "steps": 8,
+   "active_hours": 6,
+   "elapsed_hours": 72,
+   "skill": 1,
+   "hazard": 1,
+   "min_purchase_usd": 60,
+   "process_kWh_per_L": 0.2,
+   "install": 2,
+   "maintenance": 0,
+   "durability": null
+  }
+ },
+ "operator": "merge_mechanisms",
+ "hypothesis": "Sheets wrapped round a pot lie with their lamellae across the radial heat flow, and flat in lid and floor: if L3 holds, a passive kiln matches the evacuated one (316 W) at a fraction of its complexity.",
+ "forecast": {
+  "Q_W": 313,
+  "usd_total": 26,
+  "expected_failure_mode": "everything rests on the unmeasured sheet",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

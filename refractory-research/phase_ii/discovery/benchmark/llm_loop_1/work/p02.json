@@ -1,0 +1,8 @@
+{"candidate": {"name": "DE50 SF30 CHR20 loose 300", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-001-a29ec3"],
+   "material": {"solids": {"DE": 0.50, "SF": 0.30, "CHR": 0.20}, "bulk_density": 300, "bond": "loose"}},
+ "operator": "add_precursor",
+ "hypothesis": "Silica fume (0.15 um) fills inter-grain voids between diatomite grains, cutting pore size toward the Knudsen regime and gas conduction.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.075, "k816_low": 0.06, "k816_high": 0.09, "cost_per_L": 0.62, "expected_failure_mode": "solid contact rises with density", "confidence": "low"},
+ "retrieved_lessons": ["L001", "L002"]}

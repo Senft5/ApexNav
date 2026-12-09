@@ -1,0 +1,16 @@
+{
+ "outcome": "refuted",
+ "cause": "610 [491-728] W/m2 against my forecast of 730: my hand estimate of the mean conductivity over the wall (0.092) was too high; the model, which reproduces the measured NBS curve for this material to 6-8 %, integrates to 0.083. Plain DE needs 122 mm for 600 W/m2 (conservative) at $33/m2; perlite needs 188 mm at $36/m2.",
+ "lessons": [
+  {
+   "text": "After the audit the best cheap whole wall is plain loose natural diatomite with no opacifier: 122 mm for 600 W/m2 (conservative) at $33/m2, against 188 mm and $36/m2 for loose perlite. It rests on a measured k(T) curve and needs no particle-size assumption. Its limits: hot face must stay under ~870 C and natural (uncalcined) DE is required.",
+   "scope": "SYS",
+   "confidence": "high",
+   "supersedes": [
+    "L029",
+    "L041"
+   ]
+  }
+ ],
+ "next": "50 mm case; zircon wall."
+}

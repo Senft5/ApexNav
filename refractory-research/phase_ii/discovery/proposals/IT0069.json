@@ -1,0 +1,42 @@
+{
+ "candidate": {
+  "name": "Loose DE + 30 % zircon opacifier (glaze grade, ~1.5 um)",
+  "lineage": "DE",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "zircon optical constants and grain size are assumed",
+   "segregation"
+  ],
+  "parents": [
+   "DE-005-62f00e"
+  ],
+  "material": {
+   "solids": {
+    "DE": 0.7,
+    "ZR": 0.3
+   },
+   "bulk_density": 205,
+   "bond": "loose"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "After the audit, chromite is neither cheap nor sized at US retail and pigment iron oxide is too fine. Zircon opacifier is the cheapest oxide sold for its particle size. It is a weaker, non-absorbing scatterer (~140 m2/kg against ~320 assumed for chromite), so I expect 0.113 [0.090-0.150] at ~$0.78/L: a modest gain on plain DE (0.134) for three times the price.",
+ "forecast": {
+  "k816_mid": 0.113,
+  "k816_low": 0.09,
+  "k816_high": 0.15,
+  "cost_per_L": 0.78,
+  "expected_failure_mode": "weak scatterer; cost",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (after the independent audit)",
+ "retrieved_lessons": [
+  "L044",
+  "L038"
+ ]
+}

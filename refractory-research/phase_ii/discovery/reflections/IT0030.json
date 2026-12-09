@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.056 [0.041-0.079] at $3.61/L: no better than FS-003 (0.057 [0.041-0.079], $3.09/L). More fumed silica has stopped paying: radiation (0.027) now equals conduction (0.029).",
+ "lessons": [
+  {
+   "text": "Above ~30 % fumed silica in an attapulgite body the conservative case stops improving (0.079): the remaining uncertainty is opacifier efficiency, not pore size.",
+   "scope": "FS",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "Stop raising fumed silica; the lead is FS-003/FS-004."
+}

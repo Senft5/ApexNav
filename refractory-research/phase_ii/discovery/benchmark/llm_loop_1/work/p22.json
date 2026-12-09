@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT48.4 FS11.6 CHR40 loose 260", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-021-ae53f3"],
+   "material": {"solids": {"AT": 0.484, "FS": 0.116, "CHR": 0.40}, "bulk_density": 260, "bond": "loose"}},
+ "operator": "change_density",
+ "hypothesis": "Slightly lighter on the cost cap: more FS (11.6%) offsets more radiation; expected within 0.0003 of the 270 point.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.0602, "k816_low": 0.0454, "k816_high": 0.0761, "cost_per_L": 0.984, "expected_failure_mode": "flat ridge, no gain", "confidence": "medium"},
+ "retrieved_lessons": ["L023", "L024"]}

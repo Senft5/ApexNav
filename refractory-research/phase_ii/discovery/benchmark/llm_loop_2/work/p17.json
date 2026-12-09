@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT + 10% FS + CHR/FE opacifier loose 262", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pour"], "unknowns": [], "parents": ["BENCH-016-c35d98"],
+   "material": {"solids": {"AT": 0.51, "FS": 0.1, "CHR": 0.29, "FE": 0.1}, "bulk_density": 262, "bond": "loose"}},
+ "operator": "substitute_precursor",
+ "hypothesis": "1 um hematite is a strong Mie scatterer; swapping 10% of CHR for FE may raise e_rosseland above 108 and cut radiation, which the high scenario weights heavily.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.06, "k816_low": 0.045, "k816_high": 0.075, "cost_per_L": 0.99, "expected_failure_mode": "FE (k=0 scattering only) gives lower extinction per kg than chromite, raising rad", "confidence": "low"},
+ "retrieved_lessons": ["L019", "L012"]}

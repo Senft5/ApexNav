@@ -1,0 +1,42 @@
+{
+ "candidate": {
+  "name": "Loose DE + 30 % chromite at its natural fill density",
+  "lineage": "DE",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "chromite hot optics (proxy)",
+   "segregation of dense chromite in a loose fill"
+  ],
+  "parents": [
+   "DE-002-4f9c74"
+  ],
+  "material": {
+   "solids": {
+    "DE": 0.7,
+    "CHR": 0.3
+   },
+   "bulk_density": 210,
+   "bond": "loose"
+  }
+ },
+ "operator": "adjust_blend",
+ "hypothesis": "The benchmark's random and Bayesian searches found better scores at 25-35 % opacifier than my 10-15 % rule (L012), which I derived in dense clay compacts where radiation was already small. In loose DE radiation is 0.034 of 0.109 at 10 % chromite, so tripling the loading should cut it to ~0.012 while adding little solid: expect 0.088 [0.070-0.106] at ~$0.38/L.",
+ "forecast": {
+  "k816_mid": 0.088,
+  "k816_low": 0.07,
+  "k816_high": 0.106,
+  "cost_per_L": 0.38,
+  "expected_failure_mode": "chromite segregation; optics proxy",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (prompted by benchmark random-search result)",
+ "retrieved_lessons": [
+  "L012",
+  "L010"
+ ]
+}

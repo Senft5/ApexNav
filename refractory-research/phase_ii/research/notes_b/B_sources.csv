@@ -1,0 +1,16 @@
+branch,id,title,author_or_assignee,year,doi_or_patent,url,access,what_it_was_used_for
+B,B01,Johns-Manville Sil-O-Cel insulating brick brochure (plaintiff exhibit K-1560),Johns-Manville,undated,,https://www.toxicdocs.org/d/XRMMyjnxdrJk3DJn2ZYmKgb2R,opened,Sil-O-Cel grades and k table (OCR garbled)
+B,B02,Morgan Thermal Ceramics K-23 IFB datasheet,Morgan Thermal Ceramics,,,https://cdn.shopify.com/s/files/1/1023/7667/files/Morgan_Thermal_Ceramics_K-23_IFB.pdf,snippet,modern IFB benchmark k
+B,B03,Thermal insulating shape and method of manufacture,,1957,US2793131A,https://patents.google.com/patent/US2793131,opened,density and shrinkage of lime-diatomite block
+B,B04,Study of neck formation and densification in porous hydroxyapatite ceramics using thermal conductivity,Open Ceramics,2023,,https://doaj.org/article/916b2fef44c74b55add4bf3483f0d966,snippet,HA porous k
+B,B05,Bone ash product pages (Marjon; Seattle Pottery Supply; Clay King; Laguna; Brackers),various retailers,2026,,https://www.marjonceramics.com/Bone-Ash-926-2925/,snippet,bone ash retail price
+B,B06,Sol-gel biomorphic alumina from wood (J. Porous Mater.),,2004,10.1023/B:JOPO.0000038012.58705.c9,https://link.springer.com/article/10.1023/B:JOPO.0000038012.58705.c9,snippet,oxide biomorphic route exists; no k
+B,B07,Diatomite insulation brick vendor listings,Alibaba/TradeIndia sellers,,,https://www.alibaba.com/product-introduction/Diatomite-Insulation-Brick-Silica-and-MgO_60709876221.html,snippet,vendor claims (not trusted)
+B,B08,Porcelainite lightweight refractory brick study,Iraqi journal,2025,,https://iasj.rdd.edu.iq/journals/uploads/2025/01/22/89fecdbde70b32b8fb4fdff709bd3595.pdf,snippet,porcellanite brick density class
+B,B09,WAM series insulating bricks,made-in-china vendor,,,https://m.made-in-china.com/product/Light-Weight-Mullite-Refractory-Bricks-with-Hole-774369102.html,snippet,k at 800 C for 520 kg/m3 brick
+B,B10,Cenosphere properties review,,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC10004621/,snippet,cenosphere density and k claim
+B,B11,Numerical Simulation of Thermal Conductivity and Thermal Stress in Lightweight Refractory Concrete with Cenospheres,,2022,,https://pmc.ncbi.nlm.nih.gov/articles/PMC9821514/,opened,cenosphere size and modelled k
+B,B12,Fly Ash Cenospheres for Refractories (vendor),Jinren via made-in-china,,,https://jinren.en.made-in-china.com/product/UrYpwvQjbAcs/China-Fly-Ash-Cenospheres-for-Refractories.html,snippet,vendor k range and bulk price
+B,B13,Pool DE retail listings,Walmart/Home Depot/Leslie's,2026,,https://www.walmart.com/ip/897456984,snippet,pool diatomite price
+B,B14,Experimental evaluation of thermal properties of autoclaved aerated concrete at high temperature,Bonacina et al.,2014,,https://repository.up.ac.za/handle/2263/42998,abstract,AAC Hot Disk to 1000 K; no values
+B,B15,Process for producing autoclaved aerated concrete,,,US12709576,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12709576,snippet,wollastonite DTA peak

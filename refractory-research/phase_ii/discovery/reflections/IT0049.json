@@ -1,0 +1,24 @@
+{
+ "outcome": "refuted",
+ "cause": "Re-evaluated under model 1.6 after the independent audit. Two of this candidate's premises are wrong. (1) Palygorskite loses its fine pores when fired: BET 77 m2/g at 500 C, 10 m2/g at 800 C (Su Chen 2024, source P2-02), so the 60 m2/g the model uses does not survive at 816 C. (2) Chromite costs $9.5-28/kg at US pottery retail, not $0.4/kg, and attapulgite carries Ca and Mg that can form chromate with it. The candidate is now vetoed and costs $1.66/L.",
+ "lessons": [
+  {
+   "text": "Attapulgite (palygorskite) is withdrawn for 816 C duty: its surface area collapses between 700 and 800 C (77 -> 10 m2/g). Use it only below ~750 C, i.e. in the cooler part of a graded wall, and never with chromite. Every CLAY-lineage result at 816 C is void.",
+   "scope": "CLAY",
+   "confidence": "high",
+   "supersedes": [
+    "L012",
+    "L020",
+    "L039",
+    "L048"
+   ]
+  },
+  {
+   "text": "Process lesson: the three cheapest leads each rested on a purchasing fact nobody had checked (retail price, particle size as sold, thermal stability of the retail mineral). Verify those three things from a data sheet or a paper before building a lineage on a precursor; the engine's forecasts were accurate about the model and silent about the premises.",
+   "scope": "global",
+   "confidence": "high",
+   "supersedes": []
+  }
+ ],
+ "next": "Kaolin-extended fumed-silica bodies; plain DE walls."
+}

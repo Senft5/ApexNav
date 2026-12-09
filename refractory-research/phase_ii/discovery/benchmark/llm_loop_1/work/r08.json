@@ -1,0 +1,4 @@
+{"outcome": "partly", "cause": "k816_high 0.092 (mid 0.0701) slightly better than ATG at 300 (0.0951), conduction 0.060->0.059, low fell most (0.0467). But cost 1.065 $/L > 1.00: cost uses raw (pre-LOI) mass, ATG 12% LOI makes it 2.27 $/kg fired. Does not count.",
+ "lessons": [{"text": "Cost is computed on raw mass: price_i * w_i/(1-LOI_i). ATG80/CHR20 = 2.22 $/kg fired, so ATG mixes cap at ~450 kg/m3 under 1 $/L.", "scope": "BENCH", "confidence": "high", "supersedes": []},
+              {"text": "Collapsing agglomerate voids 40%->17% (ATG80/CHR20, 300->480 kg/m3) only cut conduction 0.060->0.059 and raised the band (high/mid 1.31); compaction is a weak lever, gains ~0.003.", "scope": "BENCH", "confidence": "medium", "supersedes": []}],
+ "next": "Try diatomite grains with attapulgite fines (BET 60) to fill inter-grain voids with high-surface material at low density."}

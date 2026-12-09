@@ -1,0 +1,46 @@
+{
+ "candidate": {
+  "name": "Rice-husk ash if acid leaching really keeps 250 m2/g at 900 C (W01), + 30 % zircon, 300 kg/m3",
+  "lineage": "BIO",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "acid-leach hulls",
+   "burn",
+   "decarbonise",
+   "mill",
+   "blend",
+   "pour"
+  ],
+  "unknowns": [
+   "two opened sources disagree by 80x on surface area after 800-900 C (W01: 250 m2/g; X03: 3 m2/g after HCl wash)",
+   "acid handling"
+  ],
+  "parents": [
+   "BIO-001-187a3f"
+  ],
+  "material": {
+   "solids": {
+    "RHA": 0.7,
+    "ZR": 0.3
+   },
+   "bulk_density": 300,
+   "bond": "loose",
+   "bet_override": {
+    "RHA": 250.0
+   }
+  }
+ },
+ "operator": "change_grade",
+ "hypothesis": "If the high surface area were real the pores inside the grains would be nanometres, but the voids between milled grains still carry the gas: about 0.09, not a rival to fumed silica.",
+ "forecast": {
+  "k816_mid": 0.09,
+  "k816_low": 0.07,
+  "k816_high": 0.12,
+  "cost_per_L": 2.5,
+  "expected_failure_mode": "inter-grain voids; conflicting evidence",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

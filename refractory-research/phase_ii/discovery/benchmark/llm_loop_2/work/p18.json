@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT + SF + 8% FS + 39% CHR loose 290", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pour"], "unknowns": [], "parents": ["BENCH-015-00ba1f"],
+   "material": {"solids": {"AT": 0.33, "SF": 0.2, "FS": 0.08, "CHR": 0.39}, "bulk_density": 290, "bond": "loose"}},
+ "operator": "add_precursor",
+ "hypothesis": "SF (0.15 um) bridges the size gap between 3 um AT and FS, filling inter-grain space cheaply and shrinking D1; cost ~0.98.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.061, "k816_low": 0.046, "k816_high": 0.077, "cost_per_L": 0.983, "expected_failure_mode": "silica-fume fired penalty above 650 C or SF BET 20 adds no fine pores", "confidence": "low"},
+ "retrieved_lessons": ["L004", "L018", "L019"]}

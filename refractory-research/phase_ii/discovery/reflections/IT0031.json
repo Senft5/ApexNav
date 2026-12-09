@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.060 [0.046-0.077] vs forecast 0.065. Argon takes the cheap clay body under 0.08 even on the conservative case. It is a non-air system: it needs a gas-tight jacket or a continuous purge.",
+ "lessons": [
+  {
+   "text": "Argon in the pores lowers a clay or DE body by ~0.02-0.025 W/mK at 816 C (0.084 -> 0.060 for attapulgite/chromite). It is the only route found that puts a $0.4/L body under 0.08 conservatively, but only inside a sealed or purged jacket.",
+   "scope": "NONAIR",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "Estimate purge gas cost against the energy saved."
+}

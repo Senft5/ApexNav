@@ -1,0 +1,40 @@
+{
+ "candidate": {
+  "name": "Calcined alumina hydrate (transition alumina pseudomorph) + 30 % zircon, poured 900 kg/m3",
+  "lineage": "XERO",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "calcine 600 C",
+   "blend",
+   "pour"
+  ],
+  "unknowns": [
+   "pottery-grade hydrate is coarse (about 50 um)",
+   "surface area falls to 25 m2/g at 1000 C (X01)"
+  ],
+  "parents": [
+   "XERO-001-6ea217"
+  ],
+  "material": {
+   "solids": {
+    "ATH": 0.7,
+    "ZR": 0.3
+   },
+   "bulk_density": 900,
+   "bond": "loose"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "Nano-pores inside coarse dense grains do not help: the voids between grains are tens of um and the bed is heavy: about 0.17 at over $5/L.",
+ "forecast": {
+  "k816_mid": 0.17,
+  "k816_low": 0.13,
+  "k816_high": 0.22,
+  "cost_per_L": 5.5,
+  "expected_failure_mode": "coarse grains, high density",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

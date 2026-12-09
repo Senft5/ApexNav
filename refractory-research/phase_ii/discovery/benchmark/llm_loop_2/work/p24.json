@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT/ATG + 11% FS + 40% CHR loose 250", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pour"], "unknowns": [], "parents": ["BENCH-023-962f92"],
+   "material": {"solids": {"AT": 0.29, "ATG": 0.2, "FS": 0.11, "CHR": 0.4}, "bulk_density": 250, "bond": "loose"}},
+ "operator": "change_grade",
+ "hypothesis": "Finer, non-porous ATG grains (1 um) may shrink agglomerate pores and cut gas conduction; cost forces density to 250 which raises radiation.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.0605, "k816_low": 0.045, "k816_high": 0.0768, "cost_per_L": 0.99, "expected_failure_mode": "radiation rise at 250 kg/m3 outweighs any pore refinement", "confidence": "low"},
+ "retrieved_lessons": ["L027", "L021", "L024"]}

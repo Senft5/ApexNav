@@ -1,0 +1,42 @@
+{
+ "candidate": {
+  "name": "Loose DE + 30 % silicon carbide (~5 um grit)",
+  "lineage": "DE",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "SiC grade size",
+   "slow oxidation of SiC"
+  ],
+  "parents": [
+   "DE-005-62f00e"
+  ],
+  "material": {
+   "solids": {
+    "DE": 0.7,
+    "SC": 0.3
+   },
+   "bulk_density": 205,
+   "bond": "loose"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "SiC is the opacifier the measured perlite study used (40 %, 0.087 at 400 C). At 5 um it is past its optimum: expect 0.108 [0.086-0.145] at ~$1.0/L.",
+ "forecast": {
+  "k816_mid": 0.108,
+  "k816_low": 0.086,
+  "k816_high": 0.145,
+  "cost_per_L": 1.0,
+  "expected_failure_mode": "cost",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (after the independent audit)",
+ "retrieved_lessons": [
+  "L044",
+  "L038"
+ ]
+}

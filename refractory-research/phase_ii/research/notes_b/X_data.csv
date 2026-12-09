@@ -1,0 +1,39 @@
+branch,material,property,value,unit,temperature_C,bulk_density_kg_m3,conditions,basis,source_id
+X,gibbsite plates (I-gibbsite) calcined,BET surface area,24.9,m2/g,25,,pristine plates 0.2-0.6 um x 32 nm,measured,X01
+X,gibbsite -> chi-alumina,BET surface area,347,m2/g,300,,3 h hold,measured,X01
+X,gibbsite -> chi/kappa alumina,BET surface area,25.4,m2/g,1000,,3 h hold; kappa+alpha; pseudomorph lost on alpha formation,measured,X01
+X,gibbsite -> alpha-alumina,BET surface area,4.0,m2/g,1500,,3 h,measured,X01
+X,Bayer gibbsite -> chi-alumina,BET surface area max,370,m2/g,400,,abstract says 400 C; text says 650 C (inconsistent),measured,X01
+X,gibbsite calcined,pore volume,unknown,cm3/g,,,not reported by X01,estimate,X01
+X,gibbsite -> chi/kappa,pseudomorph hexagonal plate shape kept,yes,,300-900,,outlines intact to 900 C; broken at 1000 C by alpha,measured,X01
+X,alumina hydrate (pottery),price,3.07,USD/kg*0.4536 = 6.77 USD/kg ; listed 3.07 USD/lb,,,55 lb bag; Clay King; mesh not stated,vendor,X05
+X,alumina hydrate (pottery),price,2.92,USD/lb,,,55 lb tier Marjon,vendor,X06
+X,activated alumina beads 1/8in,price,4.40-5.80,USD/lb,,,25 lb bag/pail,vendor,X13
+X,activated alumina beads,BET,320-360,m2/g,,750-770,fresh bead; pore volume 0.50 cc/g,vendor,X14
+X,activated alumina beads,thermal conductivity hot,unknown,W/mK,,,none found,estimate,X14
+X,light basic magnesium carbonate USP extra light,bulk density,100 typical (150 max),kg/m3,,100,325 mesh 45 um as sold,vendor,X07
+X,light basic magnesium carbonate USP extra light,price,20.00,USD per 1 lb,,,only pack size; COA only for 44 lb+,vendor,X07
+X,light magnesium carbonate,bulk density,96-160,kg/m3,,,6-10 lb/ft3,vendor,X08
+X,loose gym chalk 3 lb,price,22.99,USD per 3 lb,,,Cannon Sports Walmart,snippet,X19
+X,light MgO USP,loose density,190-300,kg/m3,,,12-19 lb/ft3; 99% -325 mesh,vendor,X09
+X,light active MgO,BET as sold,70-120,m2/g,,,fresh,vendor,X10
+X,MgO from basic MgCO3,BET at 800-1000 C holds,unknown,m2/g,,,only qualitative decrease found,estimate,X20
+X,MgO light,rehydration,"takes up H2O and CO2 from air more than heavy MgO",,25,,qualitative,snippet,X10
+X,85% magnesia block,density max,224,kg/m3,,224,14.0 lb/ft3 ASTM C319-55,snippet,X11
+X,85% magnesia block,service limit,~315,C,315,,about 600 F per ASTM C319-55,snippet,X11
+X,85% magnesia block,composition,85-95% MgCO3 + 10-15% asbestos,,,,,snippet,X12
+X,silica gel,BET vs T 600-1000 C,unknown,m2/g,,,no table found,estimate,X21
+X,precipitated silica Tixosil 38A,price,134.67,USD per 12.5 kg,,,16 um; out of stock; ~10.8 USD/kg,vendor,X15
+X,silica gel cat litter,price,16-17,USD per 8 lb,,,Chewy,snippet,X16
+X,rice hulls parboiled,price,32.50,USD per 50 lb (7 cu ft),,,Seven Springs Farm feed/garden store,vendor,X04
+X,raw rice husk,bulk density,59-114,kg/m3,,,various,snippet,X17
+X,rice husk ash from fluidized bed,BET,11.35,m2/g,,,untreated,measured,X03
+X,rice husk ash 700 C 1-3 h,BET,2.7-2.8,m2/g,700,,air,measured,X03
+X,rice husk ash 800 C 1-3 h,BET,1.46-1.70,m2/g,800,,cristobalite main peak,measured,X03
+X,rice husk ash HCl-washed 800 C 1 h,BET,2.97,m2/g,800,,1 M HCl,measured,X03
+X,rice husk ash NaOH-extracted silica,BET,290,m2/g,,,amorphous; sodium route not a hot-stable powder,measured,X03
+X,rice husk ash highly crystalline (fired >=1300 C),bulk density,200-300,kg/m3,,250,grain 0.2-2 mm,patent,X02
+X,rice husk ash highly crystalline,thermal conductivity,0.39-0.40,W/mK,1000,250,mean 1000 C grains >=70% cristobalite etc,patent,X02
+X,rice husk ash highly crystalline,thermal conductivity,0.12-0.13,W/mK,100,250,,patent,X02
+X,sintered RHA body,thermal conductivity,0.44,W/mK,1000,350,consolidated body sintered 1000 C,snippet,X17
+X,rice husk,water-leached ash amorphous hold,900 C 7 h amorphous (BET not captured),,900,,boiling-water pretreatment,snippet,X18

@@ -1,0 +1,8 @@
+{"candidate": {"name": "DE + SF fines + CHR pressed", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-002-13b3d7"],
+   "material": {"solids": {"DE": 0.55, "SF": 0.25, "CHR": 0.2}, "bulk_density": 330, "bond": "pressed"}},
+ "operator": "add_precursor",
+ "hypothesis": "Silica fume fines fill DE inter-grain voids, shrinking D1 toward Knudsen scale; slightly lower density avoids grain crushing and contact.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.085, "k816_low": 0.068, "k816_high": 0.102, "cost_per_L": 0.67, "expected_failure_mode": "fines still insufficient, or SF fired penalty", "confidence": "low"},
+ "retrieved_lessons": ["L001", "L002", "L003"]}

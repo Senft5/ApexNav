@@ -1,0 +1,30 @@
+{
+ "candidate": {
+  "name": "Reference wall: fibre blanket 124 mm",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "wrap"
+  ],
+  "unknowns": [],
+  "parents": [],
+  "layers": [
+   {
+    "name": "blanket",
+    "thickness_mm": 124,
+    "component": "RCF_BLANKET_128"
+   }
+  ]
+ },
+ "operator": "seed",
+ "hypothesis": "Phase I: 600 W/m2 at 124 mm for $145/m2.",
+ "forecast": {
+  "q_W_m2": 600,
+  "usd_per_m2": 145,
+  "expected_failure_mode": "cost",
+  "confidence": "high"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": []
+}

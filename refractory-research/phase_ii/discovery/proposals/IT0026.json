@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "name": "Fumed silica 20 / attapulgite 65 / chromite 12 / fibre 3 (lime-free), pressed 400 kg/m3",
+  "lineage": "FS",
+  "category": "bonded_body",
+  "form": "dry-pressed tile",
+  "processing": [
+   "mill",
+   "blend",
+   "press"
+  ],
+  "unknowns": [
+   "chromite optics"
+  ],
+  "parents": [
+   "FS-002-3ef8f2"
+  ],
+  "material": {
+   "solids": {
+    "FS": 0.2,
+    "AT": 0.65,
+    "CHR": 0.12,
+    "GF": 0.03
+   },
+   "bulk_density": 400,
+   "bond": "pressed"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "L017 allows chromite in a lime-free body. Expect FS-002's k (0.059) at ~$2.1/L instead of $2.4/L.",
+ "forecast": {
+  "k816_mid": 0.059,
+  "k816_low": 0.042,
+  "k816_high": 0.082,
+  "cost_per_L": 2.1,
+  "expected_failure_mode": "chromite optics proxy",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L017",
+  "L018"
+ ]
+}

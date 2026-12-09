@@ -1,0 +1,13 @@
+{
+ "outcome": "partly",
+ "cause": "0.265 against 0.200: worse than forecast; a white 6 um oxide replica is nearly transparent. Complexity 43, HCl fumes.",
+ "lessons": [
+  {
+   "text": "Mineral-wool board compressed to 200 kg/m3 gives 0.198 at 816 C (and is limited to about 750 C); a relic-process alumina felt gives 0.265 with fumes and days of firing. Coarse white fibres are poor radiation blockers; both are worse than bought ceramic blanket.",
+   "scope": "FELT",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "none"
+}

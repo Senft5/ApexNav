@@ -1,0 +1,94 @@
+{
+ "candidate": {
+  "name": "Owner's kiln, evacuated: diatomite at 10 hPa in a sealed welded annulus; lid and floor as K2",
+  "lineage": "KILN",
+  "category": "kiln",
+  "form": "cylindrical kiln",
+  "processing": [
+   "weld sealed double shell",
+   "fill",
+   "pump to 10 hPa",
+   "re-pump as it leaks and outgasses"
+  ],
+  "unknowns": [
+   "pot wall (10 mm terracotta) neglected",
+   "lid construction assumed: 50 mm blanket",
+   "element leads and lid gap not modelled",
+   "a thin steel inner shell at 816 C under 1 atm external load",
+   "outgassing rate",
+   "seal life"
+  ],
+  "parents": [
+   "KILN-002-d496b9"
+  ],
+  "kiln": {
+   "r_chamber_mm": 130,
+   "height_mm": 280,
+   "wall": [
+    {
+     "name": "DE 10 hPa",
+     "thickness_mm": 55,
+     "material": {
+      "solids": {
+       "DE": 1.0
+      },
+      "bulk_density": 150,
+      "bond": "loose",
+      "pressure_Pa": 1000.0
+     }
+    }
+   ],
+   "lid": [
+    {
+     "name": "blanket lid",
+     "thickness_mm": 50,
+     "component": "RCF_BLANKET_128"
+    }
+   ],
+   "floor": [
+    {
+     "name": "DE",
+     "thickness_mm": 60,
+     "material": {
+      "solids": {
+       "DE": 1.0
+      },
+      "bulk_density": 150,
+      "bond": "loose"
+     }
+    }
+   ],
+   "t_hot_C": 816,
+   "power_W": 1300
+  },
+  "build": {
+   "build_class": "continuous_equipment",
+   "equipment": [
+    "vacuum pump",
+    "welded double shell",
+    "vacuum gauge",
+    "high-temperature seals"
+   ],
+   "steps": 9,
+   "active_hours": 12,
+   "elapsed_hours": 24,
+   "skill": 3,
+   "hazard": 2,
+   "min_purchase_usd": 400,
+   "process_kWh_per_L": 0.0,
+   "install": 3,
+   "maintenance": 3,
+   "durability": 1
+  }
+ },
+ "operator": "change_atmosphere",
+ "hypothesis": "Whole-system test of vacuum: only the wall can be evacuated, so the kiln saves about 100 W over K2 while adding a pump, welding and a hot sealed vessel.",
+ "forecast": {
+  "Q_W": 420,
+  "usd_total": 10.0,
+  "expected_failure_mode": "complexity out of proportion to the saving",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

@@ -1,0 +1,37 @@
+{
+ "candidate": {
+  "name": "Loose exfoliated vermiculite 100 kg/m3",
+  "lineage": "RAD",
+  "category": "dry_body",
+  "form": "loose fill",
+  "processing": [
+   "pour dry"
+  ],
+  "unknowns": [
+   "hot k of loose vermiculite: only an unopened snippet (0.0865 at 316 C, 0.110 at 538 C, F11)",
+   "extinction (assumed 45 m2/kg)"
+  ],
+  "parents": [],
+  "material": {
+   "solids": {
+    "VM": 1.0
+   },
+   "bulk_density": 100,
+   "bond": "loose"
+  }
+ },
+ "operator": "seed",
+ "hypothesis": "Vermiculite flakes are iron-bearing and opaque-ish, so radiation should be lower than perlite at the same density; the snippet values suggest ~0.17 at 816 C by T^3 extrapolation. My assumed extinction (45 m2/kg) gives ~0.22. Expect 0.21.",
+ "forecast": {
+  "k816_mid": 0.21,
+  "k816_low": 0.16,
+  "k816_high": 0.26,
+  "cost_per_L": 0.26,
+  "expected_failure_mode": "radiation; unverified optics",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L001"
+ ]
+}

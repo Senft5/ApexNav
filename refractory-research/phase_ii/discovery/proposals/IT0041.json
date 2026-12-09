@@ -1,0 +1,60 @@
+{
+ "candidate": {
+  "name": "20 mm fumed-silica/attapulgite tile hot + 60 mm opacified DE",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "press tiles",
+   "pour DE behind"
+  ],
+  "unknowns": [
+   "tile joints"
+  ],
+  "parents": [
+   "FS-004-c0730e",
+   "DE-002-4f9c74"
+  ],
+  "layers": [
+   {
+    "name": "FS-004 tile",
+    "thickness_mm": 20,
+    "material": {
+     "solids": {
+      "FS": 0.2,
+      "AT": 0.65,
+      "CHR": 0.12,
+      "GF": 0.03
+     },
+     "bulk_density": 400,
+     "bond": "pressed"
+    }
+   },
+   {
+    "name": "DE+chromite",
+    "thickness_mm": 60,
+    "material": {
+     "solids": {
+      "DE": 0.9,
+      "CHR": 0.1
+     },
+     "bulk_density": 170,
+     "bond": "loose"
+    }
+   }
+  ]
+ },
+ "operator": "localise_function",
+ "hypothesis": "A thin premium hot face. Expect ~480 W/m2 at 80 mm for ~$62/m2: thinner, twice the price.",
+ "forecast": {
+  "q_W_m2": 480,
+  "usd_per_m2": 62,
+  "expected_failure_mode": "cost",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L018",
+  "L010"
+ ]
+}

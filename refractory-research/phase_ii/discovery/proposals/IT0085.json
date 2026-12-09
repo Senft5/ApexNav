@@ -1,0 +1,89 @@
+{
+ "candidate": {
+  "name": "Ceramic-fibre blanket 128 kg/m3 loaded with 30 wt% zircon flour (slurry dip, dried)",
+  "lineage": "FELT",
+  "category": "architecture",
+  "form": "opacified blanket",
+  "processing": [
+   "dip blanket in zircon slip",
+   "drain",
+   "dry"
+  ],
+  "unknowns": [
+   "how evenly a slip loads a blanket",
+   "powder shedding"
+  ],
+  "parents": [
+   "REF-002-86e3bf"
+  ],
+  "arch": {
+   "type": "fibre_felt",
+   "fibre": {
+    "d_um": 3.0,
+    "solid": "aluminosilicate",
+    "shot_frac": 0.4,
+    "opaque": false
+   },
+   "bulk_density": 183,
+   "orientation": "planar",
+   "opacifier": {
+    "ZR": 0.3
+   },
+   "t_limit_C": 1200,
+   "t_limit_basis": "zircon and fibre both above 1200 C",
+   "ingredients": [
+    {
+     "name": "blanket",
+     "kg_per_kg_body": 0.7,
+     "usd_kg": [
+      5.0,
+      7.3,
+      12.0
+     ],
+     "basis": "K13 K14 retail"
+    },
+    {
+     "name": "zircon flour",
+     "kg_per_kg_body": 0.3,
+     "usd_kg": [
+      7.0,
+      9.0,
+      12.0
+     ],
+     "basis": "precursors.csv ZR"
+    }
+   ],
+   "evidence": {
+    "structure": "assumed: even loading",
+    "stability": "sourced: vendor grades",
+    "price": "sourced: K13 K14, precursors.csv"
+   }
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [],
+   "steps": 4,
+   "active_hours": 1.5,
+   "elapsed_hours": 24,
+   "skill": 1,
+   "hazard": 1,
+   "min_purchase_usd": 140,
+   "process_kWh_per_L": 0.0,
+   "install": 1,
+   "maintenance": 0,
+   "durability": 2
+  }
+ },
+ "operator": "add_precursor",
+ "hypothesis": "Opacifier removes most of the radiation; what is left is still air plus fibre contacts: about 0.11. This is the realistic 'inorganic carbon felt' in air.",
+ "forecast": {
+  "k816_mid": 0.11,
+  "k816_low": 0.085,
+  "k816_high": 0.15,
+  "cost_per_L": 1.5,
+  "expected_failure_mode": "gas conduction floor 0.07",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

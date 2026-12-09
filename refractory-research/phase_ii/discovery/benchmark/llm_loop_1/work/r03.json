@@ -1,0 +1,3 @@
+{"outcome": "confirmed", "cause": "k816_high 0.0939 vs forecast 0.084, slightly worse. D1 259 nm (higher BET helped), contact low 0.006, but conduction 0.0655 still high; model assumes 40 vol% agglomerate voids at 0.88x loose density, which carry gas conduction.",
+ "lessons": [{"text": "AT80/CHR20 loose 420 kg/m3: k816_high 0.0939, cost 0.40 $/L, D1 259 nm, contact 0.006. Attapulgite matrix beats diatomite (0.1135). Model flags agglomerate voids of 40 vol% at 0.88x loose density that vanish at 2.0x loose density: compaction should cut gas conduction.", "scope": "BENCH", "confidence": "medium", "supersedes": []}],
+ "next": "Press AT80/CHR20 to ~600 kg/m3 (1.26x loose) to collapse agglomerate voids."}

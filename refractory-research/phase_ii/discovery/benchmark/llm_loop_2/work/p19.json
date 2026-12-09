@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT + 10% FS + 40% CHR loose 288", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pour"], "unknowns": [], "parents": ["BENCH-015-00ba1f", "BENCH-016-c35d98"],
+   "material": {"solids": {"AT": 0.5, "FS": 0.1, "CHR": 0.4}, "bulk_density": 288, "bond": "loose"}},
+ "operator": "adjust_blend",
+ "hypothesis": "Interpolating between FS 0.08@330 and FS 0.12@255 with CHR at its 0.40 limit should balance conduction and radiation for a small gain.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.0605, "k816_low": 0.0455, "k816_high": 0.076, "cost_per_L": 0.987, "expected_failure_mode": "0.40 opacifier flagged out of domain; gain within noise", "confidence": "medium"},
+ "retrieved_lessons": ["L019", "L020", "L021"]}

@@ -1,0 +1,13 @@
+{
+ "outcome": "refuted",
+ "cause": "441 [344-536] W/m2 vs forecast 500 (-12 %); interface 498 C. I expected the resized wall to lose its advantage; it did not. In the model the C-S-H floc (150 kg/m3, 30 % hematite) is a better cool-zone insulator than opacified DE (0.04-0.06 vs 0.05-0.09 between 100 and 500 C), so 45 mm of it still beats 60 mm of DE. The floc's conductivity is a model value for a material nobody has measured in this form, and it has to be made (lime + reactive silica, hot water, drying).",
+ "lessons": [
+  {
+   "text": "Clay hot layer (55 mm) + non-autoclaved C-S-H floc with hematite (45 mm) models at 441 W/m2 per 100 mm with the C-S-H under 500 C: ~13 % less flux than the clay/DE graded wall for ~$40/m2. The gain rests on an unmeasured floc conductivity and adds a synthesis step.",
+   "scope": "SYS",
+   "confidence": "low",
+   "supersedes": []
+  }
+ ],
+ "next": "A measurement of dried C-S-H floc powder k at 100-500 C would decide it (EXPERIMENTS.md)."
+}

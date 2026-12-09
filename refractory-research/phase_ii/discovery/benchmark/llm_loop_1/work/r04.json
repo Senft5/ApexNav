@@ -1,0 +1,3 @@
+{"outcome": "refuted", "cause": "k816_high rose to 0.102 (mid 0.0785 ~flat, low 0.0527). Pressing to 600 cut D1 to 196 nm and agglomerate voids to 30%, but conduction rose 0.0655->0.0706 and contact 0.006->0.010, and the low/high band widened (high/mid 1.30 vs 1.22).",
+ "lessons": [{"text": "Pressing AT80/CHR20 from loose 420 to pressed 600 kg/m3 made k816_high worse (0.0939->0.102): solid/contact conduction rises faster than gas falls, and pressed bond widens the scenario band (high/mid 1.30). Prefer loose bond near the minimum allowed density.", "scope": "BENCH", "confidence": "medium", "supersedes": []}],
+ "next": "Use gel-grade attapulgite (loose 250) to reach lower density (~300) while keeping BET 60."}

@@ -1,0 +1,25 @@
+branch,material,property,value,unit,temperature_C,bulk_density_kg_m3,conditions,basis,source_id
+N,ettringite crystals,width l50/w50,0.30,um,20,,precipitated synthetic; length 1.38 um,measured,N04
+N,ettringite rods in paste,width,10-20,nm,20,,length 1-2 um; C3A+gypsum paste,snippet,N06
+N,ettringite whiskers,diameter/length,1-2 / 50-100,um,20,,5-20% solids; 70-100 C; patent,patent,N05
+N,satin white,fraction below 2 um,>=80,wt%,20,,patent requirement,patent,N01
+N,ettringite,total mass loss to 1100 C,46.4,%,1100,,TGA 5 C/min N2,measured,N04
+N,ettringite,phase at 900 C,CaO+anhydrite+calcium aluminate,,900,,TGA/XRD,measured,N04
+N,ettringite,main dehydration,50-210,C,,,to AFm-14H + bassanite 34.6% loss,measured,N04
+N,CSA mortar 100% perlite,linear shrinkage,1.9,%,650,,heated,measured,N03
+N,CSA mortar 100% perlite,linear shrinkage,2.5,%,1000,,heated,measured,N03
+N,CSA foamed concrete,thermal conductivity,0.072,W/m.K,20,278,room temp,snippet,N09
+N,ettringite binder foam,k target,0.15,W/m.K,20,,patent target,patent,N10
+N,gypsum board,shrinkage,23,%,950,,onset ~600 C anhydrite sintering,snippet,N13
+N,gypsum board,shrinkage,>10,%,1000,,other patent,snippet,N13
+N,lightweight gypsum panel,thermal conductivity,0.28,W/m.K,20,,,snippet,N14
+N,5-1-7 MOS whisker,diameter/length,0.1-0.2 / 10-20,um,20,,citrate+ammonia route,measured,N02
+N,5-1-7 MOS whisker,MgSO4 decomposition,981,C,981,,TG,measured,N02
+N,5-1-7 MOS whisker,heated to MgO,0.1-0.2 x 10-20,um,1000,,120 min hold; no BET,measured,N02
+N,MgO from magnesite,grain size,23.85 to 86.37,nm,400-1150,,SSA decreases,measured,N16
+N,nesquehonite calcined,BET,11,m2/g,200,,still acicular,snippet,N18
+N,aluminium sulfate,price,~5.1,USD/kg,,,50 lb Walmart $115.99 (ambiguous listing),snippet,N19
+N,hydrated lime Type S,price,~1.4,USD/kg,,,50 lb Ace $31.99-32.99,snippet,N19
+N,plaster of Paris,price,2.0-3.8,USD/kg,,,25 lb HD $22.98-27.58; Walmart $32.82-43.32,snippet,N19
+N,Epsom salt,price,2.5-3.1,USD/kg,,,25 lb ~$28; 50 lb Walmart $69.99,snippet,N19
+N,ettringite from alum+lime,chemical cost fired,~6,USD/kg,,,retail alum; stoichiometry,estimate,

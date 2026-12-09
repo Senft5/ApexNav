@@ -1,0 +1,6 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.162 [0.121-0.210] as forecast (output seen beforehand); powder model gives 0.144 for the same fill.",
+ "lessons": [],
+ "next": "L3"
+}

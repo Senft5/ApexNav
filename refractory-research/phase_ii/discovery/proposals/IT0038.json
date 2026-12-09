@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "name": "Graded: 40 mm attapulgite/chromite hot + 60 mm opacified DE",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "pack clay layer against the liner",
+   "pour DE behind a paper/foil separator"
+  ],
+  "unknowns": [
+   "layer mixing at the boundary"
+  ],
+  "parents": [
+   "CLAY-004-e35c52",
+   "DE-002-4f9c74"
+  ],
+  "layers": [
+   {
+    "name": "AT+chromite",
+    "thickness_mm": 40,
+    "material": {
+     "solids": {
+      "AT": 0.9,
+      "CHR": 0.1
+     },
+     "bulk_density": 450,
+     "bond": "pressed"
+    }
+   },
+   {
+    "name": "DE+chromite",
+    "thickness_mm": 60,
+    "material": {
+     "solids": {
+      "DE": 0.9,
+      "CHR": 0.1
+     },
+     "bulk_density": 170,
+     "bond": "loose"
+    }
+   }
+  ]
+ },
+ "operator": "localise_function",
+ "hypothesis": "Put the flatter clay body where it is hot and DE (very good when cool: 0.05 at 200 C) outside. Expect ~500 W/m2 at 100 mm, $33/m2.",
+ "forecast": {
+  "q_W_m2": 500,
+  "usd_per_m2": 33,
+  "expected_failure_mode": "complexity for a small gain",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L010",
+  "L020"
+ ]
+}

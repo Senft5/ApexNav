@@ -1,0 +1,6 @@
+{
+ "outcome": "not_evaluable",
+ "cause": "Proposal error: below loose density (1154 kg/m3).",
+ "lessons": [],
+ "next": "re-propose"
+}

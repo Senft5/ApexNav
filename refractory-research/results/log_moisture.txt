@@ -1,0 +1,21 @@
+case                         K(m2)      p_max-p0 (kPa)
+dry-pressed SF, 2 % adsorbed     50 K/h L=  25 mm  K=3.51e-15  dp=    2.70 kPa
+dry-pressed SF, 2 % adsorbed     50 K/h L=  75 mm  K=3.51e-15  dp=   22.18 kPa
+dry-pressed SF, 2 % adsorbed    150 K/h L=  25 mm  K=3.51e-15  dp=    7.90 kPa
+dry-pressed SF, 2 % adsorbed    150 K/h L=  75 mm  K=3.51e-15  dp=   57.51 kPa
+vapour-cured SF, 12 % water      50 K/h L=  25 mm  K=3.51e-15  dp=   15.26 kPa
+vapour-cured SF, 12 % water      50 K/h L=  75 mm  K=3.51e-15  dp=   99.15 kPa
+vapour-cured SF, 12 % water     150 K/h L=  25 mm  K=3.51e-15  dp=   40.95 kPa
+vapour-cured SF, 12 % water     150 K/h L=  75 mm  K=3.51e-15  dp=  214.96 kPa
+mist-bonded SF, 30 % water       50 K/h L=  25 mm  K=3.51e-15  dp=   34.98 kPa
+mist-bonded SF, 30 % water       50 K/h L=  75 mm  K=3.51e-15  dp=  190.35 kPa
+mist-bonded SF, 30 % water      150 K/h L=  25 mm  K=3.51e-15  dp=   86.30 kPa
+mist-bonded SF, 30 % water      150 K/h L=  75 mm  K=3.51e-15  dp=  383.12 kPa
+fumed-silica board, 4 %          50 K/h L=  25 mm  K=3.65e-16  dp=   35.76 kPa
+fumed-silica board, 4 %          50 K/h L=  75 mm  K=3.65e-16  dp=  193.61 kPa
+fumed-silica board, 4 %         150 K/h L=  25 mm  K=3.65e-16  dp=   87.99 kPa
+fumed-silica board, 4 %         150 K/h L=  75 mm  K=3.65e-16  dp=  389.01 kPa
+dense castable ref, 6 %          50 K/h L=  25 mm  K=5.29e-17  dp=  701.46 kPa
+dense castable ref, 6 %          50 K/h L=  75 mm  K=5.29e-17  dp= 2289.91 kPa
+dense castable ref, 6 %         150 K/h L=  25 mm  K=5.29e-17  dp= 1281.73 kPa
+dense castable ref, 6 %         150 K/h L=  75 mm  K=5.29e-17  dp= 4037.94 kPa

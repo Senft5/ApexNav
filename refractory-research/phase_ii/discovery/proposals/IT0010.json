@@ -1,0 +1,43 @@
+{
+ "candidate": {
+  "name": "Loose DE + 10 % chromite flour (absorbing spinel), 170 kg/m3",
+  "lineage": "DE",
+  "category": "dry_body",
+  "form": "loose fill",
+  "processing": [
+   "dry blend DE with fine chromite flour (wet-milled to ~2 um, dried)",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "hot optical constants of chromite (magnetite n,k used as proxy)",
+   "dispersion on frustules",
+   "US retail price of chromite flour"
+  ],
+  "parents": [
+   "DE-001-8a659f"
+  ],
+  "material": {
+   "solids": {
+    "DE": 0.9,
+    "CHR": 0.1
+   },
+   "bulk_density": 170,
+   "bond": "loose"
+  }
+ },
+ "operator": "add_precursor",
+ "hypothesis": "L003: about half of loose DE's 0.137 is radiation in the model. 10 % of a 2-um absorbing spinel should add ~35 m2/kg and halve the radiative term (0.067 -> ~0.035) while conduction stays ~0.075. Expect ~0.11. If branch A's split is right (radiation only 0.01-0.05) the real gain is smaller.",
+ "forecast": {
+  "k816_mid": 0.11,
+  "k816_low": 0.09,
+  "k816_high": 0.135,
+  "cost_per_L": 0.33,
+  "expected_failure_mode": "conduction through 6-um voids is untouched; chromite optics are a proxy",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L001",
+  "L003"
+ ]
+}

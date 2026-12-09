@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "name": "Opacified DE 60 mm + aluminium-foil stack 40 mm (5 mm gaps)",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "pour DE",
+   "wind 8 foil layers on 5 mm spacers"
+  ],
+  "unknowns": [
+   "spacer conduction not modelled",
+   "foil emissivity after heating"
+  ],
+  "parents": [
+   "DE-002-4f9c74"
+  ],
+  "layers": [
+   {
+    "name": "DE+chromite",
+    "thickness_mm": 60,
+    "material": {
+     "solids": {
+      "DE": 0.9,
+      "CHR": 0.1
+     },
+     "bulk_density": 170,
+     "bond": "loose"
+    }
+   },
+   {
+    "name": "foil stack",
+    "thickness_mm": 40,
+    "component": "ALFOIL_STACK_5MM"
+   }
+  ]
+ },
+ "operator": "localise_function",
+ "hypothesis": "The foil stack is 0.045-0.07 between 200 and 400 C in the derived model, better than DE there. Expect ~480 W/m2 at 100 mm for ~$22/m2, if the interface stays under 450 C.",
+ "forecast": {
+  "q_W_m2": 480,
+  "usd_per_m2": 22,
+  "expected_failure_mode": "interface above the foil limit; spacer conduction",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L010"
+ ]
+}

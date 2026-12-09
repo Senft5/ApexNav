@@ -1,0 +1,43 @@
+{
+ "candidate": {
+  "name": "Loose attapulgite + 30 % chromite at fill density",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "mill clay to powder",
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "milling fineness",
+   "chromite optics (proxy)"
+  ],
+  "parents": [
+   "CLAY-004-e35c52"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.7,
+    "CHR": 0.3
+   },
+   "bulk_density": 500,
+   "bond": "loose"
+  }
+ },
+ "operator": "adjust_blend",
+ "hypothesis": "Same test in the clay lineage. Chromite is dense, so at equal bulk density 30 % chromite means a quarter less clay volume and fewer contacts, as well as less radiation. Expect 0.074 [0.058-0.092] at ~$0.52/L against CLAY-004's 0.084 [0.064-0.106].",
+ "forecast": {
+  "k816_mid": 0.074,
+  "k816_low": 0.058,
+  "k816_high": 0.092,
+  "cost_per_L": 0.52,
+  "expected_failure_mode": "optics proxy; loose fill settles",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (prompted by benchmark random-search result)",
+ "retrieved_lessons": [
+  "L012",
+  "L020"
+ ]
+}

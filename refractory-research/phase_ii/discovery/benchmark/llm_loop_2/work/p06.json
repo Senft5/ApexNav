@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG/AT blend + 10% CHR pressed 520", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-004-7c1f73", "BENCH-005-00c744"],
+   "material": {"solids": {"ATG": 0.5, "AT": 0.4, "CHR": 0.1}, "bulk_density": 520, "bond": "pressed"}},
+ "operator": "adjust_blend",
+ "hypothesis": "Mixing ATG with cheap AT keeps fine pores at moderate density while lowering cost; radiation is small at ~500 so 10% CHR should suffice.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.072, "k816_low": 0.05, "k816_high": 0.097, "cost_per_L": 0.84, "expected_failure_mode": "rad rises with less opacifier; agglomerate voids at 1.6x", "confidence": "medium"},
+ "retrieved_lessons": ["L005", "L006", "L007"]}

@@ -1,0 +1,22 @@
+branch,id,title,author_or_assignee,year,doi_or_patent,url,access,what_it_was_used_for
+S,S01,Preparation and Characterization of Novel 5Mg(OH)2.MgSO4.7H2O Whiskers,Ning; Wu; Chen,2022,10.3390/ma15228018,https://pmc.ncbi.nlm.nih.gov/articles/PMC9694521/,opened,whisker size and TG
+S,S02,Study on properties of citric acid to magnesium oxysulfide cement,journal article (search result),2021,,https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_journals_2558053209,snippet,citric acid promotes 517 needles
+S,S03,Ceramics-Silikaty 66(3) 374-383 basic magnesium sulfate cement,Hongdu et al.,2022,,https://www.irsm.cas.cz/materialy/cs_content/2022_doi/Hongdu_CS_2022_0033.pdf,snippet,PDF unreadable; 517 main phase
+S,S04,Modified Magnesium Oxysulfate Foam Cement Doped with Iron Tailings,Materials 17(23) 5907,2024,10.3390/ma17235907,https://pmc.ncbi.nlm.nih.gov/articles/PMC11643237,opened,foam density and MgO activity
+S,S05,Effect of Calcination Temperature on Mechanical Properties of Magnesium Oxychloride Cement,Liu et al.,2021,,https://pmc.ncbi.nlm.nih.gov/articles/PMC8303774,opened,MgO reactivity vs calcination
+S,S06,Decomposition Thermodynamics of Magnesium Sulfate,Bohrium listing,,,https://www.bohrium.com/en/paper-details/decomposition-thermodynamics-of-magnesium-sulfate/811644723922993152-4160,snippet,MgSO4 decomposition 1080-1100 C
+S,S07,Experimental research on properties of MOS cement during high temperature exposure,ScienceDirect Compos B,2022,,https://www.sciencedirect.com/science/article/abs/pii/S1359836822005431,snippet,strength vs temperature
+S,S08,Tailing-based MOS cement high-temperature resistance,ScienceDirect Constr Build Mater,2023,,https://www.sciencedirect.com/science/article/abs/pii/S0950061823030581,snippet,400 C peak and 600 C drop
+S,S09,Epsom salt 50 lb listings (Seven Springs Farm; Hummert; Walmart),vendors,2026,,https://7springsfarm.com/collections/fertility/products/magnesium-sulfate-epsom-salt-technical-grade-50-lb-bag,snippet,price
+S,S10,MgO powder listings (Target 1 lb; Scientific Labs 1 kg; Lab Alley),vendors,2026,,https://www.target.com/p/-/A-1004707020,snippet,MgO price
+S,S11,Feed grade MgO listings (Knowde; Alibaba),vendors,2026,,https://knowde.com/stores/feed-products-service-company/products/feed-products-service-company-54-magnesium-oxide,snippet,no retail price found
+S,S12,High performance thermal insulation products (hydromagnesite),patent family,,US9670664,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9670664,snippet,density and k claims
+S,S13,Heat insulation material and composition (85% magnesia),patent,1931,US1819893,https://patents.google.com/patent/US1819893,snippet,85% magnesia composition and limit
+S,S14,Hydromagnesite,Wikipedia,,,https://www.Wikipedia.org/wiki/Hydromagnesite,snippet,decomposition range
+S,S15,Kloprogge et al. low-temperature nesquehonite synthesis,Kloprogge,2003,,https://core.ac.uk/download/10873268.pdf,snippet,needle size
+S,S16,Novel ettringite whiskers production and uses,patent,,US4255398,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4255398,snippet,ettringite whisker size
+S,S17,Satin white (CAMEO and patents),MFA CAMEO; patents,,,https://cameo.mfa.org/wiki/Satin_white,snippet,satin white crystal size and paste form
+S,S18,Ettringite dehydration (Zhou Lachowski Glasser; Hall),multiple,2004,,https://rruff.info/uploads/Zhou2004.pdf,snippet,ettringite dehydration
+S,S19,Gypsum nucleation and bassanite nanorods,multiple,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC6641323,snippet,nanoscale gypsum
+S,S20,Gypsum panel thermal conductivity after 1000 C and anhydrite shrinkage,OSTI; USG patents,,,https://www.osti.gov/servlets/purl/1515219,snippet,fired gypsum
+S,S21,Gardner et al. MKPC fire performance,Gardner,2021,,https://eprints.whiterose.ac.uk/169699/1/1-s2.0-S0008884620316124-main.pdf,snippet,struvite-K at 1000 C

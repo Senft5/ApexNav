@@ -1,0 +1,3 @@
+{"outcome": "confirmed", "cause": "k816_high 0.0888 matched forecast 0.089. Radiation fell 0.0112->0.0058 (e 65->99 m2/kg); conduction 0.0675 slightly up (D1 270), contact 0.0065. Net gain 0.005.",
+ "lessons": [{"text": "AT65/CHR35 loose 480: k816_high 0.0888, cost 0.55 $/L (best so far). Raising CHR 20->35% halved radiation to 0.006 at ~no conduction cost. Remaining k is ~76% gas conduction (0.0675) in 40 vol% assumed agglomerate voids.", "scope": "BENCH", "confidence": "medium", "supersedes": []}],
+ "next": "Isolate bond vs density: AT80/CHR20 loose at 600 to compare with pressed 600 (0.102)."}

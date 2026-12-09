@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.094 [0.070-0.117] against 0.090: a perfect absorber 1 um thick still leaves 25 um pores.",
+ "lessons": [
+  {
+   "text": "Inorganic equivalents of carbon felt in air: compressed ceramic blanket 0.150, blanket loaded with 30 % zircon 0.115 at $1.43/L (the practical version), an ideal opaque 1 um fibre felt 0.094. None reaches 0.08 because the pores between fibres are 25-100 um and air conducts in full (0.071). Carbon felt works in vacuum or inert gas by absorbing radiation; in air its inorganic analogue is bounded by still air. Diatomite + zircon (0.099 at $0.81/L) is cheaper and better than any felt found.",
+   "scope": "FELT",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "none in this family unless a sub-micron-pore felt appears"
+}

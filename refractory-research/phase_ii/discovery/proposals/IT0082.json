@@ -1,0 +1,78 @@
+{
+ "candidate": {
+  "name": "Owner's kiln: perlite 55 mm + stone-wool batt 50 mm wrapped outside the can",
+  "lineage": "KILN",
+  "category": "kiln",
+  "form": "cylindrical kiln",
+  "processing": [
+   "pour",
+   "wrap batt outside can"
+  ],
+  "unknowns": [
+   "pot wall (10 mm terracotta) neglected",
+   "lid construction assumed: 50 mm blanket",
+   "element leads and lid gap not modelled",
+   "batt k above 260 C extrapolated",
+   "galvanised can hotter than bare"
+  ],
+  "parents": [
+   "KILN-001-a6a798"
+  ],
+  "kiln": {
+   "r_chamber_mm": 130,
+   "height_mm": 280,
+   "wall": [
+    {
+     "name": "perlite",
+     "thickness_mm": 55,
+     "component": "PERLITE_LOOSE_128"
+    },
+    {
+     "name": "batt",
+     "thickness_mm": 50,
+     "component": "ROCKWOOL_BATT_40"
+    }
+   ],
+   "lid": [
+    {
+     "name": "blanket lid",
+     "thickness_mm": 50,
+     "component": "RCF_BLANKET_128"
+    }
+   ],
+   "floor": [
+    {
+     "name": "perlite",
+     "thickness_mm": 60,
+     "component": "PERLITE_LOOSE_128"
+    }
+   ],
+   "t_hot_C": 816,
+   "power_W": 1300
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [],
+   "steps": 2,
+   "active_hours": 0.5,
+   "elapsed_hours": 0.5,
+   "skill": 0,
+   "hazard": 1,
+   "min_purchase_usd": 40,
+   "process_kWh_per_L": 0.0,
+   "install": 0,
+   "maintenance": 0,
+   "durability": 2
+  }
+ },
+ "operator": "change_architecture",
+ "hypothesis": "The wrap halves the wall loss but lifts the can (the batt's hot face) to about 500 C, above the batt's 400 C limit and far above what a galvanised can should see.",
+ "forecast": {
+  "Q_W": 400,
+  "usd_total": 12.0,
+  "expected_failure_mode": "batt hot face above its limit; zinc coating",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

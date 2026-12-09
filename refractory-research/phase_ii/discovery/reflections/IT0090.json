@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.105 [0.079-0.132] against 0.100: radiation is gone but connected walls conduct 0.051.",
+ "lessons": [
+  {
+   "text": "Foams: a hobby geopolymer foam (0.5 mm cells, 300 kg/m3) gives 0.19 at 816 C, like insulating firebrick; even an ideal foam with 5 um cells gives 0.105 because 10 vol% of connected wall conducts 0.05. A foam would need cells near 1 um and walls of a few vol%, which no foaming process gives. The easy sodium-silicate foam softens near 600 C.",
+   "scope": "FOAM",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "none"
+}

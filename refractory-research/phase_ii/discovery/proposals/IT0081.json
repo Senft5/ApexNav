@@ -1,0 +1,83 @@
+{
+ "candidate": {
+  "name": "Owner's kiln: plain diatomite wall and floor, blanket lid doubled to 100 mm",
+  "lineage": "KILN",
+  "category": "kiln",
+  "form": "cylindrical kiln",
+  "processing": [
+   "pour and tap",
+   "second blanket layer on lid"
+  ],
+  "unknowns": [
+   "pot wall (10 mm terracotta) neglected",
+   "lid construction assumed: 50 mm blanket",
+   "element leads and lid gap not modelled"
+  ],
+  "parents": [
+   "KILN-002-d496b9"
+  ],
+  "kiln": {
+   "r_chamber_mm": 130,
+   "height_mm": 280,
+   "wall": [
+    {
+     "name": "DE",
+     "thickness_mm": 55,
+     "material": {
+      "solids": {
+       "DE": 1.0
+      },
+      "bulk_density": 150,
+      "bond": "loose"
+     }
+    }
+   ],
+   "lid": [
+    {
+     "name": "blanket lid",
+     "thickness_mm": 100,
+     "component": "RCF_BLANKET_128"
+    }
+   ],
+   "floor": [
+    {
+     "name": "DE",
+     "thickness_mm": 60,
+     "material": {
+      "solids": {
+       "DE": 1.0
+      },
+      "bulk_density": 150,
+      "bond": "loose"
+     }
+    }
+   ],
+   "t_hot_C": 816,
+   "power_W": 1300
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [],
+   "steps": 2,
+   "active_hours": 0.5,
+   "elapsed_hours": 0.5,
+   "skill": 0,
+   "hazard": 1,
+   "min_purchase_usd": 40,
+   "process_kWh_per_L": 0.0,
+   "install": 0,
+   "maintenance": 0,
+   "durability": 2
+  }
+ },
+ "operator": "localise_function",
+ "hypothesis": "Doubling the lid saves as much as opacifying the whole fill, for less money.",
+ "forecast": {
+  "Q_W": 455,
+  "usd_total": 14.6,
+  "expected_failure_mode": "none",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

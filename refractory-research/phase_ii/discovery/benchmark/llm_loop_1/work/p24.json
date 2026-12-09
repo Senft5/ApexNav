@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT39.2 ATG10 FS10.8 CHR40 loose 275 (FS cut to fit)", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-023-b1f85a"],
+   "material": {"solids": {"AT": 0.40, "ATG": 0.10, "FS": 0.10, "CHR": 0.40}, "bulk_density": 275, "bond": "loose"}},
+ "operator": "substitute_precursor",
+ "hypothesis": "If particle size (ATG d50 1 um vs AT 3 um) affects the pore model beyond BET, 10% ATG could beat the 0.8% FS it displaces; otherwise expect ~0.0003 worse.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.0605, "k816_low": 0.0458, "k816_high": 0.0763, "cost_per_L": 0.985, "expected_failure_mode": "ATG equivalent to AT at equal BET (lesson L021), so the lost FS costs ~0.0003", "confidence": "medium"},
+ "retrieved_lessons": ["L021", "L026"]}

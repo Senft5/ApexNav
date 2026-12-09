@@ -1,0 +1,32 @@
+{
+ "candidate": {
+  "name": "Refractory-fibre blanket 128 (reference)",
+  "lineage": "REF",
+  "category": "dry_body",
+  "form": "blanket",
+  "processing": [
+   "buy; wrap"
+  ],
+  "unknowns": [],
+  "parents": [],
+  "material": {
+   "solids": {
+    "GF": 1.0
+   },
+   "bulk_density": 128,
+   "bond": "loose"
+  }
+ },
+ "operator": "seed",
+ "hypothesis": "Reference. Fibre blanket 128: vendor 0.19 at 800 C; radiation ~60 % of the total.",
+ "forecast": {
+  "k816_mid": 0.2,
+  "k816_low": 0.17,
+  "k816_high": 0.23,
+  "cost_per_L": 1.17,
+  "expected_failure_mode": "radiation",
+  "confidence": "high"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": []
+}

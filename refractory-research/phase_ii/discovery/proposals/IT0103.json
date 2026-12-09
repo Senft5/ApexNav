@@ -1,0 +1,39 @@
+{
+ "candidate": {
+  "name": "Precipitated silica + 30 % zircon, tamped 300 kg/m3",
+  "lineage": "XERO",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "blend",
+   "tamp"
+  ],
+  "unknowns": [
+   "precipitated silica shrinks from about 800 C (precursors.csv)",
+   "retail price found is $10.8/kg, above the table value (X15)"
+  ],
+  "parents": [
+   "XERO-001-6ea217"
+  ],
+  "material": {
+   "solids": {
+    "PS": 0.7,
+    "ZR": 0.3
+   },
+   "bulk_density": 300,
+   "bond": "loose"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "The cheap cousin of fumed silica: about 0.075 if it survived, but its limit is 800 C.",
+ "forecast": {
+  "k816_mid": 0.075,
+  "k816_low": 0.055,
+  "k816_high": 0.1,
+  "cost_per_L": 2.0,
+  "expected_failure_mode": "service limit 800 C",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

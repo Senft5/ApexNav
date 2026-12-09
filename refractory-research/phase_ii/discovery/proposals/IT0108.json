@@ -1,0 +1,137 @@
+{
+ "candidate": {
+  "name": "Owner's kiln: 20 mm aligned vermiculite sheet on the pot + 35 mm diatomite, diatomite floor, blanket lid",
+  "lineage": "KILN",
+  "category": "kiln",
+  "form": "cylindrical kiln",
+  "processing": [
+   "wrap 20 mm of sheet round the pot",
+   "pour diatomite"
+  ],
+  "unknowns": [
+   "pot wall neglected",
+   "lid construction assumed",
+   "aligned vermiculite sheet is unmeasured (L3)"
+  ],
+  "parents": [
+   "KILN-002-d496b9",
+   "LAM-004-c35392"
+  ],
+  "kiln": {
+   "r_chamber_mm": 130,
+   "height_mm": 280,
+   "t_hot_C": 816,
+   "power_W": 1300,
+   "wall": [
+    {
+     "name": "mat",
+     "thickness_mm": 20,
+     "arch": {
+      "type": "lamellar",
+      "sheet": {
+       "t_um": 0.5,
+       "through": "mica_through",
+       "inplane": "exfoliated_inplane",
+       "absorb": [
+        0.3,
+        0.2,
+        0.1
+       ]
+      },
+      "gap_um": 2.8,
+      "path": {
+       "L_um": [
+        1000,
+        500,
+        250
+       ],
+       "contact_nm": null
+      },
+      "misalign_deg": [
+       5,
+       12,
+       25
+      ],
+      "t_limit_C": 1050,
+      "t_limit_basis": "precursors.csv VM",
+      "ingredients": [
+       {
+        "name": "exfoliated vermiculite",
+        "kg_per_kg_body": 1.0,
+        "usd_kg": [
+         1.8,
+         2.6,
+         3.5
+        ],
+        "basis": "precursors.csv VM"
+       }
+      ],
+      "evidence": {
+       "structure": "assumed: lamella thickness, gap and alignment",
+       "stability": "sourced: vendor boards to 1000-1100 C",
+       "price": "sourced: precursors.csv"
+      }
+     }
+    },
+    {
+     "name": "DE",
+     "thickness_mm": 35,
+     "material": {
+      "solids": {
+       "DE": 1.0
+      },
+      "bulk_density": 150,
+      "bond": "loose"
+     }
+    }
+   ],
+   "lid": [
+    {
+     "name": "blanket lid",
+     "thickness_mm": 50,
+     "component": "RCF_BLANKET_128"
+    }
+   ],
+   "floor": [
+    {
+     "name": "DE",
+     "thickness_mm": 60,
+     "material": {
+      "solids": {
+       "DE": 1.0
+      },
+      "bulk_density": 150,
+      "bond": "loose"
+     }
+    }
+   ]
+  },
+  "build": {
+   "build_class": "passive_architecture",
+   "equipment": [
+    "blender",
+    "cloth filter"
+   ],
+   "steps": 8,
+   "active_hours": 6,
+   "elapsed_hours": 72,
+   "skill": 1,
+   "hazard": 1,
+   "min_purchase_usd": 60,
+   "process_kWh_per_L": 0.2,
+   "install": 2,
+   "maintenance": 0,
+   "durability": null
+  }
+ },
+ "operator": "localise_function",
+ "hypothesis": "Putting the dearer sheet only on the hot face buys about half of K7's wall saving for a fifth of the sheet.",
+ "forecast": {
+  "Q_W": 419,
+  "usd_total": 14,
+  "expected_failure_mode": "small saving if the sheet under-performs",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

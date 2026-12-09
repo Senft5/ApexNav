@@ -1,0 +1,13 @@
+{
+ "outcome": "refuted",
+ "cause": "0.296 [0.174-0.706] against 0.216: with emissivity 0.65 and 1 mm gaps radiation is 0.148 and gas plus spacer contacts another 0.148. The test value I had seen used a lower emissivity.",
+ "lessons": [
+  {
+   "text": "A stainless foil stack in air with 1 mm gaps gives about 0.30 at 816 C at $10/L: oxidised foil is a poor mirror and the gaps conduct like free air. Radiation-shield stacks belong in vacuum.",
+   "scope": "LAM",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "none"
+}

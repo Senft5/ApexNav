@@ -1,0 +1,233 @@
+{
+ "fronts": {
+  "bonded_body": {
+   "front": [
+    {
+     "id": "FS-010-4e2f37",
+     "name": "Fumed silica 20 / kaolin 47 / zircon opacifier 30 / fibre 3, pressed 430",
+     "x": 3.531,
+     "y": 0.0784,
+     "k816_mid": 0.0509,
+     "acceptable": true,
+     "n_flags": 2
+    },
+    {
+     "id": "FS-011-4dfd1d",
+     "name": "Fumed silica 30 / kaolin 37 / zircon opacifier 30 / fibre 3, pressed 400",
+     "x": 4.138,
+     "y": 0.0769,
+     "k816_mid": 0.0463,
+     "acceptable": true,
+     "n_flags": 2
+    }
+   ],
+   "n_evaluated": 14,
+   "n_acceptable": 4
+  },
+  "dry_body": {
+   "front": [
+    {
+     "id": "REF-001-a0bf22",
+     "name": "Loose coarse perlite 128 (reference)",
+     "x": 0.194,
+     "y": 0.1888,
+     "k816_mid": 0.1573,
+     "acceptable": true,
+     "n_flags": 1
+    },
+    {
+     "id": "RAD-003-eb402e",
+     "name": "Loose exfoliated vermiculite 100 kg/m3",
+     "x": 0.268,
+     "y": 0.173,
+     "k816_mid": 0.1442,
+     "acceptable": true,
+     "n_flags": 2
+    },
+    {
+     "id": "DE-001-8a659f",
+     "name": "Loose natural diatomite 150 (measured anchor, NBS 1963)",
+     "x": 0.27,
+     "y": 0.1611,
+     "k816_mid": 0.1343,
+     "acceptable": true,
+     "n_flags": 1
+    },
+    {
+     "id": "DE-002-4f9c74",
+     "name": "Loose DE + 10 % chromite flour (absorbing spinel), 170 kg/m3",
+     "x": 0.437,
+     "y": 0.1306,
+     "k816_mid": 0.1088,
+     "acceptable": true,
+     "n_flags": 4
+    },
+    {
+     "id": "DE-008-3579d6",
+     "name": "Loose DE + 30 % zircon opacifier (glaze grade, ~1.5 um)",
+     "x": 0.814,
+     "y": 0.119,
+     "k816_mid": 0.0987,
+     "acceptable": true,
+     "n_flags": 3
+    },
+    {
+     "id": "DE-010-1c66c5",
+     "name": "Loose DE + 30 % hematite sized 1-3 um (hypothetical grade, what-if)",
+     "x": 0.817,
+     "y": 0.1119,
+     "k816_mid": 0.092,
+     "acceptable": true,
+     "n_flags": 3
+    },
+    {
+     "id": "DE-006-604759",
+     "name": "Loose DE + 40 % chromite (edge of validated loading)",
+     "x": 1.169,
+     "y": 0.1079,
+     "k816_mid": 0.0887,
+     "acceptable": true,
+     "n_flags": 4
+    }
+   ],
+   "n_evaluated": 46,
+   "n_acceptable": 21
+  },
+  "whole_wall": {
+   "front": [
+    {
+     "id": "SYS-017-2e3091",
+     "name": "Plain loose natural DE, single layer 100 mm (no opacifier)",
+     "x": 32.964,
+     "y": 122.09,
+     "q_mid": 610.156,
+     "acceptable": true,
+     "n_flags": 1
+    },
+    {
+     "id": "SYS-018-4eb642",
+     "name": "Plain loose natural DE 50 mm (user's 2-inch gap)",
+     "x": 32.964,
+     "y": 122.09,
+     "q_mid": 1189.672,
+     "acceptable": true,
+     "n_flags": 1
+    },
+    {
+     "id": "SYS-003-037c93",
+     "name": "Opacified loose DE, single layer 100 mm",
+     "x": 47.747,
+     "y": 109.372,
+     "q_mid": 548.379,
+     "acceptable": true,
+     "n_flags": 3
+    },
+    {
+     "id": "SYS-012-08c728",
+     "name": "Opacified loose DE 50 mm (user's 2-inch gap)",
+     "x": 47.747,
+     "y": 109.372,
+     "q_mid": 1068.444,
+     "acceptable": true,
+     "n_flags": 3
+    },
+    {
+     "id": "SYS-019-45bee4",
+     "name": "DE + 30 % zircon opacifier, single layer 100 mm",
+     "x": 86.909,
+     "y": 106.749,
+     "q_mid": 535.368,
+     "acceptable": true,
+     "n_flags": 3
+    },
+    {
+     "id": "SYS-015-becdfc",
+     "name": "DE/30 % chromite single layer 100 mm",
+     "x": 87.662,
+     "y": 101.715,
+     "q_mid": 510.35,
+     "acceptable": true,
+     "n_flags": 3
+    },
+    {
+     "id": "SYS-016-215cfe",
+     "name": "DE/30 % chromite 50 mm (user's 2-inch gap)",
+     "x": 87.662,
+     "y": 101.715,
+     "q_mid": 993.632,
+     "acceptable": true,
+     "n_flags": 3
+    }
+   ],
+   "n_evaluated": 19,
+   "n_acceptable": 10
+  },
+  "non_air": {
+   "front": [
+    {
+     "id": "NONAIR-003-7d478c",
+     "name": "Loose DE + 10 % chromite at 10 hPa",
+     "x": 0.437,
+     "y": 0.0619,
+     "k816_mid": 0.0483,
+     "acceptable": true,
+     "n_flags": 5
+    }
+   ],
+   "n_evaluated": 3,
+   "n_acceptable": 2
+  },
+  "architecture": {
+   "front": [
+    {
+     "id": "FELT-001-f368c9",
+     "name": "Ceramic-fibre blanket compressed from 128 to 256 kg/m3",
+     "x": 1.869,
+     "y": 0.1875,
+     "k816_mid": 0.15,
+     "acceptable": true,
+     "n_flags": 0
+    }
+   ],
+   "n_evaluated": 22,
+   "n_acceptable": 1
+  },
+  "kiln": {
+   "front": [],
+   "n_evaluated": 0,
+   "n_acceptable": 0
+  }
+ },
+ "threshold_table": [
+  {
+   "k816_conservative_max": 0.05,
+   "cheapest_id": null,
+   "cost_per_L": null
+  },
+  {
+   "k816_conservative_max": 0.08,
+   "cheapest_id": "FS-010-4e2f37",
+   "cost_per_L": 3.531
+  },
+  {
+   "k816_conservative_max": 0.1,
+   "cheapest_id": "FS-010-4e2f37",
+   "cost_per_L": 3.531
+  },
+  {
+   "k816_conservative_max": 0.12,
+   "cheapest_id": "DE-008-3579d6",
+   "cost_per_L": 0.814
+  },
+  {
+   "k816_conservative_max": 0.15,
+   "cheapest_id": "DE-002-4f9c74",
+   "cost_per_L": 0.437
+  },
+  {
+   "k816_conservative_max": 0.2,
+   "cheapest_id": "REF-001-a0bf22",
+   "cost_per_L": 0.194
+  }
+ ]
+}

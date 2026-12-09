@@ -1,0 +1,13 @@
+{
+ "outcome": "not_evaluable",
+ "cause": "Proposal error: 520 kg/m3 is below the 661 kg/m3 loose density of this blend.",
+ "lessons": [
+  {
+   "text": "Check the blended loose density before proposing a poured powder: kaolin + 30 % zircon pours at about 660 kg/m3, calcined alumina hydrate + 30 % zircon at about 1150 kg/m3.",
+   "scope": "process",
+   "confidence": "high",
+   "supersedes": []
+  }
+ ],
+ "next": "re-propose at 670 kg/m3"
+}

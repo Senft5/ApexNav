@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "Re-evaluated with model 1.2 (unchanged: 0.187). Before the next round I closed a loophole in model 1.1: it pooled the surface area of all ingredients, so a little fine powder mixed into perlite or DE would have been credited with subdividing ALL the pore space, including closed perlite cells and voids it cannot fill. Model 1.2 derives the structure: grains keep their own pores, fines count only at >= 0.8 x their loose density, and the unfilled inter-grain volume stays as grain-scale voids.",
+ "lessons": [
+  {
+   "text": "Evaluator guard (model 1.2): fines mixed into coarse grains only help where they actually fill the inter-grain space at about their own loose density; partial fills leave grain-scale voids. Proposals must state the fill, and the result reports the unfilled volume.",
+   "scope": "global",
+   "confidence": "high",
+   "supersedes": []
+  }
+ ],
+ "next": "Run mixed bodies under 1.2 only."
+}

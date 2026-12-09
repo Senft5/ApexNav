@@ -1,0 +1,6 @@
+{
+ "outcome": "inconclusive",
+ "cause": "Model 1.4 now says 0.144 where 1.1 said 0.309; the unopened snippet implies ~0.17. Two model versions differ by 2x: this is not knowledge. Vermiculite stays unranked.",
+ "lessons": [],
+ "next": "Measure."
+}

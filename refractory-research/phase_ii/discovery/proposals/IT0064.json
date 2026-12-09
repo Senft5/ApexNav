@@ -1,0 +1,43 @@
+{
+ "candidate": {
+  "name": "Attapulgite + 30 % red iron oxide at 3 um",
+  "lineage": "RAD",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "hematite absorption below 8 um taken as zero (conservative)"
+  ],
+  "parents": [
+   "CLAY-015-cfe6ab"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.7,
+    "FE": 0.3
+   },
+   "bulk_density": 480,
+   "bond": "loose",
+   "optics_override": {
+    "FE": "mie:Fe2O3_k0:3.0"
+   }
+  }
+ },
+ "operator": "change_grade",
+ "hypothesis": "3 um is past the scattering optimum for the 2-4 um band: expect a little worse than 1 um, 0.079 [0.062-0.096].",
+ "forecast": {
+  "k816_mid": 0.079,
+  "k816_low": 0.062,
+  "k816_high": 0.096,
+  "cost_per_L": 1.03,
+  "expected_failure_mode": "none",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L043"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "outcome": "partly",
+ "cause": "535 [431-639] W/m2 at $81/m2 against a forecast of 620. Zircon trims the 600 W/m2 thickness from 122 to 107 mm and triples the cost ($87 against $33/m2).",
+ "lessons": [
+  {
+   "text": "At wall level a 30 % zircon opacifier in DE saves 15 mm of thickness for $54/m2 more. Where space allows, extra plain DE is the cheaper way to cut loss; opacifier is worth buying only when the gap is fixed and small.",
+   "scope": "SYS",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "none"
+}

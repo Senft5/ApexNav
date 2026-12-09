@@ -1,0 +1,97 @@
+{
+ "candidate": {
+  "name": "What-if: 60 nm needles at 12 vol%, silica-like solid, 30 % zircon (what a needle felt needs to reach the target)",
+  "lineage": "NEEDLE",
+  "category": "architecture",
+  "form": "hypothetical",
+  "processing": [
+   "not a recipe: a bound"
+  ],
+  "unknowns": [
+   "no cheap atmospheric route to a set 60 nm needle network is known"
+  ],
+  "parents": [
+   "NEEDLE-001-136a53"
+  ],
+  "arch": {
+   "type": "needle_network",
+   "green": {
+    "d_nm": 60,
+    "phi": 0.12,
+    "solid": "ettringite"
+   },
+   "fired": {
+    "solid": "silica_glass",
+    "mass_yield": 1.0,
+    "lateral_keep": 1.0
+   },
+   "shrink_linear": [
+    0.0,
+    0.02,
+    0.05
+   ],
+   "junction": "bonded",
+   "dried_from_water": false,
+   "opacifier": {
+    "ZR": 0.3
+   },
+   "t_limit_C": 1000,
+   "t_limit_basis": "assumed",
+   "ingredients": [
+    {
+     "name": "hypothetical needle solid",
+     "kg_per_kg_body": 0.7,
+     "usd_kg": [
+      2.0,
+      5.0,
+      10.0
+     ],
+     "basis": "assumed"
+    },
+    {
+     "name": "zircon flour",
+     "kg_per_kg_body": 0.3,
+     "usd_kg": [
+      7.0,
+      9.0,
+      12.0
+     ],
+     "basis": "precursors.csv ZR"
+    }
+   ],
+   "evidence": {
+    "structure": "assumed",
+    "stability": "assumed",
+    "price": "assumed"
+   }
+  },
+  "build": {
+   "build_class": "specialized_manufacturing",
+   "equipment": [
+    "unknown process"
+   ],
+   "steps": 7,
+   "active_hours": 3,
+   "elapsed_hours": 96,
+   "skill": 3,
+   "hazard": 1,
+   "min_purchase_usd": 60,
+   "process_kWh_per_L": 0.4,
+   "install": 1,
+   "maintenance": 0,
+   "durability": null
+  }
+ },
+ "operator": "change_particle_geometry",
+ "hypothesis": "Needles 2.5 times finer give 0.44 um pores: gas about 0.02, junction conduction 0.03, radiation 0.03: about 0.08. So the needle route needs sub-100 nm needles of a poorly conducting solid; ettringite and oxysulfate whiskers are too coarse.",
+ "forecast": {
+  "k816_mid": 0.08,
+  "k816_low": 0.06,
+  "k816_high": 0.11,
+  "cost_per_L": 1.2,
+  "expected_failure_mode": "no known route",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

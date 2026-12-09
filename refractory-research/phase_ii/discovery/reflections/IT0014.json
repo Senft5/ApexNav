@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.077 [0.053-0.103] at $0.37/L vs forecast 0.074 at $0.42/L. Chromite at 10 % does the job of 15 % hematite. This is the cheapest candidate with a centre under 0.08. Both key properties (needle dispersion after milling; chromite hot optics) are unmeasured.",
+ "lessons": [
+  {
+   "text": "Attapulgite 90 / chromite 10 at 450 kg/m3: 0.077 centre, 0.103 conservative, $0.37/L (range 0.22-0.81). Cheapest sub-0.08-centre candidate; conservative case misses 0.08.",
+   "scope": "CLAY",
+   "confidence": "low",
+   "supersedes": []
+  }
+ ],
+ "next": "Probe density and a small fumed-silica dose."
+}

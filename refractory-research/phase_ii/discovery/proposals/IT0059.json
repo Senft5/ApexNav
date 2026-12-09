@@ -1,0 +1,43 @@
+{
+ "candidate": {
+  "name": "Attapulgite + 30 % chromite, chromite as sold at ~10 um (325-mesh class)",
+  "lineage": "RAD",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "chromite optics (proxy)"
+  ],
+  "parents": [
+   "CLAY-012-acabf1"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.7,
+    "CHR": 0.3
+   },
+   "bulk_density": 500,
+   "bond": "loose",
+   "optics_override": {
+    "CHR": "mie:Fe3O4:10.0"
+   }
+  }
+ },
+ "operator": "change_grade",
+ "hypothesis": "Geometric optics: extinction per kg scales as 1/d. At 10 um chromite has ~1/5 the extinction, so radiation rises from 0.006 to ~0.03: expect 0.098 [0.078-0.120]. If so, unmilled chromite flour is worth little.",
+ "forecast": {
+  "k816_mid": 0.098,
+  "k816_low": 0.078,
+  "k816_high": 0.12,
+  "cost_per_L": 0.54,
+  "expected_failure_mode": "coarse opacifier",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L042"
+ ]
+}

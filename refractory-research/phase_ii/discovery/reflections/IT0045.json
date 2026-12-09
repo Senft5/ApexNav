@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "1069 [864-1271] W/m2 at 50 mm vs forecast 1100.",
+ "lessons": [
+  {
+   "text": "In a 50 mm (2-inch) gap at 816 C, opacified loose DE passes ~1070 [860-1270] W/m2 and loose perlite ~1980 [1790-2160] W/m2: the DE fill roughly halves the wall loss for ~$5/m2 more.",
+   "scope": "SYS",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "none"
+}

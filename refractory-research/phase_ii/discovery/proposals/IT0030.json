@@ -1,0 +1,42 @@
+{
+ "candidate": {
+  "name": "Fumed silica 35 / gel attapulgite 50 / hematite 12 / fibre 3, pressed 360 kg/m3",
+  "lineage": "FS",
+  "category": "bonded_body",
+  "form": "dry-pressed tile",
+  "processing": [
+   "blend",
+   "press"
+  ],
+  "unknowns": [
+   "dispersion"
+  ],
+  "parents": [
+   "FS-003-c6497e"
+  ],
+  "material": {
+   "solids": {
+    "FS": 0.35,
+    "ATG": 0.5,
+    "FE": 0.12,
+    "GF": 0.03
+   },
+   "bulk_density": 360,
+   "bond": "pressed"
+  }
+ },
+ "operator": "adjust_blend",
+ "hypothesis": "Push FS-003 a little further for margin on the conservative case: expect 0.054 [0.039-0.075] at ~$3.4/L.",
+ "forecast": {
+  "k816_mid": 0.054,
+  "k816_low": 0.039,
+  "k816_high": 0.075,
+  "cost_per_L": 3.4,
+  "expected_failure_mode": "cost",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L018"
+ ]
+}

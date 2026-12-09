@@ -1,0 +1,6 @@
+{
+ "outcome": "refuted",
+ "cause": "0.198 against 0.130: 5 um fibres with 30 % shot scatter far less than I assumed (radiation 0.113), and the limit is 750 C.",
+ "lessons": [],
+ "next": "none"
+}

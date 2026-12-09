@@ -1,0 +1,23 @@
+MgCO3 = MgO + CO2        p=1 bar                      T_eq =    675 K =   402 C
+MgCO3 = MgO + CO2        p=0.02 bar                   T_eq =    566 K =   293 C
+MgCO3 = MgO + CO2        p=4.2e-4 bar (CO2 in air)    T_eq =    489 K =   216 C
+Mg(OH)2 = MgO + H2O      p=1 bar                      T_eq =    542 K =   269 C
+Mg(OH)2 = MgO + H2O      p=0.02 bar (humid air)       T_eq =    443 K =   170 C
+Mg(OH)2 = MgO + H2O      p=4.2e-4 bar                 T_eq =    376 K =   103 C
+Ca(OH)2 = CaO + H2O      p=1 bar                      T_eq =    794 K =   521 C
+Ca(OH)2 = CaO + H2O      p=0.02 bar (humid air)       T_eq =    633 K =   360 C
+Ca(OH)2 = CaO + H2O      p=4.2e-4 bar                 T_eq =    530 K =   257 C
+MgO + SiO2 = MgSiO3        T=  298.1 K  drG =    -36.6 kJ/mol
+MgO + SiO2 = MgSiO3        T=  800.0 K  drG =    -35.7 kJ/mol
+MgO + SiO2 = MgSiO3        T= 1100.0 K  drG =    -34.3 kJ/mol
+2MgO + SiO2 = Mg2SiO4      T=  298.1 K  drG =    -63.5 kJ/mol
+2MgO + SiO2 = Mg2SiO4      T=  800.0 K  drG =    -63.1 kJ/mol
+2MgO + SiO2 = Mg2SiO4      T= 1100.0 K  drG =    -62.1 kJ/mol
+MgSiO3 + MgO = Mg2SiO4     T=  298.1 K  drG =    -26.9 kJ/mol
+MgSiO3 + MgO = Mg2SiO4     T=  800.0 K  drG =    -27.4 kJ/mol
+MgSiO3 + MgO = Mg2SiO4     T= 1100.0 K  drG =    -27.8 kJ/mol
+SiC + 2O2 = SiO2 + CO2     T=  298.1 K  drG =  -1181.7 kJ/mol
+SiC + 2O2 = SiO2 + CO2     T=  800.0 K  drG =  -1096.0 kJ/mol
+SiC + 2O2 = SiO2 + CO2     T= 1100.0 K  drG =  -1046.1 kJ/mol
+MgO + H2O(g, 0.016 bar) = Mg(OH)2 at 298 K: drG = -25.9 kJ/mol
+CaO + H2O(g, 0.016 bar) = Ca(OH)2 at 298 K: drG = -56.1 kJ/mol

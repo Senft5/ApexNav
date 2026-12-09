@@ -1,0 +1,74 @@
+pure opacifier e_R (m2/kg) at 1089 K by d50 (um):
+  TiO2               0.25:9 0.5:40 1.0:151 1.5:242 2.0:266 3.0:215 4.0:156 6.0:92 10.0:47 20.0:19 45.0:8
+  SiC_crystal        0.25:5 0.5:19 1.0:86 1.5:203 2.0:287 3.0:271 4.0:203 6.0:122 10.0:63 20.0:26 45.0:10
+  SiC_crystal_k0.05  0.25:30 0.5:62 1.0:163 1.5:279 2.0:339 3.0:292 4.0:216 6.0:131 10.0:69 20.0:31 45.0:13
+  SiC                0.25:24 0.5:102 1.0:331 1.5:454 2.0:454 3.0:323 4.0:225 6.0:132 10.0:69 20.0:30 45.0:12
+  Fe2O3              0.25:18 0.5:43 1.0:131 1.5:209 2.0:230 3.0:183 4.0:133 6.0:80 10.0:42 20.0:19 45.0:8
+  Fe2O3_k0           0.25:4 0.5:28 1.0:122 1.5:204 2.0:228 3.0:181 4.0:130 6.0:76 10.0:39 20.0:16 45.0:6
+  Fe3O4              0.25:167 0.5:251 1.0:384 1.5:381 2.0:317 3.0:205 4.0:142 6.0:84 10.0:44 20.0:20 45.0:8
+  zircon_assumed     0.25:3 0.5:22 1.0:86 1.5:143 2.0:173 3.0:165 4.0:129 6.0:78 10.0:38 20.0:15 45.0:6
+  Al2O3              0.25:0 0.5:0 1.0:0 1.5:0 2.0:133 3.0:134 4.0:117 6.0:83 10.0:48 20.0:22 45.0:10
+fumed_silica_matrix_rayleigh 473.15 0.052
+fumed_silica_matrix_rayleigh 673.15 0.004
+fumed_silica_matrix_rayleigh 873.15 0.001
+fumed_silica_matrix_rayleigh 1089.15 0.0
+fumed_silica_matrix_rayleigh 1273.15 0.0
+silica_fume_spheres_0.15um 473.15 1.986
+silica_fume_spheres_0.15um 673.15 1.234
+silica_fume_spheres_0.15um 873.15 1.204
+silica_fume_spheres_0.15um 1089.15 1.393
+silica_fume_spheres_0.15um 1273.15 1.652
+silica_fume_spheres_0.30um 473.15 6.134
+silica_fume_spheres_0.30um 673.15 5.02
+silica_fume_spheres_0.30um 873.15 5.546
+silica_fume_spheres_0.30um 1089.15 6.894
+silica_fume_spheres_0.30um 1273.15 8.478
+mixtures at 1089 K:
+  mix_in_fumed   TiO2               d=1.0  w=0.2 eR=50.64
+  mix_in_fumed   TiO2               d=1.0  w=0.3 eR=69.78
+  mix_in_fumed   TiO2               d=2.0  w=0.2 eR=68.23
+  mix_in_fumed   TiO2               d=2.0  w=0.3 eR=98.96
+  mix_in_fumed   TiO2               d=0.25 w=0.2 eR=3.51
+  mix_in_fumed   TiO2               d=0.25 w=0.3 eR=4.82
+  mix_in_fumed   SiC_crystal        d=2.0  w=0.2 eR=96.47
+  mix_in_fumed   SiC_crystal        d=2.0  w=0.3 eR=138.61
+  mix_in_fumed   SiC_crystal        d=4.0  w=0.2 eR=45.38
+  mix_in_fumed   SiC_crystal        d=4.0  w=0.3 eR=67.05
+  mix_in_fumed   SiC_crystal_k0.05  d=4.0  w=0.2 eR=46.98
+  mix_in_fumed   SiC_crystal_k0.05  d=4.0  w=0.3 eR=69.53
+  mix_in_fumed   Fe2O3_k0           d=1.0  w=0.2 eR=48.83
+  mix_in_fumed   Fe2O3_k0           d=1.0  w=0.3 eR=66.1
+  mix_in_fumed   Fe2O3              d=1.0  w=0.2 eR=51.82
+  mix_in_fumed   Fe2O3              d=1.0  w=0.3 eR=70.61
+  mix_in_fumed   Fe2O3_k0           d=0.3  w=0.2 eR=4.87
+  mix_in_fumed   Fe2O3_k0           d=0.3  w=0.3 eR=6.57
+  mix_in_fumed   Fe3O4              d=1.0  w=0.2 eR=101.7
+  mix_in_fumed   Fe3O4              d=1.0  w=0.3 eR=146.22
+  mix_in_fumed   zircon_assumed     d=1.5  w=0.2 eR=40.43
+  mix_in_fumed   zircon_assumed     d=1.5  w=0.3 eR=56.51
+  mix_in_fumed   zircon_assumed     d=5.0  w=0.2 eR=21.12
+  mix_in_fumed   zircon_assumed     d=5.0  w=0.3 eR=31.22
+  mix_in_SF0.15  TiO2               d=1.0  w=0.2 eR=51.13
+  mix_in_SF0.15  TiO2               d=1.0  w=0.3 eR=70.16
+  mix_in_SF0.15  TiO2               d=2.0  w=0.2 eR=70.8
+  mix_in_SF0.15  TiO2               d=2.0  w=0.3 eR=101.22
+  mix_in_SF0.15  TiO2               d=0.25 w=0.2 eR=4.2
+  mix_in_SF0.15  TiO2               d=0.25 w=0.3 eR=5.36
+  mix_in_SF0.15  SiC_crystal        d=2.0  w=0.2 eR=99.58
+  mix_in_SF0.15  SiC_crystal        d=2.0  w=0.3 eR=141.28
+  mix_in_SF0.15  SiC_crystal        d=4.0  w=0.2 eR=49.8
+  mix_in_SF0.15  SiC_crystal        d=4.0  w=0.3 eR=71.16
+  mix_in_SF0.15  SiC_crystal_k0.05  d=4.0  w=0.2 eR=51.23
+  mix_in_SF0.15  SiC_crystal_k0.05  d=4.0  w=0.3 eR=73.48
+  mix_in_SF0.15  Fe2O3_k0           d=1.0  w=0.2 eR=49.39
+  mix_in_SF0.15  Fe2O3_k0           d=1.0  w=0.3 eR=66.53
+  mix_in_SF0.15  Fe2O3              d=1.0  w=0.2 eR=52.42
+  mix_in_SF0.15  Fe2O3              d=1.0  w=0.3 eR=71.08
+  mix_in_SF0.15  Fe2O3_k0           d=0.3  w=0.2 eR=5.48
+  mix_in_SF0.15  Fe2O3_k0           d=0.3  w=0.3 eR=7.03
+  mix_in_SF0.15  Fe3O4              d=1.0  w=0.2 eR=103.46
+  mix_in_SF0.15  Fe3O4              d=1.0  w=0.3 eR=147.69
+  mix_in_SF0.15  zircon_assumed     d=1.5  w=0.2 eR=41.39
+  mix_in_SF0.15  zircon_assumed     d=1.5  w=0.3 eR=57.28
+  mix_in_SF0.15  zircon_assumed     d=5.0  w=0.2 eR=25.09
+  mix_in_SF0.15  zircon_assumed     d=5.0  w=0.3 eR=35.08

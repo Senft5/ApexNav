@@ -1,0 +1,87 @@
+{
+ "candidate": {
+  "name": "Hobby geopolymer foam (potassium-activated metakaolin + peroxide), 300 kg/m3, 0.5 mm cells",
+  "lineage": "FOAM",
+  "category": "architecture",
+  "form": "cast foam block",
+  "processing": [
+   "mix activator",
+   "add metakaolin",
+   "foam",
+   "cast",
+   "cure 3 days",
+   "dry",
+   "fire 650 C"
+  ],
+  "unknowns": [
+   "shrinkage 400-1200 C reported, not quantified",
+   "activator is caustic"
+  ],
+  "parents": [],
+  "arch": {
+   "type": "foam",
+   "solid": "fired_clay",
+   "bulk_density": 300,
+   "cell_um": 500,
+   "strut_frac": 0.8,
+   "walls": "opaque",
+   "t_limit_C": 900,
+   "t_limit_basis": "assumed from F13 (shrinks progressively)",
+   "ingredients": [
+    {
+     "name": "metakaolin",
+     "kg_per_kg_body": 0.6,
+     "usd_kg": [
+      1.0,
+      2.0,
+      4.5
+     ],
+     "basis": "precursors.csv MK"
+    },
+    {
+     "name": "potassium silicate solids",
+     "kg_per_kg_body": 0.4,
+     "usd_kg": [
+      6.0,
+      10.0,
+      16.0
+     ],
+     "basis": "assumed"
+    }
+   ],
+   "evidence": {
+    "structure": "sourced: F11 F12 snippets (259-350 kg/m3)",
+    "stability": "assumed",
+    "price": "assumed"
+   }
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [
+    "whisk or drill mixer"
+   ],
+   "steps": 6,
+   "active_hours": 2,
+   "elapsed_hours": 72,
+   "skill": 2,
+   "hazard": 2,
+   "min_purchase_usd": 90,
+   "process_kWh_per_L": 0.3,
+   "install": 1,
+   "maintenance": 0,
+   "durability": 1
+  }
+ },
+ "operator": "restart_family",
+ "hypothesis": "Half-millimetre cells: air conducts in full and radiation crosses each cell: about 0.21 at 816 C, the same as insulating firebrick.",
+ "forecast": {
+  "k816_mid": 0.21,
+  "k816_low": 0.16,
+  "k816_high": 0.27,
+  "cost_per_L": 1.6,
+  "expected_failure_mode": "radiation across large cells",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

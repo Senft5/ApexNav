@@ -1,0 +1,43 @@
+{
+ "candidate": {
+  "name": "Fumed silica 20 / attapulgite 50 / zircon opacifier 27 / fibre 3, pressed 430",
+  "lineage": "FS",
+  "category": "bonded_body",
+  "form": "dry-pressed tile or rammed fill",
+  "processing": [
+   "mill clay",
+   "dry blend with fibre opening",
+   "press"
+  ],
+  "unknowns": [
+   "zircon optical constants assumed"
+  ],
+  "parents": [
+   "FS-006-731c57"
+  ],
+  "material": {
+   "solids": {
+    "FS": 0.2,
+    "AT": 0.5,
+    "ZR": 0.27,
+    "GF": 0.03
+   },
+   "bulk_density": 430,
+   "bond": "pressed"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "Zircon opacifier is sold at 1-2 um for glazes. It is a pure scatterer with a lower index than hematite: expect 0.053 [0.037-0.074] at ~$3.2/L.",
+ "forecast": {
+  "k816_mid": 0.053,
+  "k816_low": 0.037,
+  "k816_high": 0.074,
+  "cost_per_L": 3.21,
+  "expected_failure_mode": "weaker scatterer; cost",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L045"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "outcome": "refuted",
+ "cause": "0.073 [0.055-0.107] against 0.105 (-30 %). I expected junction conduction to double with density. It did not, because a needle that loses 46 % of its mass as water keeps its outline but only 8 vol% of true solid remains at 329 kg/m3: the green needles set the pore size (0.56 um, gas 0.024) while the fired skeleton stays sparse.",
+ "lessons": [
+  {
+   "text": "Hydrate pseudomorph effect: needles of a water-rich hydrate (ettringite loses 46 % of its mass) cast at 20 vol% set a sub-micron pore size, and after firing leave only about 8 vol% of true solid. The model gives 0.073 [0.055-0.107] at 329 kg/m3 with 30 % zircon, better than the lean casting (0.103). Denser green, not leaner, is the direction for dehydrating needle bodies. Conditional: needle outline after 650-816 C and a uniform sub-micron pore structure are assumed; the needle model is not valid without opacifier (it over-states radiation of plain calcium-silicate board).",
+   "scope": "NEEDLE",
+   "confidence": "low",
+   "supersedes": []
+  }
+ ],
+ "next": "find a retail binder that really sets as an ettringite body"
+}

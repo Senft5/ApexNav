@@ -1,0 +1,13 @@
+basis,k816_max,cheapest,name,cost_per_L,cost_band
+conservative,0.05,none,,,
+conservative,0.08,FS-010-4e2f37,"Fumed silica 20 / kaolin 47 / zircon opacifier 30 / fibre 3, pressed 430",3.531,<= $4.0/L
+conservative,0.1,FS-010-4e2f37,"Fumed silica 20 / kaolin 47 / zircon opacifier 30 / fibre 3, pressed 430",3.531,<= $4.0/L
+conservative,0.12,DE-008-3579d6,"Loose DE + 30 % zircon opacifier (glaze grade, ~1.5 um)",0.814,<= $1.0/L
+conservative,0.15,DE-002-4f9c74,"Loose DE + 10 % chromite flour (absorbing spinel), 170 kg/m3",0.437,<= $0.5/L
+conservative,0.2,REF-001-a0bf22,Loose coarse perlite 128 (reference),0.194,<= $0.25/L
+central,0.05,FS-011-4dfd1d,"Fumed silica 30 / kaolin 37 / zircon opacifier 30 / fibre 3, pressed 400",4.138,> $4/L
+central,0.08,FS-010-4e2f37,"Fumed silica 20 / kaolin 47 / zircon opacifier 30 / fibre 3, pressed 430",3.531,<= $4.0/L
+central,0.1,DE-008-3579d6,"Loose DE + 30 % zircon opacifier (glaze grade, ~1.5 um)",0.814,<= $1.0/L
+central,0.12,DE-002-4f9c74,"Loose DE + 10 % chromite flour (absorbing spinel), 170 kg/m3",0.437,<= $0.5/L
+central,0.15,RAD-003-eb402e,Loose exfoliated vermiculite 100 kg/m3,0.268,<= $0.5/L
+central,0.2,REF-001-a0bf22,Loose coarse perlite 128 (reference),0.194,<= $0.25/L

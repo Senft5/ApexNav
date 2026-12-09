@@ -1,0 +1,38 @@
+{
+ "candidate": {
+  "name": "Light magnesia from gym chalk, tamped to 200 kg/m3, + 30 % zircon",
+  "lineage": "XERO",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "calcine chalk 600 C",
+   "blend with zircon",
+   "tamp"
+  ],
+  "unknowns": [
+   "surface area of MgO after 800-1000 C not found (X20)",
+   "re-hydrates in air"
+  ],
+  "parents": [],
+  "material": {
+   "solids": {
+    "MGC": 0.7,
+    "ZR": 0.3
+   },
+   "bulk_density": 200,
+   "bond": "loose"
+  }
+ },
+ "operator": "restart_family",
+ "hypothesis": "A bulky pseudomorph powder, opacified this time (IT0009 was not): about 0.10; but the chalk costs $17/kg and loses 57 % of its mass, so it costs more than fumed silica.",
+ "forecast": {
+  "k816_mid": 0.1,
+  "k816_low": 0.075,
+  "k816_high": 0.14,
+  "cost_per_L": 5.0,
+  "expected_failure_mode": "price of the chalk",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

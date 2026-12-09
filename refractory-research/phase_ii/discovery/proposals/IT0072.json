@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "name": "Fumed silica 30 / kaolin 37 / zircon opacifier 30 / fibre 3, pressed 400",
+  "lineage": "FS",
+  "category": "bonded_body",
+  "form": "dry-pressed tile",
+  "processing": [
+   "dry blend with fibre opening",
+   "press"
+  ],
+  "unknowns": [
+   "kaolin surface area after dehydroxylation",
+   "zircon optics assumed"
+  ],
+  "parents": [
+   "FS-009-4eb725"
+  ],
+  "material": {
+   "solids": {
+    "FS": 0.3,
+    "KA": 0.37,
+    "ZR": 0.3,
+    "GF": 0.03
+   },
+   "bulk_density": 400,
+   "bond": "pressed"
+  }
+ },
+ "operator": "adjust_blend",
+ "hypothesis": "More fumed silica to make up for the coarser extender: expect 0.056 [0.039-0.082] at ~$4.1/L - the price of Phase I's T1 again.",
+ "forecast": {
+  "k816_mid": 0.056,
+  "k816_low": 0.039,
+  "k816_high": 0.082,
+  "cost_per_L": 4.06,
+  "expected_failure_mode": "cost",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (after the independent audit)",
+ "retrieved_lessons": [
+  "L014",
+  "L045"
+ ]
+}

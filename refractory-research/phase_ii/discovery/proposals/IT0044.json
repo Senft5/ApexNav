@@ -1,0 +1,71 @@
+{
+ "candidate": {
+  "name": "Graded three-layer: 30 mm clay + 40 mm DE + 30 mm C-S-H floc",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "pack clay",
+   "pour DE",
+   "pack C-S-H floc outermost"
+  ],
+  "unknowns": [
+   "three layers in a 100 mm gap is fiddly"
+  ],
+  "parents": [
+   "SYS-005-c6f589",
+   "SYS-009-d5b343"
+  ],
+  "layers": [
+   {
+    "name": "AT+chromite",
+    "thickness_mm": 30,
+    "material": {
+     "solids": {
+      "AT": 0.9,
+      "CHR": 0.1
+     },
+     "bulk_density": 450,
+     "bond": "pressed"
+    }
+   },
+   {
+    "name": "DE+chromite",
+    "thickness_mm": 40,
+    "material": {
+     "solids": {
+      "DE": 0.9,
+      "CHR": 0.1
+     },
+     "bulk_density": 170,
+     "bond": "loose"
+    }
+   },
+   {
+    "name": "C-S-H + hematite",
+    "thickness_mm": 30,
+    "material": {
+     "solids": {
+      "CSI": 0.7,
+      "FE": 0.3
+     },
+     "bulk_density": 150,
+     "bond": "pressed",
+     "service_C": 600
+    }
+   }
+  ]
+ },
+ "operator": "merge_mechanisms",
+ "hypothesis": "C-S-H only where it is under 350 C. Expect interfaces ~600 and ~300 C and ~470 W/m2 at 100 mm, ~$38/m2: a few percent better than two layers, probably not worth a third material.",
+ "forecast": {
+  "q_W_m2": 470,
+  "usd_per_m2": 38,
+  "expected_failure_mode": "complexity",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L007"
+ ]
+}

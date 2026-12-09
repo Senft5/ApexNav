@@ -1,0 +1,90 @@
+{
+ "candidate": {
+  "name": "Relic-process alumina felt: rayon felt soaked in aluminium salt, burnt out (US 3,385,915)",
+  "lineage": "FELT",
+  "category": "architecture",
+  "form": "oxide replica felt",
+  "processing": [
+   "soak rayon felt in aluminium chloride solution",
+   "dry",
+   "burn out 400 C over 48 h",
+   "fire 800 C"
+  ],
+  "unknowns": [
+   "k never reported",
+   "density after 40-60 % linear shrinkage",
+   "strength"
+  ],
+  "parents": [
+   "FELT-002-bc6883"
+  ],
+  "arch": {
+   "type": "fibre_felt",
+   "fibre": {
+    "d_um": 6.0,
+    "solid": "transition_alumina",
+    "shot_frac": 0.0,
+    "opaque": false
+   },
+   "bulk_density": 130,
+   "orientation": "planar",
+   "t_limit_C": 1000,
+   "t_limit_basis": "assumed: transition alumina",
+   "ingredients": [
+    {
+     "name": "rayon felt",
+     "kg_per_kg_body": 2.0,
+     "usd_kg": [
+      8.0,
+      15.0,
+      30.0
+     ],
+     "basis": "assumed"
+    },
+    {
+     "name": "aluminium chloride",
+     "kg_per_kg_body": 2.6,
+     "usd_kg": [
+      5.0,
+      10.0,
+      20.0
+     ],
+     "basis": "assumed"
+    }
+   ],
+   "evidence": {
+    "structure": "sourced: K10 patent (OCR doubtful)",
+    "stability": "assumed",
+    "price": "assumed"
+   }
+  },
+  "build": {
+   "build_class": "specialized_manufacturing",
+   "equipment": [
+    "fume extraction"
+   ],
+   "steps": 7,
+   "active_hours": 4,
+   "elapsed_hours": 72,
+   "skill": 2,
+   "hazard": 3,
+   "min_purchase_usd": 150,
+   "process_kWh_per_L": 3.0,
+   "install": 1,
+   "maintenance": 0,
+   "durability": 1
+  }
+ },
+ "operator": "transform_precursor",
+ "hypothesis": "A white oxide replica of an organic felt is a coarse transparent felt: about 0.2, with HCl fumes and days of firing. Worse than bought blanket on every count.",
+ "forecast": {
+  "k816_mid": 0.2,
+  "k816_low": 0.15,
+  "k816_high": 0.26,
+  "cost_per_L": 6.0,
+  "expected_failure_mode": "radiation and hazard",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

@@ -1,0 +1,45 @@
+{
+ "candidate": {
+  "name": "Attapulgite 55 / fumed silica 10 / red iron oxide 35, loose at fill density 266",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "loose dry fill, tapped",
+  "processing": [
+   "mill clay",
+   "blend fumed silica and opacifier into the clay (high shear or long tumble)",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "mixing intimacy",
+   "settling",
+   "hematite size (assumed 1 um)"
+  ],
+  "parents": [
+   "CLAY-015-cfe6ab"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.55,
+    "FS": 0.1,
+    "FE": 0.35
+   },
+   "bulk_density": 266,
+   "bond": "loose"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "Chromium-free version with an opacifier sold fine: expect 0.064 [0.048-0.080] at ~$1.20/L.",
+ "forecast": {
+  "k816_mid": 0.064,
+  "k816_low": 0.048,
+  "k816_high": 0.08,
+  "cost_per_L": 1.2,
+  "expected_failure_mode": "loose fill settles; mixing intimacy",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (taking a lesson from benchmark arm llm_loop_2)",
+ "retrieved_lessons": [
+  "L043",
+  "L014"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "outcome": "refuted",
+ "cause": "569 [433-711] W/m2 vs forecast 480 (+19 %). I over-credited the tile: 20 mm at ~0.055 replaces 20 mm of DE at ~0.10, saving only ~0.16 m2K/W of ~1.5. Conservative: 95 mm, $74/m2 - twice the price of DE for 13 % less thickness.",
+ "lessons": [
+  {
+   "text": "A thin (20 mm) fumed-silica tile in front of DE cuts thickness only ~13 % and doubles cost. A premium hot face pays only where thickness is the binding constraint.",
+   "scope": "SYS",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "closed"
+}

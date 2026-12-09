@@ -1,0 +1,13 @@
+{
+ "outcome": "partly",
+ "cause": "0.046 [0.031-0.066] at $2.46/L vs forecast 0.050 [..0.068]. Direction and size as expected; the surrogate is 8 % better than my forecast, so per L021 I checked what carries it: radiation 0.010 rests on a specific extinction of ~290 m2/kg for chromite, which is what Mie theory gives for 2 um absorbing grains. Chromite flour is sold from 200 mesh (75 um) to 2500 mesh (5 um) (branch D): 2 um is an assumption about milling, not a property of the product.",
+ "lessons": [
+  {
+   "text": "Every chromite result so far assumes 2 um grains (specific extinction ~290 m2/kg). Commercial chromite flour is 5-75 um. The chromite lineage is only as good as the milling; test coarser grades before recommending it.",
+   "scope": "RAD",
+   "confidence": "high",
+   "supersedes": []
+  }
+ ],
+ "next": "Particle-size sensitivity for chromite and hematite."
+}

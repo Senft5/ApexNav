@@ -1,0 +1,72 @@
+{
+ "candidate": {
+  "name": "What-if: micro-cellular foam, 5 um cells, 250 kg/m3, opaque walls (bound on any foam)",
+  "lineage": "FOAM",
+  "category": "architecture",
+  "form": "hypothetical micro-foam",
+  "processing": [
+   "not a recipe: a bound"
+  ],
+  "unknowns": [
+   "no atmospheric hobby route to 5 um cells is known"
+  ],
+  "parents": [
+   "FOAM-001-80e424"
+  ],
+  "arch": {
+   "type": "foam",
+   "solid": "fired_clay",
+   "bulk_density": 250,
+   "cell_um": 5,
+   "strut_frac": 0.5,
+   "walls": "opaque",
+   "t_limit_C": 1000,
+   "t_limit_basis": "assumed",
+   "ingredients": [
+    {
+     "name": "clay",
+     "kg_per_kg_body": 1.0,
+     "usd_kg": [
+      0.6,
+      1.0,
+      1.6
+     ],
+     "basis": "precursors.csv"
+    }
+   ],
+   "evidence": {
+    "structure": "assumed",
+    "stability": "assumed",
+    "price": "sourced: precursors.csv"
+   }
+  },
+  "build": {
+   "build_class": "specialized_manufacturing",
+   "equipment": [
+    "unknown process"
+   ],
+   "steps": 6,
+   "active_hours": 3,
+   "elapsed_hours": 72,
+   "skill": 3,
+   "hazard": 1,
+   "min_purchase_usd": 50,
+   "process_kWh_per_L": 0.3,
+   "install": 1,
+   "maintenance": 0,
+   "durability": null
+  }
+ },
+ "operator": "change_particle_geometry",
+ "hypothesis": "Shrinking cells a hundredfold removes radiation and trims gas conduction to about 0.06, but 10 vol% of well-connected walls adds about 0.04: about 0.10. Foams need cells near 1 um AND walls thinner than any foam process gives.",
+ "forecast": {
+  "k816_mid": 0.1,
+  "k816_low": 0.08,
+  "k816_high": 0.13,
+  "cost_per_L": 0.25,
+  "expected_failure_mode": "connected walls",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

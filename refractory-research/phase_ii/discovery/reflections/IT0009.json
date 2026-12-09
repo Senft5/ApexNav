@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.122 at $1.53/L as forecast (0.12, $1.9): fails on both axes. MgO's high solid conductivity and the 56 % mass loss are intrinsic.",
+ "lessons": [
+  {
+   "text": "In-situ MgO pseudomorphs from magnesium carbonate are dominated on cost and k (0.12 at $1.5/L); the family is closed unless a measured post-816 C surface area well above 40 m2/g appears.",
+   "scope": "OXD",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "Close the lineage."
+}

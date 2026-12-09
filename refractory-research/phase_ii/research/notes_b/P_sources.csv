@@ -1,0 +1,23 @@
+branch,id,title,author_or_assignee,year,doi_or_patent,url,access,what_it_was_used_for
+P,P01,search: vermiculite anisotropy,,2026,,,snippet,negative result
+P,P06,Large Anisotropy of Thermal Conductivity in Oriented Cellulose-Clay Composites,,2025,,https://pmc.ncbi.nlm.nih.gov/articles/PMC12223830/,opened,montmorillonite film in/cross-plane k
+P,P07,Thermal conductivity and compressive strength anisotropy in vermiculite-ceramic composites with layered structure,,,,https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_907957270,snippet,0.81 vs 0.52 W/mK
+P,P08,Thermal insulation with 2D materials: liquid phase exfoliated vermiculite functional nanosheets,Janica et al.,2018,10.1039/C8NR08364A,https://pubs.rsc.org/en/content/articlehtml/2018/nr/c8nr08364a,snippet,k<0.1; full text blocked
+P,P09,expanded vermiculite film 3.9e-3 W/mK (via search result),,,,https://pubs.rsc.org/en/content/articlepdf/2021/na/d1na00207d,snippet,unclear condition
+P,P10,Vitcas refractories and insulations catalogue p30,Vitcas,,,https://online.flippingbook.com/view/634737232/30,opened,vermiculite board k vs T
+P,P11,Dinboard DC600 / Pumica K datasheets (via search),,,,https://www.heidesmid.nl/media/rxqhtrfq/pumica_handleiding.pdf,snippet,k at 800 C
+P,P12,expanded vermiculite SEM/accordion descriptions (RSC Adv 2019 c9ra02134e etc),,2019,,https://pubs.rsc.org/en/content/articlepdf/2019/ra/c9ra02134e,snippet,qualitative morphology
+P,P13,Compressed expanded vermiculite pore structure under stress,,2019,10.1007/s42452-019-0627-9,https://link.springer.com/content/pdf/10.1007/s42452-019-0627-9.pdf,snippet,SAXS compression lead
+P,P14,Thermal conductivities of MgO Al2O3 ZrO2 powders to 850 C,,1966,,https://scilit.com/publications/88df72df5f9bfe902ff0515ba9f7d484,snippet,powder k method context
+P,P15,Thermal conductivity of packed beds of refractory particles,,1997,,https://www.osti.gov/biblio/532942,snippet,fine particles and sintering
+P,P16,Granulated kaolin compositions (US 8388750),,,US8388750,https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8388750,snippet,kaolin loose densities
+P,P17,Sigma-Aldrich kaolin product 104440,Sigma-Aldrich,,,https://www.sigmaaldrich.com/product/mm/104440,snippet,bulk density 470
+P,P18,Investigation of the thermal decomposition of talc,,,,https://cambridge.org/core/services/aop-cambridge-core/content/view/AB0BD4486993692B8F28AE46A973A957/S0009860400038179a.pdf/investigation-of-the-thermal-decomposition-of-talc.pdf,snippet,onset 800 C
+P,P19,Thermal transformation of talc as studied by electron optical methods,,,,https://cambridge.org/core/services/aop-cambridge-core/content/view/D6B68362823669E792CBA2509A440A55/S0009860400014920a.pdf/thermal-transformation-of-talc-as-studied-by-electron-optical-methods.pdf,snippet,topotactic enstatite
+P,P20,Kaolinite dehydroxylation (Clays Clay Min / TAPPI),,,,https://www.tappi.org/contentassets/e093ea31f9024e62a75df95bb9946f9a/0101r366---chapter-6-preview-calcined-clay-ppb.pdf,snippet,dehydroxylation range
+P,P21,Talc BT2213 Fabi,Clay King,2026,,https://www.clay-king.com/product/talc-bt2213-fabi/,opened,price
+P,P22,Glomax calcined kaolin,The Ceramic Shop,2026,,https://www.theceramicshop.com/product/128/glomax-calcined-kaolin/,opened,price tiers
+P,P23,Glomax LL calcined kaolin,Digitalfire,,,https://digitalfire.com/material/glomax+ll+calcined+kaolin,opened,particle size
+P,P24,mica water ground 325 mesh / Archie Bray raw materials,Spectrum; Archie Bray,,,https://www.archiebrayclay.com/raw-materials,snippet,mica and Glomax prices
+P,P24b,Archie Bray raw materials,Archie Bray,,,https://www.archiebrayclay.com/raw-materials,snippet,Glomax 50 lb price
+P,P25,PVA/clay aerogel composites,,2016,,https://pubs.rsc.org/en/content/articlehtml/2016/ra/c6ra21689g,snippet,freeze-cast clay k

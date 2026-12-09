@@ -1,0 +1,18 @@
+0 none + 171 loose perlite 128 (single material) | total mm 171 | fume side C 816 | $/m2 33.0
+0 none + 124 fibre blanket 128 (single material) | total mm 124 | fume side C 816 | $/m2 145.0
+64 fibre blanket 128 + 55 S3 tamped fume fill (x1.39) | total mm 119 | fume side C 574 | $/m2 147.0
+76 fibre blanket 128 + 46 S3 tamped fume fill (x1.39) | total mm 122 | fume side C 512 | $/m2 149.0
+19 P1z fumed-silica/zircon tile + 54 S3 tamped fume fill (x1.39) | total mm 73 | fume side C 570 | $/m2 176.0
+25 P1z fumed-silica/zircon tile + 42 S3 tamped fume fill (x1.39) | total mm 67 | fume side C 479 | $/m2 193.0
+76 fibre blanket 128 + 26 T1 tri-modal tile | total mm 102 | fume side C 512 | $/m2 196.0
+76 fibre blanket 128 + 52 S2 all-fume block (x1.39) | total mm 128 | fume side C 512 | $/m2 197.0
+64 fibre blanket 128 + 31 T1 tri-modal tile | total mm 95 | fume side C 574 | $/m2 201.0
+64 fibre blanket 128 + 61 S2 all-fume block (x1.39) | total mm 125 | fume side C 574 | $/m2 202.0
+19 P1z fumed-silica/zircon tile + 30 T1 tri-modal tile | total mm 49 | fume side C 570 | $/m2 230.0
+19 P1z fumed-silica/zircon tile + 60 S2 all-fume block (x1.39) | total mm 79 | fume side C 570 | $/m2 231.0
+38 P1z fumed-silica/zircon tile + 15 S3 tamped fume fill (x1.39) | total mm 53 | fume side C 249 | $/m2 231.0
+25 P1z fumed-silica/zircon tile + 23 T1 tri-modal tile | total mm 48 | fume side C 479 | $/m2 236.0
+25 P1z fumed-silica/zircon tile + 47 S2 all-fume block (x1.39) | total mm 72 | fume side C 479 | $/m2 237.0
+38 P1z fumed-silica/zircon tile + 18 S2 all-fume block (x1.39) | total mm 56 | fume side C 249 | $/m2 248.0
+0 none + 46 P1z fumed-silica/zircon tile (single material) | total mm 46 | fume side C 816 | $/m2 254.0
+0 none + 191 K-23 firebrick (single material) | total mm 191 | fume side C 816 | $/m2 563.0

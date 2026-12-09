@@ -1,0 +1,6 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.089 [0.071-0.106] at $0.45/L vs forecast 0.086: 40 % gives only 0.003 over 30 %, as expected.",
+ "lessons": [],
+ "next": "30 % is the practical optimum."
+}

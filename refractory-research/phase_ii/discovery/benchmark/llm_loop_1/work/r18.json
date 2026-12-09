@@ -1,0 +1,3 @@
+{"outcome": "confirmed", "cause": "k816_high 0.0765 exactly as forecast: D1 394->362 nm with FS 10->12% at equal porosity 0.914, conduction 0.0502->0.0489; AT matrix behaves like ATG at equal BET.",
+ "lessons": [{"text": "AT48/FS12/CHR40 loose 250: k816_high 0.0765, 0.968 $/L (best). Conduction ~ proportional to D1 at fixed porosity: ~-0.0004 per -10 nm D1 near 360-490 nm. AT and ATG are interchangeable at equal BET, so use AT (cheapest) and spend the budget on FS.", "scope": "BENCH", "confidence": "high", "supersedes": []}],
+ "next": "Map the cost-limited density/FS trade-off: 280 kg/m3 with FS10 (less radiation, smaller D1 by porosity)."}

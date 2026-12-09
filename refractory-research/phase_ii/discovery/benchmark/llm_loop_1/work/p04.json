@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT80 CHR20 pressed 600", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "press"], "unknowns": [], "parents": ["BENCH-003-f123a5"],
+   "material": {"solids": {"AT": 0.80, "CHR": 0.20}, "bulk_density": 600, "bond": "pressed"}},
+ "operator": "change_processing",
+ "hypothesis": "Pressing to 1.26x loose density collapses part of the agglomerate voids, cutting gas pore size; contact conduction rises but from a low 0.006 base.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.068, "k816_low": 0.052, "k816_high": 0.083, "cost_per_L": 0.54, "expected_failure_mode": "pressed bond raises contact conduction too much", "confidence": "low"},
+ "retrieved_lessons": ["L004"]}

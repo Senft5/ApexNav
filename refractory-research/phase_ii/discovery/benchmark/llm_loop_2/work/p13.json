@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG + 39% CHR loose fill 335", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pour"], "unknowns": [], "parents": ["BENCH-012-bb630b"],
+   "material": {"solids": {"ATG": 0.61, "CHR": 0.39}, "bulk_density": 335, "bond": "loose"}},
+ "operator": "change_density",
+ "hypothesis": "k816_high fell slightly from 455 to 390; continuing to 335 may cut solid/contact further while radiation rises modestly.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.07, "k816_low": 0.053, "k816_high": 0.085, "cost_per_L": 0.725, "expected_failure_mode": "larger agglomerate voids and radiation offset solid gains", "confidence": "low"},
+ "retrieved_lessons": ["L014", "L015"]}

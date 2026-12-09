@@ -1,0 +1,8 @@
+{"candidate": {"name": "ATG/AT + 39% CHR pressed 560", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-009-666f47"],
+   "material": {"solids": {"ATG": 0.3, "AT": 0.31, "CHR": 0.39}, "bulk_density": 560, "bond": "pressed"}},
+ "operator": "substitute_precursor",
+ "hypothesis": "Replacing half the ATG with cheap AT allows 560 kg/m3 at the same cost, shrinking pores (D1 ~250 nm) and cutting gas conduction more than solid conduction rises.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.07, "k816_low": 0.048, "k816_high": 0.091, "cost_per_L": 0.94, "expected_failure_mode": "solid/contact conduction rises with density, like AT at 700", "confidence": "low"},
+ "retrieved_lessons": ["L007", "L012"]}

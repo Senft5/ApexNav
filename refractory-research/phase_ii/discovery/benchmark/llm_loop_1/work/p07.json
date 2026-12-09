@@ -1,0 +1,8 @@
+{"candidate": {"name": "AT80 CHR20 loose 600", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "tap pack"], "unknowns": [], "parents": ["BENCH-004-7b302c"],
+   "material": {"solids": {"AT": 0.80, "CHR": 0.20}, "bulk_density": 600, "bond": "loose"}},
+ "operator": "change_processing",
+ "hypothesis": "If the pressed penalty at 600 came from the bond (contact and wider band), the loose bond at the same density should score better than 0.102, perhaps below 0.0939.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.075, "k816_low": 0.058, "k816_high": 0.092, "cost_per_L": 0.54, "expected_failure_mode": "density itself is the penalty; result near 0.10", "confidence": "low"},
+ "retrieved_lessons": ["L005", "L007"]}

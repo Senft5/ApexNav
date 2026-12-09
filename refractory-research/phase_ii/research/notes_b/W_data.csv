@@ -1,0 +1,44 @@
+branch,material,property,value,unit,temperature_C,bulk_density_kg_m3,conditions,basis,source_id
+W,"acid-leached rice husk ash (1N HCl, 1 h)",BET,248.21,m2/g,600,,"burn 2 h in air",measured,W01
+W,"acid-leached rice husk ash (1N HCl, 1 h)",BET,250.32,m2/g,900,,"burn 2 h in air",measured,W01
+W,"acid-leached rice husk ash (1N HCl, 1 h)",BET,200.02,m2/g,1200,,"burn 0.5 h",measured,W01
+W,"acid-leached rice husk ash (1N H2SO4 / 1N HNO3)",BET,"232.97 / 241.76",m2/g,600,,"burn 2 h",measured,W01
+W,"boiling-water-leached rice husk ash (2.5-10 h)",BET,"120.85-137.96",m2/g,900,,"burn 2 h",measured,W01
+W,"unleached rice husk ash",BET,74.88,m2/g,600,,"2 h",measured,W01
+W,"unleached rice husk ash",BET,10.59,m2/g,900,,"2 h; quartz at 700, cristobalite+tridymite at 900",measured,W01
+W,"unleached rice husk ash",K2O,2.53,wt%,600,,"2 h",measured,W01
+W,"acid-leached rice husk ash",K2O,0.06,wt%,600,,"HCl/H2SO4/HNO3",measured,W01
+W,"acid-leached rice husk ash",phase,"amorphous at 900 C for 6 h; cristobalite/quartz from 1200 C",,900,,"XRD",measured,W01
+W,"water-leached rice husk ash",phase,"amorphous 900 C 6 h; incipient cristobalite at 7 h",,900,,"XRD",measured,W01
+W,"rice husk silica (de Souza et al.)",BET,~500,m2/g,,,"alkali metals reduce area; cristobalite on long high-T sintering",snippet,W31
+W,"halloysite nanotubes",BET,50.33,m2/g,25,,"untreated",measured,W02
+W,"halloysite nanotubes",BET,49.42,m2/g,800,,"1 h hold",measured,W02
+W,"halloysite nanotubes",BET,36.32,m2/g,900,,"1 h hold",measured,W02
+W,"halloysite nanotubes",BET,30.23,m2/g,1000,,"1 h hold",measured,W02
+W,"boehmite/pseudoboehmite",phase,"gamma at 550, delta at 800, theta at 1000, alpha at 1200",,800,,"3 h holds",measured,W03
+W,"as-dried pseudoboehmite (80 C synthesis)",BET,332.7,m2/g,80,,"dried not calcined",measured,W03
+W,"as-dried boehmite (160 C synthesis)",BET,187.6,m2/g,160,,"hydrothermal",measured,W03
+W,"Zr-doped pseudoboehmite",BET,"145-225",m2/g,"850-950",,"0.5-24 h hold; patent claim",patent,W04
+W,"Mg(Al)O from Mg-Al LDH",BET,162,m2/g,800,,"15 h (snippet); attribution to patent unconfirmed",snippet,W05
+W,"Mg(Al)O from Mg-Al LDH",BET,110,m2/g,900,,"15 h; traces of spinel",snippet,W05
+W,"Mg-Al hydrotalcite",phase,"spinel onset ~900 C",,900,,"review/patent statements",snippet,W06
+W,"halloysite",morphology,"tubes and mesoporosity intact below 900 C; distorted at 1000 C",,900,,"",snippet,W07
+W,"Kanuma allophane",DTA exotherm,920,C,920,,"crystallisation exotherm; no BET at 800 C found",snippet,W08
+W,"silica aerogel",BET,1000 to 450,m2/g,900,,"sintering",snippet,W09
+W,"silica gel",BET,"about 1/4 of original",,1000,,"stable to 500 C then falls",snippet,W10
+W,"clinoptilolite",phase,"dominant to 800 C; albite+cristobalite above",,800,,"HT-XRD",snippet,W11
+W,"MgO/Al2O3/ZrO2 powder beds",k,"not read",W/mK,"100-850",,"dry air; solid fraction 0.49-0.70; gas conduction dominates",snippet,W12
+W,"precipitated silica Sipernat 340",tamped density,160,kg/m3,25,160,"ISO 787-11",vendor,W14
+W,"precipitated silica Sipernat 340",BET,175,m2/g,25,,"d50 20 um",vendor,W14
+W,"New Zealand halloysite",price,4.40,USD/lb (=9.70/kg),,,"Sheffield Pottery 1 lb; 0.1% on 240 mesh",vendor,W15
+W,"silicon dioxide powder",price,"26.97 per 500 g (=53.9/kg); 306.55 per 20 kg (=15.3/kg)",USD,,,"BulkSupplements; type and size not stated",vendor,W16
+W,"Kanuma",price,61,USD per 13 L (=4.7/L),,,"sold weight 8.0-9.6 lb per bag; grains 3/32 to 3/4 in",vendor,W17
+W,"rice hulls",price,"17.99 per 5 lb (=7.9/kg)",USD,,,"Grow Organic",vendor,W19
+W,"rice hulls",price,"22.95 per 5 lb (=10.1/kg); 99.99 per 45 lb (=4.9/kg)",USD,,,"Walmart Home Brew Ohio; Nature's Seed",snippet,W20
+W,"alumina hydrate (gibbsite)",price,"2.74-3.85/lb ; Sheffield 82 per 50 lb (=3.6/kg)",USD,,,"pottery suppliers",snippet,W21
+W,"sodium silicate solution",price,32,USD per gallon,,,"SiO2 content not found",snippet,W22
+W,"aluminium sulfate",price,"78.86 per 50 lb (=3.5/kg)",USD,,,"garden listing",snippet,W23
+W,"silica gel cat litter",price,"2.0-2.9/lb (=4.5-6.3/kg)",USD,,,"8 lb bags",snippet,W24
+W,"activated alumina 1/8 in beads",price,"53 per 6 lb (=19.5/kg)",USD,,,"",snippet,W25
+W,"akadama",price,"43.99-56.50 per 14 L (=3.1-4.0/L)",USD,,,"",snippet,W26
+W,"alum sludge",phase,"poorly crystalline eta-alumina at 825 C; alpha at 1100 C",,825,,"cement study",snippet,W27

@@ -1,0 +1,6 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.115 [0.086-0.144] against 0.110 at $1.43/L: radiation 0.034, conduction 0.081. Conditional on even loading.",
+ "lessons": [],
+ "next": "F3"
+}

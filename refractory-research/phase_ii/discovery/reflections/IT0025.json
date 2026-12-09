@@ -1,0 +1,13 @@
+{
+ "outcome": "partly",
+ "cause": "Centre 0.057 vs 0.054 and conservative 0.079 vs 0.076: the direction held and the conservative case is just under 0.08, but by 0.001 - inside the model error (held-out MAE 17 %). It cannot be called a conservative pass.",
+ "lessons": [
+  {
+   "text": "FS-003 (30 % fumed silica) reaches a conservative 0.079: nominally under 0.08, but by less than a hundredth of the model's own validation error. Report it as 'at the target within error', never as a pass.",
+   "scope": "FS",
+   "confidence": "high",
+   "supersedes": []
+  }
+ ],
+ "next": "Check whether more fumed silica widens the margin (done: IT0030, it does not)."
+}

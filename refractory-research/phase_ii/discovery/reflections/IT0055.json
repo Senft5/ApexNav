@@ -1,0 +1,6 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.053 [0.036-0.077] at $1.64/L vs forecast 0.060 [..0.078]. Same caveat as IT0054.",
+ "lessons": [],
+ "next": "size sensitivity"
+}

@@ -1,0 +1,143 @@
+== P1
+   baseline (variant A, efficiency 0.75)                                                        0.0661 
+   variant B gas-coupling form                                                                  0.0641 
+   opacifier efficiency 0.5 (agglomerated)                                                      0.0826 FAIL
+   opacifier efficiency 1.0                                                                     0.0568 
+   opacifier too fine (SC d50 0.3 um, pigment grade)                                            0.1443 FAIL
+   opacifier fine (SC d50 0.7 um)                                                               0.0671 
+   opacifier too coarse (SC d50 10 um)                                                          0.1101 FAIL
+   opacifier ideally sized (SC d50 2.5 um)                                                      0.0450 
+   density -15 %                                                                                0.0740 
+   density +15 %                                                                                0.0610 
+   bond necks x2 solid conduction                                                               0.0747 
+   bond necks x3 solid conduction                                                               0.0833 FAIL
+   bond necks x5 solid conduction (decision D7 estimate for 0.5 vol % binder at contacts)       0.1005 FAIL
+   thermal accommodation 0.4 instead of 1 (favourable)                                          0.0556 
+   WORST CASE: variant B + efficiency 0.5 + fine opacifier 0.7 um + necks x2 + coarse fume + an 0.0864 FAIL
+== P1z
+   baseline (variant A, efficiency 0.75)                                                        0.0516 
+   variant B gas-coupling form                                                                  0.0498 
+   opacifier efficiency 0.5 (agglomerated)                                                      0.0613 
+   opacifier efficiency 1.0                                                                     0.0462 
+   opacifier too fine (ZR d50 0.3 um, pigment grade)                                            0.1590 FAIL
+   opacifier fine (ZR d50 0.7 um)                                                               0.0801 FAIL
+   opacifier too coarse (ZR d50 10 um)                                                          0.1097 FAIL
+   opacifier ideally sized (ZR d50 2.5 um)                                                      0.0494 
+   density -15 %                                                                                0.0564 
+   density +15 %                                                                                0.0489 
+   bond necks x2 solid conduction                                                               0.0613 
+   bond necks x3 solid conduction                                                               0.0710 
+   bond necks x5 solid conduction (decision D7 estimate for 0.5 vol % binder at contacts)       0.0903 FAIL
+   thermal accommodation 0.4 instead of 1 (favourable)                                          0.0401 
+   WORST CASE: variant B + efficiency 0.5 + fine opacifier 0.7 um + necks x2 + coarse fume + an 0.1045 FAIL
+== P1f
+   baseline (variant A, efficiency 0.75)                                                        0.0536 
+   variant B gas-coupling form                                                                  0.0517 
+   opacifier efficiency 0.5 (agglomerated)                                                      0.0627 
+   opacifier efficiency 1.0                                                                     0.0482 
+   opacifier too fine (FE d50 0.3 um, pigment grade)                                            0.1447 FAIL
+   opacifier fine (FE d50 0.7 um)                                                               0.0687 
+   opacifier too coarse (FE d50 10 um)                                                          0.1166 FAIL
+   opacifier ideally sized (FE d50 2.0 um)                                                      0.0456 
+   density -15 %                                                                                0.0587 
+   density +15 %                                                                                0.0506 
+   bond necks x2 solid conduction                                                               0.0632 
+   bond necks x3 solid conduction                                                               0.0729 
+   bond necks x5 solid conduction (decision D7 estimate for 0.5 vol % binder at contacts)       0.0922 FAIL
+   thermal accommodation 0.4 instead of 1 (favourable)                                          0.0427 
+   WORST CASE: variant B + efficiency 0.5 + fine opacifier 0.7 um + necks x2 + coarse fume + an 0.0901 FAIL
+== T1
+   baseline (variant A, efficiency 0.75)                                                        0.0575 
+   variant B gas-coupling form                                                                  0.0568 
+   opacifier efficiency 0.5 (agglomerated)                                                      0.0654 
+   opacifier efficiency 1.0                                                                     0.0529 
+   opacifier too fine (ZR d50 0.3 um, pigment grade)                                            0.1353 FAIL
+   opacifier fine (ZR d50 0.7 um)                                                               0.0788 
+   opacifier too coarse (ZR d50 10 um)                                                          0.1041 FAIL
+   opacifier ideally sized (ZR d50 2.5 um)                                                      0.0565 
+   density -15 %                                                                                0.0611 
+   density +15 %                                                                                0.0559 
+   bond necks x2 solid conduction                                                               0.0719 
+   bond necks x3 solid conduction                                                               0.0863 FAIL
+   bond necks x5 solid conduction (decision D7 estimate for 0.5 vol % binder at contacts)       0.1152 FAIL
+   thermal accommodation 0.4 instead of 1 (favourable)                                          0.0441 
+   silica fume BET 12 m2/g, d 0.25 um (coarse fume)                                             0.0574 
+   silica fume BET 28 m2/g, d 0.10 um (fine fume)                                               0.0570 
+   x1.23 (E44 patent anchor for fume-majority bodies)                                           0.0706 
+   x1.23 AND opacifier efficiency 0.5                                                           0.0803 FAIL
+   x1.23 AND bond necks x2                                                                      0.0883 FAIL
+   WORST CASE: variant B + efficiency 0.5 + fine opacifier 0.7 um + necks x2 + coarse fume + an 0.1281 FAIL
+== T2
+   baseline (variant A, efficiency 0.75)                                                        0.0583 
+   variant B gas-coupling form                                                                  0.0589 
+   opacifier efficiency 0.5 (agglomerated)                                                      0.0641 
+   opacifier efficiency 1.0                                                                     0.0550 
+   opacifier too fine (FE d50 0.3 um, pigment grade)                                            0.1148 FAIL
+   opacifier fine (FE d50 0.7 um)                                                               0.0670 
+   opacifier too coarse (FE d50 10 um)                                                          0.1032 FAIL
+   opacifier ideally sized (FE d50 2.0 um)                                                      0.0556 
+   density -15 %                                                                                0.0605 
+   density +15 %                                                                                0.0581 
+   bond necks x2 solid conduction                                                               0.0762 
+   bond necks x3 solid conduction                                                               0.0940 FAIL
+   bond necks x5 solid conduction (decision D7 estimate for 0.5 vol % binder at contacts)       0.1297 FAIL
+   thermal accommodation 0.4 instead of 1 (favourable)                                          0.0438 
+   silica fume BET 12 m2/g, d 0.25 um (coarse fume)                                             0.0592 
+   silica fume BET 28 m2/g, d 0.10 um (fine fume)                                               0.0572 
+   x1.23 (E44 patent anchor for fume-majority bodies)                                           0.0716 
+   x1.23 AND opacifier efficiency 0.5                                                           0.0787 
+   x1.23 AND bond necks x2                                                                      0.0935 FAIL
+   WORST CASE: variant B + efficiency 0.5 + fine opacifier 0.7 um + necks x2 + coarse fume + an 0.1187 FAIL
+== S2
+   baseline (variant A, efficiency 0.75)                                                        0.0737 
+   variant B gas-coupling form                                                                  0.0819 FAIL
+   opacifier efficiency 0.5 (agglomerated)                                                      0.0779 
+   opacifier efficiency 1.0                                                                     0.0713 
+   opacifier too fine (FE d50 0.3 um, pigment grade)                                            0.1143 FAIL
+   opacifier fine (FE d50 0.7 um)                                                               0.0799 
+   opacifier too coarse (FE d50 10 um)                                                          0.1058 FAIL
+   opacifier ideally sized (FE d50 2.0 um)                                                      0.0719 
+   density -15 %                                                                                0.0727 
+   density +15 %                                                                                0.0768 
+   bond necks x2 solid conduction                                                               0.1037 FAIL
+   bond necks x3 solid conduction                                                               0.1336 FAIL
+   bond necks x5 solid conduction (decision D7 estimate for 0.5 vol % binder at contacts)       0.1935 FAIL
+   thermal accommodation 0.4 instead of 1 (favourable)                                          0.0564 
+   silica fume BET 12 m2/g, d 0.25 um (coarse fume)                                             0.0790 
+   silica fume BET 28 m2/g, d 0.10 um (fine fume)                                               0.0696 
+   x1.23 (E44 patent anchor for fume-majority bodies)                                           0.0905 FAIL
+   x1.23 AND opacifier efficiency 0.5                                                           0.0956 FAIL
+   x1.23 AND bond necks x2                                                                      0.1273 FAIL
+   x1.14-1.39 (E03 patent anchor, unfired all-fume bodies): upper                               0.1025 FAIL
+   x1.59-1.87 (E03 patent anchor, after firing at 700 C): lower                                 0.1169 FAIL
+   x1.59-1.87 (E03 patent anchor, after firing at 700 C): upper                                 0.1379 FAIL
+   WORST CASE: variant B + efficiency 0.5 + fine opacifier 0.7 um + necks x2 + coarse fume + an 0.1724 FAIL
+== S3
+   baseline (variant A, efficiency 0.75)                                                        0.0753 
+   variant B gas-coupling form                                                                  0.0892 FAIL
+   opacifier efficiency 0.5 (agglomerated)                                                      0.0820 FAIL
+   opacifier efficiency 1.0                                                                     0.0715 
+   opacifier too fine (FE d50 0.3 um, pigment grade)                                            0.1409 FAIL
+   opacifier fine (FE d50 0.7 um)                                                               0.0852 FAIL
+   opacifier too coarse (FE d50 10 um)                                                          0.1266 FAIL
+   opacifier ideally sized (FE d50 2.0 um)                                                      0.0724 
+   density -15 %                                                                                0.0792 
+   density +15 %                                                                                0.0731 
+   bond necks x2 solid conduction                                                               0.0883 FAIL
+   bond necks x3 solid conduction                                                               0.1013 FAIL
+   bond necks x5 solid conduction (decision D7 estimate for 0.5 vol % binder at contacts)       0.1272 FAIL
+   thermal accommodation 0.4 instead of 1 (favourable)                                          0.0554 
+   silica fume BET 12 m2/g, d 0.25 um (coarse fume)                                             0.0800 FAIL
+   silica fume BET 28 m2/g, d 0.10 um (fine fume)                                               0.0713 
+   x1.23 (E44 patent anchor for fume-majority bodies)                                           0.0925 FAIL
+   x1.23 AND opacifier efficiency 0.5                                                           0.1007 FAIL
+   x1.23 AND bond necks x2                                                                      0.1084 FAIL
+   x1.14-1.39 (E03 patent anchor, unfired all-fume bodies): upper                               0.1047 FAIL
+   x1.59-1.87 (E03 patent anchor, after firing at 700 C): lower                                 0.1195 FAIL
+   x1.59-1.87 (E03 patent anchor, after firing at 700 C): upper                                 0.1410 FAIL
+   WORST CASE: variant B + efficiency 0.5 + fine opacifier 0.7 um + necks x2 + coarse fume + an 0.1683 FAIL
+== E44-anchored
+   0.0851 (patent, 800 C) + modelled change for 32 % zircon 1.5 um at 580 kg/m3                 0.0740 
+   0.0851 (patent, 800 C) + modelled change for 32 % zircon 2.5 um at 580 kg/m3                 0.0732 
+   0.0851 (patent, 800 C) + modelled change for 30 % iron oxide 2 um at 580 kg/m3               0.0699 
+   0.0851 (patent, 800 C) + modelled change for 25 % SiC 3 um at 580 kg/m3                      0.0687 

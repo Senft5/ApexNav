@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "549 [442-655] W/m2 at 100 mm vs forecast 520 (+6 %). Conservative: 109 mm, $34/m2 against perlite's 188 mm, $36/m2. Same money, 42 % thinner. The plain-DE part rests on a measured curve (NBS); the chromite gain (0.137 -> 0.109 at 816 C) is modelled. DE sits 55 C under its limit at the hot face.",
+ "lessons": [
+  {
+   "text": "As a whole wall, opacified loose DE needs ~109 mm (conservative) for 600 W/m2 at ~$34/m2: the same cost as loose perlite at 58 % of the thickness. This is the best-supported cheap result of Phase II because plain DE is anchored on a measured curve.",
+   "scope": "SYS",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "Protect the DE hot face with a more refractory layer."
+}

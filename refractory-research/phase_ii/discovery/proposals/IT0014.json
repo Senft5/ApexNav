@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "name": "Milled attapulgite 90 / chromite 10, pressed 450 kg/m3",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "dry-pressed powder",
+  "processing": [
+   "mill",
+   "blend with chromite flour",
+   "press to 450 kg/m3"
+  ],
+  "unknowns": [
+   "chromite optics (proxy)",
+   "chromite price at retail"
+  ],
+  "parents": [
+   "CLAY-002-87e48d"
+  ],
+  "material": {
+   "solids": {
+    "AT": 0.9,
+    "CHR": 0.1
+   },
+   "bulk_density": 450,
+   "bond": "pressed"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "L004/L005: swap $5.5/kg hematite for bulk chromite spinel ($0.4-2/kg), which absorbs as well as scatters. Expect the same k (~0.074) at ~$0.42/L.",
+ "forecast": {
+  "k816_mid": 0.074,
+  "k816_low": 0.052,
+  "k816_high": 0.098,
+  "cost_per_L": 0.42,
+  "expected_failure_mode": "chromite n,k are a magnetite proxy",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L004",
+  "L005",
+  "L006"
+ ]
+}

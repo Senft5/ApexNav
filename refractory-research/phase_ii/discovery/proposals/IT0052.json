@@ -1,0 +1,45 @@
+{
+ "candidate": {
+  "name": "DE/30 % chromite single layer 100 mm",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "chromite optics (proxy)"
+  ],
+  "parents": [
+   "SYS-003-037c93",
+   "DE-005-62f00e"
+  ],
+  "layers": [
+   {
+    "name": "DE+30CHR",
+    "thickness_mm": 100,
+    "material": {
+     "solids": {
+      "DE": 0.7,
+      "CHR": 0.3
+     },
+     "bulk_density": 210,
+     "bond": "loose"
+    }
+   }
+  ]
+ },
+ "operator": "adjust_blend",
+ "hypothesis": "SYS-003 was 549 W/m2 with 10 % chromite. Expect ~490 W/m2 at 100 mm for $39/m2.",
+ "forecast": {
+  "q_W_m2": 490,
+  "usd_per_m2": 39,
+  "expected_failure_mode": "DE near its limit at the hot face",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L029"
+ ]
+}

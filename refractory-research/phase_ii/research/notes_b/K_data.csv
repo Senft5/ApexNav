@@ -1,0 +1,26 @@
+branch,material,property,value,unit,temperature_C,bulk_density_kg_m3,conditions,basis,source_id
+K,AES mat 90% Insulfrax+10% silica,k,0.0603,W/mK,200,190,"air ASTM C177, fibres 3-5 and 9 um",measured,K01
+K,AES mat 90% Insulfrax+10% silica,k,0.0749,W/mK,400,190,air ASTM C177,measured,K01
+K,AES mat 90% Insulfrax+10% silica,k,0.0998,W/mK,600,190,air ASTM C177,measured,K01
+K,AES mat 90% Insulfrax+10% silica,k,0.133,W/mK,800,190,air ASTM C177,measured,K01
+K,AES mat 90% Insulfrax+10% silica,k,0.137,W/mK,800,210,air ASTM C177,measured,K01
+K,RCF/AES blanket,k,0.17-0.20,W/mK,800,128,vendor datasheets via search result; ASTM C201 hot wire,snippet,K02
+K,silica fibre mat 6 um no aerogel,k,0.158,W/mK,750,160,derived from 'aerogel+20%SiC is half of bare mat'; fibre 6 um,measured,K03
+K,silica fibre mat+aerogel+20% SiC,k,0.0792,W/mK,750,202,fibre 6 um; atmosphere not stated,measured,K03
+K,silica fibre mat+aerogel+20% SiC,k,0.0357,W/mK,25,202,,measured,K03
+K,high-silica needle mat Q-Fiber,k,0.104,W/mK,538,96,ASTM C518,snippet,K04
+K,high-silica needle mat Q-Fiber,shrinkage L/W/thickness,2.6/4.0/9.0,%,982,96,,snippet,K04
+K,high-silica needle mat (Chinese vendors),k,<0.14,W/mK,800,130-180,vendor claim,snippet,K05
+K,high-silica needle mat (Chinese vendors),shrinkage,<=12.5 standard; <=5 preshrunk,%,980,90-170,30 min,snippet,K05
+K,rayon graphite felt,k,0.4,W/mK,1000,,density and atmosphere unstated,snippet,K06
+K,carbon felt Olmec GS-90,k,0.18-0.22,W/mK,,90,temperature and atmosphere unstated,snippet,K06
+K,silica felt + 10 wt% TiO2 3-4 um,k reduction vs plain,over 20,%,760,,older NASA-type study,snippet,K07
+K,glass fibre 3.8 um vs 5.6 um,k reduction,5.5-8.4,%,260,approx 16-54,ASTM C177; units not stated,measured,K08
+K,potassium titanate Tismo,fibre diameter,0.2-0.6,um,,,length 10-20 um,vendor,K09
+K,rayon felt relic alumina/zirconia,linear shrinkage,40-60 of original size,%,350-900 firing,,AlCl3 2-3 M or ZrOCl2 2.86 M,patent,K10
+K,relic alumina felt,breaking strength,2,lb/in,,,,patent,K10
+K,basalt wool,crystallisation onset,800,C,800,,XRD,snippet,K11
+K,Rockwool block,shrinkage,3.1,%,800-1000,,heat treatment,snippet,K12
+K,RCF blanket 1x24in x25ft (118 L),price,113.66,USD per roll,20,128,Zoro 3-pack $340.99; about $0.96/L,snippet,K13
+K,RCF blanket 1x48in x25ft (236 L),price,149.99,USD per roll,20,128,Home Depot UniTherm; about $0.64/L,snippet,K14
+K,stone wool board Comfortboard 80,price,about 45,USD per 6 sheets 1.5x24x48in,20,,"old forum post, about $0.26/L",snippet,K15

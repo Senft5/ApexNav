@@ -1,0 +1,8 @@
+{"candidate": {"name": "milled attapulgite + chromite pressed 700", "lineage": "BENCH", "category": "dry_body", "form": "dry powder body",
+   "processing": ["dry blend", "pack"], "unknowns": [], "parents": ["BENCH-004-7c1f73"],
+   "material": {"solids": {"AT": 0.8, "CHR": 0.2}, "bulk_density": 700, "bond": "pressed"}},
+ "operator": "substitute_precursor",
+ "hypothesis": "AT has the same BET as ATG at a third of the price, so at 700 kg/m3 it is affordable (~0.67/L); higher density shrinks pores but adds solid conduction.",
+ "policy": "llm_loop",
+ "forecast": {"k816_mid": 0.08, "k816_low": 0.06, "k816_high": 0.105, "cost_per_L": 0.67, "expected_failure_mode": "coarser 3 um grains with 0.3 grain porosity leave larger D1; solid conduction at 700", "confidence": "low"},
+ "retrieved_lessons": ["L005", "L006"]}

@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "name": "Opacified DE 70 mm + stone-wool batt 60 mm",
+  "lineage": "SYS",
+  "category": "whole_wall",
+  "form": "layered wall, hot to cold",
+  "processing": [
+   "pour DE",
+   "wrap batt outside"
+  ],
+  "unknowns": [
+   "batt k above 260 C is extrapolated",
+   "binder smoke on first firing"
+  ],
+  "parents": [
+   "DE-002-4f9c74"
+  ],
+  "layers": [
+   {
+    "name": "DE+chromite",
+    "thickness_mm": 70,
+    "material": {
+     "solids": {
+      "DE": 0.9,
+      "CHR": 0.1
+     },
+     "bulk_density": 170,
+     "bond": "loose"
+    }
+   },
+   {
+    "name": "stone wool batt",
+    "thickness_mm": 60,
+    "component": "ROCKWOOL_BATT_40"
+   }
+  ]
+ },
+ "operator": "localise_function",
+ "hypothesis": "A cheap batt in the cool zone (<400 C). Expect interface ~380 C, ~520 W/m2 at 130 mm for ~$33/m2: no better than DE alone per mm, so probably not worth it.",
+ "forecast": {
+  "q_W_m2": 520,
+  "usd_per_m2": 33,
+  "expected_failure_mode": "batt limit 400 C",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L010"
+ ]
+}

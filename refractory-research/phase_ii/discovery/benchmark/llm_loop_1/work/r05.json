@@ -1,0 +1,3 @@
+{"outcome": "confirmed", "cause": "k816_high 0.0951, near the forecast 0.09 and AT loose 420 (0.0939). Lower density cut conduction (0.0655->0.060) and contact (0.003) but radiation doubled (0.011->0.016) and D1 rose to 401 nm.",
+ "lessons": [{"text": "ATG80/CHR20 loose 300 (0.0951, 0.67 $/L) ties AT80/CHR20 loose 420 (0.0939, 0.40 $/L): going lighter trades conduction for radiation one-for-one at 20% CHR. At low density radiation needs more opacifier.", "scope": "BENCH", "confidence": "medium", "supersedes": []}],
+ "next": "Raise chromite to 35% on the AT matrix (cheap, adds little volume) to cut radiation."}

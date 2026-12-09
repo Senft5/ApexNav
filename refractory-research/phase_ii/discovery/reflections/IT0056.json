@@ -1,0 +1,6 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.059 [0.036-0.080] at $1.27/L vs forecast 0.064 [..0.081]. Conservative case exactly at 0.080: not a pass.",
+ "lessons": [],
+ "next": "size sensitivity"
+}

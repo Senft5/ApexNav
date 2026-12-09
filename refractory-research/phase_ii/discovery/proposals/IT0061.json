@@ -1,0 +1,43 @@
+{
+ "candidate": {
+  "name": "Loose DE + 30 % chromite at 10 um",
+  "lineage": "RAD",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "chromite optics (proxy)"
+  ],
+  "parents": [
+   "DE-005-62f00e"
+  ],
+  "material": {
+   "solids": {
+    "DE": 0.7,
+    "CHR": 0.3
+   },
+   "bulk_density": 210,
+   "bond": "loose",
+   "optics_override": {
+    "CHR": "mie:Fe3O4:10.0"
+   }
+  }
+ },
+ "operator": "change_grade",
+ "hypothesis": "DE is light, so radiation is larger to begin with: 0.016 -> ~0.05 at 10 um. Expect 0.125 [0.100-0.150]: no better than plain DE (0.134).",
+ "forecast": {
+  "k816_mid": 0.125,
+  "k816_low": 0.1,
+  "k816_high": 0.15,
+  "cost_per_L": 0.39,
+  "expected_failure_mode": "coarse opacifier",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L042"
+ ]
+}

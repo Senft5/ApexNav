@@ -1,0 +1,38 @@
+{
+ "candidate": {
+  "name": "Dry-pressed kaolin 560 kg/m3 + 15 % hematite",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "dry powder packed/pressed in the cavity",
+  "processing": [
+   "dry blend kaolin + red iron oxide",
+   "pack/press to 560 kg/m3",
+   "first firing dehydroxylates to metakaolin (mass loss 13 %)"
+  ],
+  "unknowns": [
+   "solid contact conduction of platelet compacts (no measurement exists)",
+   "pore-size distribution of air-floated kaolin"
+  ],
+  "parents": [],
+  "material": {
+   "solids": {
+    "KA": 0.85,
+    "FE": 0.15
+   },
+   "bulk_density": 560,
+   "bond": "pressed"
+  }
+ },
+ "operator": "seed",
+ "hypothesis": "Kaolin platelets (24 m2/g) at ~78 % porosity give a hydraulic pore ~230 nm; with cD 3 the effective pore is ~0.7 um, so gas ~0.03. Solid contact ~0.01, radiation ~0.03 with hematite at k=0 optics. Expect ~0.085, high case ~0.11. Cost ~$0.9/L.",
+ "forecast": {
+  "k816_mid": 0.085,
+  "k816_low": 0.065,
+  "k816_high": 0.115,
+  "cost_per_L": 0.95,
+  "expected_failure_mode": "solid conduction of a 22 vol% compact and coarse pores between agglomerates",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": []
+}

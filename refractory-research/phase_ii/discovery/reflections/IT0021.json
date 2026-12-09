@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.060 [0.043-0.083] at $2.36/L, as forecast. Replacing silica fume by attapulgite gives T1-class performance at 56 % of T1's cost with no fume fired-penalty; conservative case 0.083 just misses.",
+ "lessons": [
+  {
+   "text": "Fumed silica 20 / attapulgite 65 / opacifier 12 / fibre 3 at 400 kg/m3 matches T1 (0.060 vs 0.052 centre; 0.083 vs 0.090 conservative) at $2.4/L instead of $4.2/L; the attapulgite replaces silica fume and removes the fume neck-growth risk but adds the milling unknown.",
+   "scope": "FS",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "Raise fumed share to 30 % to bring the conservative case under 0.08."
+}

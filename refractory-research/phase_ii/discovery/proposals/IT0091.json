@@ -1,0 +1,73 @@
+{
+ "candidate": {
+  "name": "Microwave-puffed sodium silicate foam, 180 kg/m3",
+  "lineage": "FOAM",
+  "category": "architecture",
+  "form": "puffed silicate foam",
+  "processing": [
+   "dry water glass to a film",
+   "microwave"
+  ],
+  "unknowns": [
+   "melts to a bead at red heat (F09)"
+  ],
+  "parents": [
+   "FOAM-001-80e424"
+  ],
+  "arch": {
+   "type": "foam",
+   "solid": "soda_silicate",
+   "bulk_density": 180,
+   "cell_um": 300,
+   "strut_frac": 0.6,
+   "walls": "clear",
+   "t_limit_C": 600,
+   "t_limit_basis": "F09: hydrated sodium silicate foam collapses near 600 C",
+   "ingredients": [
+    {
+     "name": "sodium silicate solids",
+     "kg_per_kg_body": 1.0,
+     "usd_kg": [
+      3.0,
+      5.0,
+      8.0
+     ],
+     "basis": "precursors.csv SS"
+    }
+   ],
+   "evidence": {
+    "structure": "sourced: F06 snippet",
+    "stability": "sourced: F09 informal",
+    "price": "sourced: precursors.csv"
+   }
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [
+    "microwave oven"
+   ],
+   "steps": 3,
+   "active_hours": 1,
+   "elapsed_hours": 24,
+   "skill": 1,
+   "hazard": 1,
+   "min_purchase_usd": 35,
+   "process_kWh_per_L": 0.5,
+   "install": 1,
+   "maintenance": 0,
+   "durability": 0
+  }
+ },
+ "operator": "transform_precursor",
+ "hypothesis": "The easiest foam to make cannot be used: it softens far below 816 C. Predicted about 0.3 if it survived (clear walls, large cells).",
+ "forecast": {
+  "k816_mid": 0.3,
+  "k816_low": 0.2,
+  "k816_high": 0.4,
+  "cost_per_L": 0.9,
+  "expected_failure_mode": "melts",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

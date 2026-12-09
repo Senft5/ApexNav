@@ -1,0 +1,13 @@
+{
+ "outcome": "partly",
+ "cause": "342 W [259-455] against 313: within 10 %, wall 218, lid 67, floor 57 W. A passive kiln within 26 W of the evacuated one (316 W) at half its complexity score (33 against 69) and $26 of fill - if the unmeasured sheet performs.",
+ "lessons": [
+  {
+   "text": "If aligned vermiculite sheet performs as modelled, the owner's kiln needs 342 W [259-455] with sheets round the pot and flat in lid and floor, against 491 W for diatomite + blanket lid and 316 W for an evacuated diatomite wall. A passive anisotropic wall can match a pumped one. Conditional on L068's measurement.",
+   "scope": "KILN",
+   "confidence": "low",
+   "supersedes": []
+  }
+ ],
+ "next": "measure the sheet"
+}

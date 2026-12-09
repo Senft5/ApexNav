@@ -1,0 +1,103 @@
+{
+  "calibration_points": 12,
+  "params": {
+    "A_solid": 0.005686627800044167,
+    "c_D": 3.8616272556904434,
+    "e_R": 107.03652183151702
+  },
+  "std_err": {
+    "A_solid": 0.0005274931652700968,
+    "c_D": 0.26198595733744856,
+    "e_R": 4.685735616790385
+  },
+  "rmse_cal_W_mK": 0.00047691206434772655,
+  "param_correlation": [
+    [
+      1.0,
+      -0.895,
+      -0.182
+    ],
+    [
+      -0.895,
+      1.0,
+      0.544
+    ],
+    [
+      -0.182,
+      0.544,
+      1.0
+    ]
+  ],
+  "assumption_scans": {
+    "accommodation=0.5": {
+      "A_solid": 0.0056866309896239425,
+      "c_D": 11.58487672971561,
+      "e_R": 107.03650880434836,
+      "rmse": 0.0004769120643441346
+    },
+    "s_T=0.3": {
+      "A_solid": 0.006178219963167607,
+      "c_D": 3.7394580353007276,
+      "e_R": 102.34498865859456,
+      "rmse": 0.00046488833175304447
+    },
+    "s_T=0.6": {
+      "A_solid": 0.005250716486695276,
+      "c_D": 3.9762391342913284,
+      "e_R": 111.43355381811651,
+      "rmse": 0.0004967337179073376
+    }
+  },
+  "holdout_points": 37,
+  "rmse_holdout_W_mK": 0.006433085930919513,
+  "holdout_bias_W_mK": -0.003332432432432433
+}
+{'set': 'cal', 'sample': 'Promat MICROTHERM PANEL-1000R', 'rho': 240.0, 'T_C': 200.0, 'k_meas': 0.023, 'k_model': np.float64(0.0228), 'k_solid': np.float64(0.0042), 'k_gas': 0.0174, 'k_rad': 0.0012, 'err_pct': np.float64(-0.7)}
+{'set': 'cal', 'sample': 'Promat MICROTHERM PANEL-1000R', 'rho': 240.0, 'T_C': 400.0, 'k_meas': 0.026, 'k_model': np.float64(0.0266), 'k_solid': np.float64(0.0046), 'k_gas': 0.0184, 'k_rad': 0.0036, 'err_pct': np.float64(2.3)}
+{'set': 'cal', 'sample': 'Promat MICROTHERM PANEL-1000R', 'rho': 240.0, 'T_C': 600.0, 'k_meas': 0.031, 'k_model': np.float64(0.0316), 'k_solid': np.float64(0.005), 'k_gas': 0.0187, 'k_rad': 0.0078, 'err_pct': np.float64(1.9)}
+{'set': 'cal', 'sample': 'Promat MICROTHERM PANEL-1000R', 'rho': 240.0, 'T_C': 800.0, 'k_meas': 0.039, 'k_model': np.float64(0.0387), 'k_solid': np.float64(0.0055), 'k_gas': 0.0187, 'k_rad': 0.0145, 'err_pct': np.float64(-0.7)}
+{'set': 'cal', 'sample': 'Promat PROMALIGHT-1000X (SiC opacified)', 'rho': 280.0, 'T_C': 200.0, 'k_meas': 0.023, 'k_model': np.float64(0.0222), 'k_solid': np.float64(0.0055), 'k_gas': 0.0157, 'k_rad': 0.0011, 'err_pct': np.float64(-3.3)}
+{'set': 'cal', 'sample': 'Promat PROMALIGHT-1000X (SiC opacified)', 'rho': 280.0, 'T_C': 400.0, 'k_meas': 0.026, 'k_model': np.float64(0.0254), 'k_solid': np.float64(0.0061), 'k_gas': 0.0163, 'k_rad': 0.0031, 'err_pct': np.float64(-2.3)}
+{'set': 'cal', 'sample': 'Promat PROMALIGHT-1000X (SiC opacified)', 'rho': 280.0, 'T_C': 600.0, 'k_meas': 0.03, 'k_model': np.float64(0.0297), 'k_solid': np.float64(0.0066), 'k_gas': 0.0163, 'k_rad': 0.0067, 'err_pct': np.float64(-1.0)}
+{'set': 'cal', 'sample': 'Promat PROMALIGHT-1000X (SiC opacified)', 'rho': 280.0, 'T_C': 800.0, 'k_meas': 0.036, 'k_model': np.float64(0.0359), 'k_solid': np.float64(0.0072), 'k_gas': 0.0162, 'k_rad': 0.0125, 'err_pct': np.float64(-0.3)}
+{'set': 'cal', 'sample': 'Promat PROMALIGHT-1000R (no SiC; rutile per SDS A13)', 'rho': 320.0, 'T_C': 200.0, 'k_meas': 0.022, 'k_model': np.float64(0.0221), 'k_solid': np.float64(0.007), 'k_gas': 0.0141, 'k_rad': 0.0009, 'err_pct': np.float64(0.3)}
+{'set': 'cal', 'sample': 'Promat PROMALIGHT-1000R (no SiC; rutile per SDS A13)', 'rho': 320.0, 'T_C': 400.0, 'k_meas': 0.024, 'k_model': np.float64(0.0249), 'k_solid': np.float64(0.0077), 'k_gas': 0.0144, 'k_rad': 0.0027, 'err_pct': np.float64(3.6)}
+{'set': 'cal', 'sample': 'Promat PROMALIGHT-1000R (no SiC; rutile per SDS A13)', 'rho': 320.0, 'T_C': 600.0, 'k_meas': 0.029, 'k_model': np.float64(0.0287), 'k_solid': np.float64(0.0084), 'k_gas': 0.0144, 'k_rad': 0.0059, 'err_pct': np.float64(-1.0)}
+{'set': 'cal', 'sample': 'Promat PROMALIGHT-1000R (no SiC; rutile per SDS A13)', 'rho': 320.0, 'T_C': 800.0, 'k_meas': 0.034, 'k_model': np.float64(0.0343), 'k_solid': np.float64(0.0092), 'k_gas': 0.0142, 'k_rad': 0.0109, 'err_pct': np.float64(0.8)}
+{'set': 'holdout', 'sample': 'Promat MICROTHERM SLATTED-1000R', 'rho': 240.0, 'T_C': 200.0, 'k_meas': 0.025, 'k_model': np.float64(0.0228), 'k_solid': np.float64(0.0042), 'k_gas': 0.0174, 'k_rad': 0.0012, 'err_pct': np.float64(-8.7)}
+{'set': 'holdout', 'sample': 'Promat MICROTHERM SLATTED-1000R', 'rho': 240.0, 'T_C': 400.0, 'k_meas': 0.029, 'k_model': np.float64(0.0266), 'k_solid': np.float64(0.0046), 'k_gas': 0.0184, 'k_rad': 0.0036, 'err_pct': np.float64(-8.3)}
+{'set': 'holdout', 'sample': 'Promat MICROTHERM SLATTED-1000R', 'rho': 240.0, 'T_C': 600.0, 'k_meas': 0.035, 'k_model': np.float64(0.0316), 'k_solid': np.float64(0.005), 'k_gas': 0.0187, 'k_rad': 0.0078, 'err_pct': np.float64(-9.8)}
+{'set': 'holdout', 'sample': 'Promat MICROTHERM SLATTED-1000R', 'rho': 240.0, 'T_C': 800.0, 'k_meas': 0.044, 'k_model': np.float64(0.0387), 'k_solid': np.float64(0.0055), 'k_gas': 0.0187, 'k_rad': 0.0145, 'err_pct': np.float64(-12.0)}
+{'set': 'holdout', 'sample': 'Promat MICROTHERM MPS', 'rho': 320.0, 'T_C': 200.0, 'k_meas': 0.022, 'k_model': np.float64(0.0221), 'k_solid': np.float64(0.007), 'k_gas': 0.0141, 'k_rad': 0.0009, 'err_pct': np.float64(0.3)}
+{'set': 'holdout', 'sample': 'Promat MICROTHERM MPS', 'rho': 320.0, 'T_C': 400.0, 'k_meas': 0.024, 'k_model': np.float64(0.0249), 'k_solid': np.float64(0.0077), 'k_gas': 0.0144, 'k_rad': 0.0027, 'err_pct': np.float64(3.6)}
+{'set': 'holdout', 'sample': 'Promat MICROTHERM MPS', 'rho': 320.0, 'T_C': 600.0, 'k_meas': 0.029, 'k_model': np.float64(0.0287), 'k_solid': np.float64(0.0084), 'k_gas': 0.0144, 'k_rad': 0.0059, 'err_pct': np.float64(-1.0)}
+{'set': 'holdout', 'sample': 'Promat MICROTHERM MPS', 'rho': 320.0, 'T_C': 800.0, 'k_meas': 0.034, 'k_model': np.float64(0.0343), 'k_solid': np.float64(0.0092), 'k_gas': 0.0142, 'k_rad': 0.0109, 'err_pct': np.float64(0.8)}
+{'set': 'holdout', 'sample': 'Promat AEROGUARD 160 kg/m3', 'rho': 160.0, 'T_C': 200.0, 'k_meas': 0.031, 'k_model': np.float64(0.0257), 'k_solid': np.float64(0.002), 'k_gas': 0.0219, 'k_rad': 0.0019, 'err_pct': np.float64(-17.0)}
+{'set': 'holdout', 'sample': 'Promat AEROGUARD 160 kg/m3', 'rho': 160.0, 'T_C': 400.0, 'k_meas': 0.04, 'k_model': np.float64(0.0317), 'k_solid': np.float64(0.0022), 'k_gas': 0.0241, 'k_rad': 0.0054, 'err_pct': np.float64(-20.7)}
+{'set': 'holdout', 'sample': 'Promat AEROGUARD 160 kg/m3', 'rho': 160.0, 'T_C': 600.0, 'k_meas': 0.051, 'k_model': np.float64(0.0395), 'k_solid': np.float64(0.0024), 'k_gas': 0.0253, 'k_rad': 0.0118, 'err_pct': np.float64(-22.6)}
+{'set': 'holdout', 'sample': 'Promat AEROGUARD 160 kg/m3', 'rho': 160.0, 'T_C': 800.0, 'k_meas': 0.064, 'k_model': np.float64(0.0504), 'k_solid': np.float64(0.0026), 'k_gas': 0.0259, 'k_rad': 0.0218, 'err_pct': np.float64(-21.3)}
+{'set': 'holdout', 'sample': 'Promat AEROGUARD 220 kg/m3', 'rho': 220.0, 'T_C': 200.0, 'k_meas': 0.027, 'k_model': np.float64(0.0233), 'k_solid': np.float64(0.0036), 'k_gas': 0.0184, 'k_rad': 0.0014, 'err_pct': np.float64(-13.6)}
+{'set': 'holdout', 'sample': 'Promat AEROGUARD 220 kg/m3', 'rho': 220.0, 'T_C': 400.0, 'k_meas': 0.031, 'k_model': np.float64(0.0275), 'k_solid': np.float64(0.0039), 'k_gas': 0.0196, 'k_rad': 0.0039, 'err_pct': np.float64(-11.4)}
+{'set': 'holdout', 'sample': 'Promat AEROGUARD 220 kg/m3', 'rho': 220.0, 'T_C': 600.0, 'k_meas': 0.039, 'k_model': np.float64(0.0329), 'k_solid': np.float64(0.0043), 'k_gas': 0.0201, 'k_rad': 0.0085, 'err_pct': np.float64(-15.5)}
+{'set': 'holdout', 'sample': 'Promat AEROGUARD 220 kg/m3', 'rho': 220.0, 'T_C': 800.0, 'k_meas': 0.05, 'k_model': np.float64(0.0407), 'k_solid': np.float64(0.0047), 'k_gas': 0.0202, 'k_rad': 0.0159, 'err_pct': np.float64(-18.5)}
+{'set': 'holdout', 'sample': 'Morgan WDS Ultra Board', 'rho': 230.0, 'T_C': 200.0, 'k_meas': 0.022, 'k_model': np.float64(0.0231), 'k_solid': np.float64(0.0039), 'k_gas': 0.0179, 'k_rad': 0.0013, 'err_pct': np.float64(4.8)}
+{'set': 'holdout', 'sample': 'Morgan WDS Ultra Board', 'rho': 230.0, 'T_C': 400.0, 'k_meas': 0.027, 'k_model': np.float64(0.027), 'k_solid': np.float64(0.0043), 'k_gas': 0.019, 'k_rad': 0.0037, 'err_pct': np.float64(0.0)}
+{'set': 'holdout', 'sample': 'Morgan WDS Ultra Board', 'rho': 230.0, 'T_C': 600.0, 'k_meas': 0.034, 'k_model': np.float64(0.0322), 'k_solid': np.float64(0.0047), 'k_gas': 0.0194, 'k_rad': 0.0082, 'err_pct': np.float64(-5.3)}
+{'set': 'holdout', 'sample': 'Morgan WDS Ultra Board', 'rho': 230.0, 'T_C': 800.0, 'k_meas': 0.044, 'k_model': np.float64(0.0397), 'k_solid': np.float64(0.0051), 'k_gas': 0.0194, 'k_rad': 0.0152, 'err_pct': np.float64(-9.8)}
+{'set': 'holdout', 'sample': 'Morgan WDS Nextra Board', 'rho': 275.0, 'T_C': 200.0, 'k_meas': 0.022, 'k_model': np.float64(0.0223), 'k_solid': np.float64(0.0053), 'k_gas': 0.0159, 'k_rad': 0.0011, 'err_pct': np.float64(1.3)}
+{'set': 'holdout', 'sample': 'Morgan WDS Nextra Board', 'rho': 275.0, 'T_C': 400.0, 'k_meas': 0.023, 'k_model': np.float64(0.0255), 'k_solid': np.float64(0.0059), 'k_gas': 0.0165, 'k_rad': 0.0031, 'err_pct': np.float64(10.9)}
+{'set': 'holdout', 'sample': 'Morgan WDS Nextra Board', 'rho': 275.0, 'T_C': 600.0, 'k_meas': 0.027, 'k_model': np.float64(0.0299), 'k_solid': np.float64(0.0064), 'k_gas': 0.0166, 'k_rad': 0.0068, 'err_pct': np.float64(10.7)}
+{'set': 'holdout', 'sample': 'Morgan WDS Nextra Board', 'rho': 275.0, 'T_C': 800.0, 'k_meas': 0.033, 'k_model': np.float64(0.0362), 'k_solid': np.float64(0.007), 'k_gas': 0.0165, 'k_rad': 0.0127, 'err_pct': np.float64(9.6)}
+{'set': 'holdout', 'sample': 'Morgan WDS Shape', 'rho': 325.0, 'T_C': 200.0, 'k_meas': 0.025, 'k_model': np.float64(0.0221), 'k_solid': np.float64(0.0072), 'k_gas': 0.0139, 'k_rad': 0.0009, 'err_pct': np.float64(-11.7)}
+{'set': 'holdout', 'sample': 'Morgan WDS Shape', 'rho': 325.0, 'T_C': 400.0, 'k_meas': 0.031, 'k_model': np.float64(0.0248), 'k_solid': np.float64(0.0079), 'k_gas': 0.0142, 'k_rad': 0.0027, 'err_pct': np.float64(-19.9)}
+{'set': 'holdout', 'sample': 'Morgan WDS Shape', 'rho': 325.0, 'T_C': 600.0, 'k_meas': 0.037, 'k_model': np.float64(0.0286), 'k_solid': np.float64(0.0087), 'k_gas': 0.0142, 'k_rad': 0.0058, 'err_pct': np.float64(-22.6)}
+{'set': 'holdout', 'sample': 'Morgan WDS Shape', 'rho': 325.0, 'T_C': 800.0, 'k_meas': 0.042, 'k_model': np.float64(0.0341), 'k_solid': np.float64(0.0094), 'k_gas': 0.014, 'k_rad': 0.0107, 'err_pct': np.float64(-18.7)}
+{'set': 'holdout', 'sample': 'Morgan Min-K TE 1400', 'rho': 320.0, 'T_C': 149.0, 'k_meas': 0.029, 'k_model': np.float64(0.0214), 'k_solid': np.float64(0.0068), 'k_gas': 0.0139, 'k_rad': 0.0007, 'err_pct': np.float64(-26.2)}
+{'set': 'holdout', 'sample': 'Morgan Min-K TE 1400', 'rho': 320.0, 'T_C': 204.0, 'k_meas': 0.03, 'k_model': np.float64(0.0221), 'k_solid': np.float64(0.007), 'k_gas': 0.0141, 'k_rad': 0.001, 'err_pct': np.float64(-26.3)}
+{'set': 'holdout', 'sample': 'Morgan Min-K TE 1400', 'rho': 320.0, 'T_C': 316.0, 'k_meas': 0.03, 'k_model': np.float64(0.0236), 'k_solid': np.float64(0.0074), 'k_gas': 0.0144, 'k_rad': 0.0018, 'err_pct': np.float64(-21.3)}
+{'set': 'holdout', 'sample': 'Morgan Min-K TE 1400', 'rho': 320.0, 'T_C': 427.0, 'k_meas': 0.033, 'k_model': np.float64(0.0253), 'k_solid': np.float64(0.0078), 'k_gas': 0.0145, 'k_rad': 0.003, 'err_pct': np.float64(-23.3)}
+{'set': 'holdout', 'sample': 'Morgan Min-K TE 1400', 'rho': 320.0, 'T_C': 538.0, 'k_meas': 0.037, 'k_model': np.float64(0.0274), 'k_solid': np.float64(0.0082), 'k_gas': 0.0144, 'k_rad': 0.0047, 'err_pct': np.float64(-26.0)}
+{'set': 'holdout', 'sample': 'Morgan Min-K TE 1400', 'rho': 320.0, 'T_C': 649.0, 'k_meas': 0.043, 'k_model': np.float64(0.0299), 'k_solid': np.float64(0.0086), 'k_gas': 0.0144, 'k_rad': 0.0069, 'err_pct': np.float64(-30.5)}
+{'set': 'holdout', 'sample': 'ThermoDyne/Unifrax Excelblok ST', 'rho': 320.0, 'T_C': 260.0, 'k_meas': 0.015, 'k_model': np.float64(0.0229), 'k_solid': np.float64(0.0072), 'k_gas': 0.0143, 'k_rad': 0.0013, 'err_pct': np.float64(52.4)}
+{'set': 'holdout', 'sample': 'ThermoDyne/Unifrax Excelblok ST', 'rho': 320.0, 'T_C': 538.0, 'k_meas': 0.017, 'k_model': np.float64(0.0274), 'k_solid': np.float64(0.0082), 'k_gas': 0.0144, 'k_rad': 0.0047, 'err_pct': np.float64(61.0)}
+{'set': 'holdout', 'sample': 'ThermoDyne/Unifrax Excelblok ST', 'rho': 320.0, 'T_C': 816.0, 'k_meas': 0.029, 'k_model': np.float64(0.0348), 'k_solid': np.float64(0.0092), 'k_gas': 0.0142, 'k_rad': 0.0114, 'err_pct': np.float64(20.0)}

@@ -1,0 +1,17 @@
+{
+ "iterations": 116,
+ "with_numeric_forecast": 113,
+ "median_abs_forecast_error_pct": 6.1,
+ "max_abs_forecast_error_pct": 149.6,
+ "outcomes": {
+  "confirmed": 70,
+  "inconclusive": 2,
+  "not_evaluable": 3,
+  "partly": 20,
+  "refuted": 21
+ },
+ "not_evaluable": 3,
+ "vetoed": 50,
+ "lessons": 74,
+ "active_lessons": 57
+}

@@ -1,0 +1,105 @@
+{
+ "candidate": {
+  "name": "Same cement body, 30 % zircon, pessimistic needles (0.5 um)",
+  "lineage": "NEEDLE",
+  "category": "architecture",
+  "form": "cast-in-place monolith",
+  "processing": [
+   "mix cement, zircon and thickener into three times its weight of water",
+   "cast in place",
+   "cure wet 1 day",
+   "dry",
+   "first firing slowly to 650 C"
+  ],
+  "unknowns": [
+   "whether a paste at water ratio 3 sets without bleeding (needs a thickener)",
+   "needle width 0.25 um assumed",
+   "shrinkage on firing not found",
+   "fired body is a dehydrated cement: it may re-hydrate if wetted",
+   "this cement is a relative of the cement the owner excluded: the owner must say whether the exclusion covers it",
+   "that the retail product is sulfoaluminate-based was not confirmed in an opened source"
+  ],
+  "parents": [
+   "NEEDLE-006-66efd9"
+  ],
+  "arch": {
+   "type": "needle_network",
+   "green": {
+    "d_nm": 500,
+    "phi": 0.27,
+    "solid": "ettringite"
+   },
+   "fired": {
+    "solid": "fired_ettringite",
+    "mass_yield": 0.59,
+    "lateral_keep": 0.9
+   },
+   "shrink_linear": [
+    0.02,
+    0.06,
+    0.15
+   ],
+   "junction": "cemented",
+   "opacifier": {
+    "ZR": 0.3
+   },
+   "t_limit_C": 900,
+   "t_limit_basis": "assumed: C02 snippet (8 MPa left at 800 C; re-sintering starts above 600 C)",
+   "ingredients": [
+    {
+     "name": "rapid-setting sulfoaluminate cement",
+     "kg_per_kg_body": 0.7,
+     "usd_kg": [
+      0.9,
+      1.13,
+      1.8
+     ],
+     "basis": "C01 snippet: $45 per 88 lb, listings conflict"
+    },
+    {
+     "name": "zircon flour",
+     "kg_per_kg_body": 0.3,
+     "usd_kg": [
+      7.0,
+      9.0,
+      12.0
+     ],
+     "basis": "precursors.csv ZR"
+    }
+   ],
+   "evidence": {
+    "structure": "assumed: needle width, and a uniform sub-micron pore structure at water ratio 3",
+    "stability": "assumed: snippets only (C02); shrinkage at 800 C not found",
+    "price": "assumed: one conflicting retail snippet (C01)"
+   }
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [
+    "mould"
+   ],
+   "steps": 5,
+   "active_hours": 1.5,
+   "elapsed_hours": 96,
+   "skill": 1,
+   "hazard": 1,
+   "min_purchase_usd": 50,
+   "process_kWh_per_L": 0.4,
+   "install": 1,
+   "maintenance": 0,
+   "durability": null
+  }
+ },
+ "operator": "change_particle_geometry",
+ "hypothesis": "If the needles are twice as thick the pores are 1.4 um and gas conduction rises to about 0.04: about 0.10.",
+ "forecast": {
+  "k816_mid": 0.1,
+  "k816_low": 0.075,
+  "k816_high": 0.14,
+  "cost_per_L": 1.5,
+  "expected_failure_mode": "needle width",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

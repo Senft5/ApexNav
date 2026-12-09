@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "name": "Fumed silica 8 / attapulgite 60 / chromite 32, pressed 440",
+  "lineage": "CLAY",
+  "category": "dry_body",
+  "form": "rammed dry fill",
+  "processing": [
+   "mill clay",
+   "dry blend",
+   "press or ram"
+  ],
+  "unknowns": [
+   "chromite optics (proxy)",
+   "chromate risk if the clay carries carbonates"
+  ],
+  "parents": [
+   "CLAY-012-acabf1"
+  ],
+  "material": {
+   "solids": {
+    "FS": 0.08,
+    "AT": 0.6,
+    "CHR": 0.32
+   },
+   "bulk_density": 440,
+   "bond": "pressed"
+  }
+ },
+ "operator": "add_precursor",
+ "hypothesis": "A no-feedback LLM run in the benchmark scored 0.084 conservative with 5 % fumed silica at $0.96/L (benchmark/llm_blind_2 IT0011; that result is known to me, so this is an extrapolation from it, not a blind forecast). With 8 %: 0.064 [0.047-0.081] at ~$1.24/L.",
+ "forecast": {
+  "k816_mid": 0.064,
+  "k816_low": 0.047,
+  "k816_high": 0.081,
+  "cost_per_L": 1.24,
+  "expected_failure_mode": "just misses the conservative target",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection",
+ "retrieved_lessons": [
+  "L039",
+  "L014"
+ ]
+}
