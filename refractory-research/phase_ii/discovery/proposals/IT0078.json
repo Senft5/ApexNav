@@ -1,0 +1,68 @@
+{
+ "candidate": {
+  "name": "Owner's kiln: loose perlite 55 mm wall, perlite floor 60 mm, blanket lid 50 mm",
+  "lineage": "KILN",
+  "category": "kiln",
+  "form": "cylindrical kiln",
+  "processing": [
+   "pour"
+  ],
+  "unknowns": [
+   "pot wall (10 mm terracotta) neglected",
+   "lid construction assumed: 50 mm blanket",
+   "element leads and lid gap not modelled"
+  ],
+  "parents": [],
+  "kiln": {
+   "r_chamber_mm": 130,
+   "height_mm": 280,
+   "wall": [
+    {
+     "name": "perlite",
+     "thickness_mm": 55,
+     "component": "PERLITE_LOOSE_128"
+    }
+   ],
+   "lid": [
+    {
+     "name": "blanket lid",
+     "thickness_mm": 50,
+     "component": "RCF_BLANKET_128"
+    }
+   ],
+   "floor": [
+    {
+     "name": "perlite",
+     "thickness_mm": 60,
+     "component": "PERLITE_LOOSE_128"
+    }
+   ],
+   "t_hot_C": 816,
+   "power_W": 1300
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [],
+   "steps": 2,
+   "active_hours": 0.5,
+   "elapsed_hours": 0.5,
+   "skill": 0,
+   "hazard": 1,
+   "min_purchase_usd": 40,
+   "process_kWh_per_L": 0.0,
+   "install": 0,
+   "maintenance": 0,
+   "durability": 2
+  }
+ },
+ "operator": "seed",
+ "hypothesis": "Cylindrical geometry: wall about 400 W, lid 140 W, floor 100 W at 816 C; holds on 1300 W with a wide margin.",
+ "forecast": {
+  "Q_W": 640,
+  "usd_total": 8.4,
+  "expected_failure_mode": "none; lid and floor are a third of the loss",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

@@ -92,3 +92,19 @@ Two economic regimes follow:
 ## What would reopen the plan
 A measurement. In order: the kiln hold-power comparison of perlite and plain DE, the DE shrinkage test, then the
 opacifier tests (EXPERIMENTS.md 1-4). Desk work that could still change the picture is listed in STATE.md.
+
+## Phase II-B (2026-12-09): plan reopened by the owner
+Objective restated by the owner: the simplest, cheapest, most accessible route to extraordinary high-temperature
+insulation; atmospheric-pressure passive materials first; vacuum only as a whole system; different architectures,
+not more silica-and-clay blends; no global stop because an evaluator ran out.
+
+Done this cycle (record: `PHASE_II_B.md`):
+1. Nine independent literature branches (K M N W B F P X S) asked to falsify, plus two checks by the investigator (C).
+2. Architecture and cylindrical-kiln models; engine support; build records; complexity score; conditional status.
+3. 39 pre-registered iterations (IT0078-IT0116) in lineages KILN, FELT, FOAM, LAM, NEEDLE, XERO, BIO; lessons L061-L074.
+4. Premise checks overturned several leads and started a second cycle; a forecast error (IT0113) started a third.
+5. Search-policy comparison repeated under model 2.1 (numerical arms re-run, language-model arms re-scored).
+6. Complexity-adjusted frontier and kiln table in the exports.
+
+Open (STATE.md has the order): the two measurements, primary sources for the two conditional candidates, fresh
+language-model benchmark arms, a better radiation model for plate stacks.

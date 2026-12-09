@@ -92,3 +92,34 @@ The audit (`INDEPENDENT_AUDIT.md`) found three wrong premises and several weaker
   it is listed as an open direction, not evaluated.
 To undo: revert the four precursor rows, `SCEN["high"][0]` in `models/material.py` and `MODEL_VERSION`, then run
 `reevaluate-stale`.
+
+## P2-D10 (2026-12-09) Phase II-B: reopened search, architecture models, feasibility record, model 2.0 -> 2.1
+
+The owner rejected the Phase II stopping point (`PHASE_II_B_DIRECTIVE.md`). Calls made, each reversible:
+
+1. **Separate architecture models instead of forcing everything into the powder model** (`models/architectures.py`:
+   fibre felt, needle network, laminate, lamellar, foam; `models/kiln.py`: cylinder). Solid conductivities are ASSUMED
+   class values except three set on data (fired clay on grade-23 firebrick, the dielectric-fibre scattering plateau on
+   128 kg/m3 blanket at 800 C, in-plane conductivity of exfoliated lamellae on loose vermiculite at 25 C). Model-form
+   band +/-25 %. Undo: delete the two modules and the `arch`/`kiln` branches of the engine.
+2. **Drying-collapse criterion** for wet needle networks: capillary pressure 4*gamma/D against van Wyk stiffness
+   k*E*phi^3, giving phi^2(1-phi) = 4*gamma/(k*E*d) with k = 0.3/0.1/0.03. Derived, not validated.
+3. **Lamellar model**: a tilted plate carries k_perp*cos^2 + k_par*sin^2 (upper estimate); radiation crosses N partly
+   reflecting plates per metre with a thin-film reflectance law; separate platelets pass heat through a constriction
+   (radius 10/30/100 nm ASSUMED) and their in-plane route is throttled by shear lag through the gas.
+4. **Feasibility record and complexity score.** complexity = steps + active hours + 0.1 x elapsed hours + 2 x skill
+   + 4 x hazard + installation + 2 x maintenance + 2 x (pieces of extra equipment) + 15 if it needs continuously
+   running equipment + 6 if it needs specialized manufacturing. The weights are a judgment. Powder-model candidates
+   have no build record; the export gives them a category default (poured 6.5, pressed or bonded 22, non-air 69.4).
+5. **`conditional` status.** An architecture candidate whose structure, stability or price is not marked
+   `sourced:` is kept off the supported frontier and reported on a separate one. "What-if" bounds are on neither.
+6. **Model 2.1** = 2.0 plus the lamellar model, the corrected gym-chalk price (X07, X19) and a rice-husk-ash
+   precursor row. All earlier iterations were re-evaluated; none of their conductivities changed.
+7. **Phase II-B source ids** are prefixed `2B-` in `data/sources.csv` and `data/measured_properties.csv` (branch B01
+   becomes `2B-B01`) because Phase II already used the letters A-H. Lessons and notes use the short form.
+8. **Kiln geometry**: the 12-inch pot is taken as a 260 mm bore x 280 mm cylinder, wall gap 55 mm, a 50 mm blanket
+   lid and a 60 mm floor of the wall fill; the pot wall is neglected. ASSUMED; the owner has not given the lid or floor.
+9. **Sulfoaluminate cement** is not calcium aluminate cement, but it is a close relative. It was evaluated and is
+   flagged in every such candidate as needing the owner's word on whether the exclusion covers it.
+10. **Not done, for budget**: fresh language-model benchmark arms (stored arms were re-scored); an opened-source check
+    of the cement price and chemistry (two search summaries only, `research/notes_b/C_notes.md`).

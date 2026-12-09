@@ -1,0 +1,119 @@
+{
+ "candidate": {
+  "name": "Magnesium oxysulfate (5-1-7) whisker gel, 8 vol%, 30 % zircon, fired 650 C to MgO + MgSO4",
+  "lineage": "NEEDLE",
+  "category": "architecture",
+  "form": "cast-in-place monolith",
+  "processing": [
+   "dissolve Epsom salt + citric acid",
+   "stir in reactive magnesia and zircon",
+   "cast",
+   "cure",
+   "dry",
+   "fire 650 C"
+  ],
+  "unknowns": [
+   "no set body below 600 kg/m3 is reported (S04)",
+   "reactive light-burned MgO has no US retail source found (S notes)",
+   "anhydrous MgSO4 takes up water in humid storage",
+   "MgO conducts well"
+  ],
+  "parents": [
+   "NEEDLE-001-136a53"
+  ],
+  "arch": {
+   "type": "needle_network",
+   "green": {
+    "d_nm": 150,
+    "phi": 0.08,
+    "solid": {
+     "k300": 1.0,
+     "k_exp": 0.0,
+     "rho": 1900,
+     "E": 30000000000.0
+    }
+   },
+   "fired": {
+    "solid": "magnesia",
+    "mass_yield": 0.6,
+    "lateral_keep": 0.9
+   },
+   "shrink_linear": [
+    0.02,
+    0.06,
+    0.15
+   ],
+   "junction": "bonded",
+   "opacifier": {
+    "ZR": 0.3
+   },
+   "t_limit_C": 950,
+   "t_limit_basis": "S01: MgSO4 loses SO3 from 950-1000 C",
+   "ingredients": [
+    {
+     "name": "Epsom salt",
+     "kg_per_kg_body": 0.75,
+     "usd_kg": [
+      0.9,
+      1.3,
+      1.8
+     ],
+     "basis": "S09 50 lb"
+    },
+    {
+     "name": "reactive magnesia",
+     "kg_per_kg_body": 0.6,
+     "usd_kg": [
+      5.0,
+      33.0,
+      95.0
+     ],
+     "basis": "S10: only supplement or lab grades found"
+    },
+    {
+     "name": "zircon flour",
+     "kg_per_kg_body": 0.3,
+     "usd_kg": [
+      7.0,
+      9.0,
+      12.0
+     ],
+     "basis": "precursors.csv ZR"
+    }
+   ],
+   "evidence": {
+    "structure": "assumed: whiskers sourced (S01) but a low-density set body is not",
+    "stability": "sourced: S01 TG (shape after firing from abstract)",
+    "price": "assumed: no retail reactive MgO"
+   }
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [
+    "mould"
+   ],
+   "steps": 7,
+   "active_hours": 3,
+   "elapsed_hours": 96,
+   "skill": 2,
+   "hazard": 1,
+   "min_purchase_usd": 60,
+   "process_kWh_per_L": 0.4,
+   "install": 1,
+   "maintenance": 0,
+   "durability": null
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "Same pore size as ettringite but magnesia conducts several times better through the junctions: about 0.14, and the magnesia cannot be bought at a hobby price.",
+ "forecast": {
+  "k816_mid": 0.14,
+  "k816_low": 0.1,
+  "k816_high": 0.2,
+  "cost_per_L": 5.0,
+  "expected_failure_mode": "solid conduction of MgO; MgO availability",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

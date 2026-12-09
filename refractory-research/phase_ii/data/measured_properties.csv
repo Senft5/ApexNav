@@ -494,3 +494,235 @@ H,derived (NIST WebBook via models/air.py),dry air,N2/O2/Ar,,gas thermal conduct
 H,derived (A30 fit),PROMASIL-1000 calcium silicate,xonotlite board,245,effective Rosseland extinction,14-41,m2/kg,25-800,mean,two-form fit to 4 vendor points,derived,H_notes item 10,non-identifiable split
 H,derived (A36 fit),loose expanded perlite,perlite,128,effective Rosseland extinction,14-20,m2/kg,93-816,mean,two-form fit to digitised chart,derived,H_notes item 9/11,
 H,H06,xonotlite insulation,xonotlite,,specific spectral extinction (lower bound over measured spectrum),>7,m2/kg,25,n/a,FTIR transmission of thin sample,measured,abstract (snippet),full text not opened
+2B-B,2B-B01,Sil-O-Cel 16L brick (assignment uncertain),,,thermal conductivity,0.133,W/(m.K),260,as stated in conditions,,snippet,research/notes_b/B_data.csv,"JM brochure, mean temp 500 F, converted from 0.92 Btu.in; OCR read by tool"
+2B-B,2B-B01,Sil-O-Cel 16L brick (assignment uncertain),,,thermal conductivity,0.154,W/(m.K),538,as stated in conditions,,snippet,research/notes_b/B_data.csv,"mean temp 1000 F, converted from 1.07"
+2B-B,2B-B01,Sil-O-Cel 16L brick (assignment uncertain),,,thermal conductivity,0.176,W/(m.K),816,as stated in conditions,,snippet,research/notes_b/B_data.csv,"mean temp 1500 F, converted from 1.22"
+2B-B,2B-B01,Sil-O-Cel C-22 brick,,,thermal conductivity,0.300,W/(m.K),816,as stated in conditions,,snippet,research/notes_b/B_data.csv,2.08 Btu.in at 1500 F mean; OCR uncertain
+2B-B,2B-B01,Sil-O-Cel Super brick,,,thermal conductivity,0.316,W/(m.K),816,as stated in conditions,,snippet,research/notes_b/B_data.csv,2.19 Btu.in at 1500 F mean; OCR uncertain
+2B-B,2B-B02,K-23 insulating firebrick,,,thermal conductivity,0.16,Btu.in/(h.ft2.F),538,as stated in conditions,,vendor,research/notes_b/B_data.csv,ASTM C201 1000 F mean; modern benchmark
+2B-B,2B-B03,Lime-diatomite insulating shape (US2793131),,240-400,bulk density range,240-400,kg/m3,,as stated in conditions,,patent,research/notes_b/B_data.csv,15-25 lb/ft3; usable 2000 F; linear shrinkage <2%
+2B-B,2B-B04,Porous hydroxyapatite green body,,,thermal conductivity,0.24-0.29,W/(m.K),25,as stated in conditions,,snippet,research/notes_b/B_data.csv,>=40% porosity
+2B-B,2B-B04,Dense hydroxyapatite,,,thermal conductivity,1.5,W/(m.K),25,as stated in conditions,,snippet,research/notes_b/B_data.csv,100% dense
+2B-B,2B-B05,Bone ash,,,retail price,2-15,USD/lb,,as stated in conditions,,snippet,research/notes_b/B_data.csv,5-50 lb bags at ceramic suppliers; snippets; often sold out
+2B-B,2B-B09,Mullite insulating brick 520 kg/m3,,520,thermal conductivity,0.22,W/(m.K),800,as stated in conditions,,vendor,research/notes_b/B_data.csv,vendor sheet; lowest-density grade
+2B-B,2B-B10,Fly-ash cenospheres,,400-720,thermal conductivity,0.065,W/(m.K),,as stated in conditions,,snippet,research/notes_b/B_data.csv,review claim; test temperature not stated
+2B-B,2B-B12,Fly-ash cenospheres,,,thermal conductivity,0.054-0.095,W/(m.K),,as stated in conditions,,vendor,research/notes_b/B_data.csv,vendor product page
+2B-B,2B-B11,Fly-ash cenospheres,,,outer diameter,30-350,um,,as stated in conditions,,measured,research/notes_b/B_data.csv,wall 1-15 um
+2B-B,2B-B11,Cenosphere/CAC composite (modelled),,,thermal conductivity,0.42-0.63,W/(m.K),1400,as stated in conditions,,model,research/notes_b/B_data.csv,simulation only; CAC matrix 0.61
+2B-B,2B-B12,Fly-ash cenospheres,,,price bulk,700-1500,USD/short ton,,as stated in conditions,,snippet,research/notes_b/B_data.csv,24 t minimum; China; not hobby-pack
+2B-B,2B-B13,Pool-filter diatomite 25 lb,,,retail price,33-52,USD per 25 lb,,as stated in conditions,,snippet,research/notes_b/B_data.csv,Walmart/Home Depot/Leslie's snapshots
+2B-B,2B-B15,AAC,,,wollastonite DTA peak,835-843,C,,as stated in conditions,,patent,research/notes_b/B_data.csv,patent snippet; tobermorite breakdown
+2B-C,2B-C01,rapid-setting cement neat 88 lb bag,,,price,45.00,USD per 88 lb,,as stated in conditions,,snippet,research/notes_b/C_data.csv,one distributor page; other pages of the same seller disagree
+2B-C,2B-C02,calcium sulfoaluminate cement paste,,,residual compressive strength,8,MPa,800,as stated in conditions,,snippet,research/notes_b/C_data.csv,normal water ratio paste (dense); after heating
+2B-C,2B-C02,calcium sulfoaluminate cement paste,,,density after heating / initial,65.5,%,800,as stated in conditions,,snippet,research/notes_b/C_data.csv,second paper in the same search
+2B-F,2B-F01,K23 insulating firebrick,,513,thermal conductivity,0.20,W/(m.K),815,as stated in conditions,,snippet,research/notes_b/F_data.csv,ASTM C182 mean temp; 0.13 at 260 C and 0.17 at 540 C
+2B-F,2B-F02,K23 insulating firebrick,,,thermal conductivity,0.20,W/(m.K),815,as stated in conditions,,snippet,research/notes_b/F_data.csv,older datasheet; 0.16 at 538 C
+2B-F,2B-F03,CT-23 Chinese IFB,,~500,thermal conductivity,0.22,W/(m.K),800,as stated in conditions,,snippet,research/notes_b/F_data.csv,vendor table
+2B-F,2B-F05,alumina foam,,100,thermal conductivity,0.12,W/(m.K),20,as stated in conditions,,snippet,research/notes_b/F_data.csv,room temperature; rises with T above 510 C (783 K) due to radiation
+2B-F,2B-F04,alumina ceramic foams 80 um pores,,porosity 75-92%,regime,conduction-dominated; radiation small,,to 1200,as stated in conditions,,snippet,research/notes_b/F_data.csv,cells 80 um vs 190-400 um for others
+2B-F,2B-F06,sodium silicate microwave foam 100 wt%,,~180,thermal conductivity,0.065,W/(m.K),unstated (likely near room),as stated in conditions,,snippet,research/notes_b/F_data.csv,porosity ~91%; volume +500%
+2B-F,2B-F08,sodium silicate foam boric acid modified,,<100,thermal conductivity,<0.044,W/(m.K),unstated (likely room),as stated in conditions,,snippet,research/notes_b/F_data.csv,compressive strength >0.7 MPa; building insulation
+2B-F,2B-F09,sodium silicate water glass foam,,,hydrated Na silicate water release,600-620,C,600,as stated in conditions,,snippet,research/notes_b/F_data.csv,water release observed in glass foaming
+2B-F,2B-F09,sodium silicate foam unmodified,,,collapse,melts to bead in seconds at red-orange heat,,700-900,as stated in conditions,,snippet,research/notes_b/F_data.csv,hobbyist torch observation; MgCl2 exchanged foam survived minutes
+2B-F,2B-F10,H2O2 foamed fly ash geopolymer,,700-1400,thermal conductivity,0.1-0.2,W/(m.K),20,as stated in conditions,,snippet,research/notes_b/F_data.csv,room temperature; strength 3 MPa at 400 C then 11 MPa at 800 C
+2B-F,2B-F11,metakaolin geopolymer foam with coal fly ash,,259-350,thermal conductivity,0.087-0.094,W/(m.K),20,as stated in conditions,,snippet,research/notes_b/F_data.csv,room temperature
+2B-F,2B-F12,metakaolin biomass-ash geopolymer foam,,310,thermal conductivity,0.073,W/(m.K),20,as stated in conditions,,snippet,research/notes_b/F_data.csv,room temperature; dilatometry to 1000 C
+2B-F,2B-F13,K-metakaolin geopolymer foam with basalt fibre,,,shrinkage trend,increases with temperature,,400-1200,as stated in conditions,,snippet,research/notes_b/F_data.csv,density also rises
+2B-F,2B-F14,foam glass (CRT glass) Ar- or N2-sintered,,<600,cell gas,binary Ar-CO2 or N2-CO2,,20,as stated in conditions,,snippet,research/notes_b/F_data.csv,GC analysis; Ar-rich lower k at low density
+2B-F,2B-F15,basic aluminium sulfate,,,SO3 release range,360-950 (peak 880-950),C,360-950,as stated in conditions,,snippet,research/notes_b/F_data.csv,thermal analysis
+2B-F,2B-F16,aluminium sulfate from kaolin,,,optimum calcination for SO3,877,C,877,as stated in conditions,,snippet,research/notes_b/F_data.csv,earlier work 700-900 C
+2B-F,2B-F18,sodium silicate solution,,,price,15.36,USD per US gallon,,as stated in conditions,,snippet,research/notes_b/F_data.csv,chemistry store 1 gal; Etsy 40% 1 gal $19.99
+2B-F,2B-F18,sodium silicate solution bulk,,,price,0.86,USD per lb,,as stated in conditions,,snippet,research/notes_b/F_data.csv,Univar IBC 100-299 gal
+2B-F,2B-F19,metakaolin wholesale,,,price,160-180,USD per metric ton,,as stated in conditions,,snippet,research/notes_b/F_data.csv,Alibaba; not US retail
+2B-K,2B-K01,AES mat 90% Insulfrax+10% silica,,190,k,0.0603,W/mK,200,as stated in conditions,,measured,research/notes_b/K_data.csv,"air ASTM C177, fibres 3-5 and 9 um"
+2B-K,2B-K01,AES mat 90% Insulfrax+10% silica,,190,k,0.0749,W/mK,400,as stated in conditions,,measured,research/notes_b/K_data.csv,air ASTM C177
+2B-K,2B-K01,AES mat 90% Insulfrax+10% silica,,190,k,0.0998,W/mK,600,as stated in conditions,,measured,research/notes_b/K_data.csv,air ASTM C177
+2B-K,2B-K01,AES mat 90% Insulfrax+10% silica,,190,k,0.133,W/mK,800,as stated in conditions,,measured,research/notes_b/K_data.csv,air ASTM C177
+2B-K,2B-K01,AES mat 90% Insulfrax+10% silica,,210,k,0.137,W/mK,800,as stated in conditions,,measured,research/notes_b/K_data.csv,air ASTM C177
+2B-K,2B-K02,RCF/AES blanket,,128,k,0.17-0.20,W/mK,800,as stated in conditions,,snippet,research/notes_b/K_data.csv,vendor datasheets via search result; ASTM C201 hot wire
+2B-K,2B-K03,silica fibre mat 6 um no aerogel,,160,k,0.158,W/mK,750,as stated in conditions,,measured,research/notes_b/K_data.csv,derived from 'aerogel+20%SiC is half of bare mat'; fibre 6 um
+2B-K,2B-K03,silica fibre mat+aerogel+20% SiC,,202,k,0.0792,W/mK,750,as stated in conditions,,measured,research/notes_b/K_data.csv,fibre 6 um; atmosphere not stated
+2B-K,2B-K03,silica fibre mat+aerogel+20% SiC,,202,k,0.0357,W/mK,25,as stated in conditions,,measured,research/notes_b/K_data.csv,
+2B-K,2B-K04,high-silica needle mat Q-Fiber,,96,k,0.104,W/mK,538,as stated in conditions,,snippet,research/notes_b/K_data.csv,ASTM C518
+2B-K,2B-K04,high-silica needle mat Q-Fiber,,96,shrinkage L/W/thickness,2.6/4.0/9.0,%,982,as stated in conditions,,snippet,research/notes_b/K_data.csv,
+2B-K,2B-K05,high-silica needle mat (Chinese vendors),,130-180,k,<0.14,W/mK,800,as stated in conditions,,snippet,research/notes_b/K_data.csv,vendor claim
+2B-K,2B-K05,high-silica needle mat (Chinese vendors),,90-170,shrinkage,<=12.5 standard; <=5 preshrunk,%,980,as stated in conditions,,snippet,research/notes_b/K_data.csv,30 min
+2B-K,2B-K06,rayon graphite felt,,,k,0.4,W/mK,1000,as stated in conditions,,snippet,research/notes_b/K_data.csv,density and atmosphere unstated
+2B-K,2B-K06,carbon felt Olmec GS-90,,90,k,0.18-0.22,W/mK,,as stated in conditions,,snippet,research/notes_b/K_data.csv,temperature and atmosphere unstated
+2B-K,2B-K07,silica felt + 10 wt% TiO2 3-4 um,,,k reduction vs plain,over 20,%,760,as stated in conditions,,snippet,research/notes_b/K_data.csv,older NASA-type study
+2B-K,2B-K08,glass fibre 3.8 um vs 5.6 um,,approx 16-54,k reduction,5.5-8.4,%,260,as stated in conditions,,measured,research/notes_b/K_data.csv,ASTM C177; units not stated
+2B-K,2B-K09,potassium titanate Tismo,,,fibre diameter,0.2-0.6,um,,as stated in conditions,,vendor,research/notes_b/K_data.csv,length 10-20 um
+2B-K,2B-K10,rayon felt relic alumina/zirconia,,,linear shrinkage,40-60 of original size,%,350-900 firing,as stated in conditions,,patent,research/notes_b/K_data.csv,AlCl3 2-3 M or ZrOCl2 2.86 M
+2B-K,2B-K10,relic alumina felt,,,breaking strength,2,lb/in,,as stated in conditions,,patent,research/notes_b/K_data.csv,
+2B-K,2B-K11,basalt wool,,,crystallisation onset,800,C,800,as stated in conditions,,snippet,research/notes_b/K_data.csv,XRD
+2B-K,2B-K12,Rockwool block,,,shrinkage,3.1,%,800-1000,as stated in conditions,,snippet,research/notes_b/K_data.csv,heat treatment
+2B-K,2B-K13,RCF blanket 1x24in x25ft (118 L),,128,price,113.66,USD per roll,20,as stated in conditions,,snippet,research/notes_b/K_data.csv,Zoro 3-pack $340.99; about $0.96/L
+2B-K,2B-K14,RCF blanket 1x48in x25ft (236 L),,128,price,149.99,USD per roll,20,as stated in conditions,,snippet,research/notes_b/K_data.csv,Home Depot UniTherm; about $0.64/L
+2B-K,2B-K15,stone wool board Comfortboard 80,,,price,about 45,USD per 6 sheets 1.5x24x48in,20,as stated in conditions,,snippet,research/notes_b/K_data.csv,"old forum post, about $0.26/L"
+2B-M,2B-M03,Silicone-bonded phlogopite mica paper (Gund Mica P),,1900,k through-plane,0.23,W/(m.K),50,as stated in conditions,,vendor,research/notes_b/M_data.csv,"ASTM E1461 laser flash, perpendicular"
+2B-M,2B-M03,Silicone-bonded phlogopite mica paper (Gund Mica P),,1900,k in-plane,0.21,W/(m.K),250,as stated in conditions,,vendor,research/notes_b/M_data.csv,"ASTM E1461, horizontal"
+2B-M,2B-M03,Silicone-bonded phlogopite mica paper (Gund Mica P),,1900,max intermittent temperature,900,C,,as stated in conditions,,vendor,research/notes_b/M_data.csv,max continuous 700 C
+2B-M,2B-M04,Pamitherm 41130 phlogopite paper,,,k,0.18,W/(m.K),,as stated in conditions,,snippet,research/notes_b/M_data.csv,ISO 8301; test T and density not stated
+2B-M,2B-M05,Mica film,,,k,0.3,W/(m.K),20,as stated in conditions,,snippet,research/notes_b/M_data.csv,RS PRO datasheet; orientation unstated
+2B-M,2B-M06,Phlogopite board generic,,2500-2900,k,0.4-0.8,W/(m.K),,as stated in conditions,,snippet,research/notes_b/M_data.csv,ASTM C518; low-quality source
+2B-M,2B-M08,Fluorohectorite/PVP nacre-like film,,,k cross-plane,0.11-0.15,W/(m.K),~25,as stated in conditions,,snippet,research/notes_b/M_data.csv,anisotropy 28-33; polymer bonded
+2B-M,2B-M10,Vermiculite board (VITCAS),,,k,0.29,W/(m.K),800,as stated in conditions,,snippet,research/notes_b/M_data.csv,column mapping uncertain; 0.22/0.25/0.29/0.30 at 400/600/800/1000
+2B-M,2B-M09,K-silicate bonded vermiculite board,,562,bulk density,562,kg/m3,25,as stated in conditions,,measured,research/notes_b/M_data.csv,board used in expansion test
+2B-M,2B-M09,Flash-expanded vermiculite grains,,,bulk density,84-125,kg/m3,25,as stated in conditions,,measured,research/notes_b/M_data.csv,grains from three sources
+2B-M,2B-M11,Loose exfoliated vermiculite,,,k,0.063,W/(m.K),20,as stated in conditions,,snippet,research/notes_b/M_data.csv,datasheet
+2B-M,2B-M01,Gold foil + Saffil MLI (sample 1-4),,48,bulk density,47-48,kg/m3,,as stated in conditions,,measured,research/notes_b/M_data.csv,4 foils (13.3 mm) or 26.6 mm thick; foils 0.0104 mm; measured 300-1300 K; 101 kPa k values only in graphs
+2B-M,2B-M02,"Gold foil + alumina MLI, 5 foils",,37.1,bulk density,37.1,kg/m3,,as stated in conditions,,measured,research/notes_b/M_data.csv,3.83 mm spacers 24 kg/m3
+2B-M,2B-M12,Oxidised 304 stainless,,,total emissivity,0.65,,800,as stated in conditions,,snippet,research/notes_b/M_data.csv,flame-exposed plate; 5 min oxidation at 800 C
+2B-M,2B-M13,Oxidised 347 stainless,,,total hemispherical emissivity,0.87-0.91,,,as stated in conditions,,snippet,research/notes_b/M_data.csv,temperature range unconfirmed
+2B-M,2B-M14,Talc,,,dehydroxylation,800-1000,C,800-1000,as stated in conditions,,snippet,research/notes_b/M_data.csv,onset to complete
+2B-M,2B-M15,Mica 325 mesh water ground,,,price,33,USD/kg,,as stated in conditions,,vendor,research/notes_b/M_data.csv,45 kg drum $1497.44 Spectrum Chemical; size as sold 325 mesh
+2B-M,2B-M15,Mica 325 mesh water ground,,,price,138,USD/kg,,as stated in conditions,,snippet,research/notes_b/M_data.csv,2.5 kg VWR $344.6
+2B-M,2B-M16,Cosmetic mica powder,,,price,93,USD/kg,,as stated in conditions,,snippet,research/notes_b/M_data.csv,1 lb pack $42 eBay
+2B-M,2B-M17,Horticultural vermiculite,,,price,6,USD/kg,,as stated in conditions,,estimate,research/notes_b/M_data.csv,$78.19 per 4 cu ft; estimated 100-130 kg/m3
+2B-N,2B-N04,ettringite crystals,,,width l50/w50,0.30,um,20,as stated in conditions,,measured,research/notes_b/N_data.csv,precipitated synthetic; length 1.38 um
+2B-N,2B-N06,ettringite rods in paste,,,width,10-20,nm,20,as stated in conditions,,snippet,research/notes_b/N_data.csv,length 1-2 um; C3A+gypsum paste
+2B-N,2B-N05,ettringite whiskers,,,diameter/length,1-2 / 50-100,um,20,as stated in conditions,,patent,research/notes_b/N_data.csv,5-20% solids; 70-100 C; patent
+2B-N,2B-N01,satin white,,,fraction below 2 um,>=80,wt%,20,as stated in conditions,,patent,research/notes_b/N_data.csv,patent requirement
+2B-N,2B-N04,ettringite,,,total mass loss to 1100 C,46.4,%,1100,as stated in conditions,,measured,research/notes_b/N_data.csv,TGA 5 C/min N2
+2B-N,2B-N04,ettringite,,,phase at 900 C,CaO+anhydrite+calcium aluminate,,900,as stated in conditions,,measured,research/notes_b/N_data.csv,TGA/XRD
+2B-N,2B-N04,ettringite,,,main dehydration,50-210,C,,as stated in conditions,,measured,research/notes_b/N_data.csv,to AFm-14H + bassanite 34.6% loss
+2B-N,2B-N03,CSA mortar 100% perlite,,,linear shrinkage,1.9,%,650,as stated in conditions,,measured,research/notes_b/N_data.csv,heated
+2B-N,2B-N03,CSA mortar 100% perlite,,,linear shrinkage,2.5,%,1000,as stated in conditions,,measured,research/notes_b/N_data.csv,heated
+2B-N,2B-N09,CSA foamed concrete,,278,thermal conductivity,0.072,W/m.K,20,as stated in conditions,,snippet,research/notes_b/N_data.csv,room temp
+2B-N,2B-N10,ettringite binder foam,,,k target,0.15,W/m.K,20,as stated in conditions,,patent,research/notes_b/N_data.csv,patent target
+2B-N,2B-N13,gypsum board,,,shrinkage,23,%,950,as stated in conditions,,snippet,research/notes_b/N_data.csv,onset ~600 C anhydrite sintering
+2B-N,2B-N13,gypsum board,,,shrinkage,>10,%,1000,as stated in conditions,,snippet,research/notes_b/N_data.csv,other patent
+2B-N,2B-N14,lightweight gypsum panel,,,thermal conductivity,0.28,W/m.K,20,as stated in conditions,,snippet,research/notes_b/N_data.csv,
+2B-N,2B-N02,5-1-7 MOS whisker,,,diameter/length,0.1-0.2 / 10-20,um,20,as stated in conditions,,measured,research/notes_b/N_data.csv,citrate+ammonia route
+2B-N,2B-N02,5-1-7 MOS whisker,,,MgSO4 decomposition,981,C,981,as stated in conditions,,measured,research/notes_b/N_data.csv,TG
+2B-N,2B-N02,5-1-7 MOS whisker,,,heated to MgO,0.1-0.2 x 10-20,um,1000,as stated in conditions,,measured,research/notes_b/N_data.csv,120 min hold; no BET
+2B-N,2B-N16,MgO from magnesite,,,grain size,23.85 to 86.37,nm,400-1150,as stated in conditions,,measured,research/notes_b/N_data.csv,SSA decreases
+2B-N,2B-N18,nesquehonite calcined,,,BET,11,m2/g,200,as stated in conditions,,snippet,research/notes_b/N_data.csv,still acicular
+2B-N,2B-N19,aluminium sulfate,,,price,~5.1,USD/kg,,as stated in conditions,,snippet,research/notes_b/N_data.csv,50 lb Walmart $115.99 (ambiguous listing)
+2B-N,2B-N19,hydrated lime Type S,,,price,~1.4,USD/kg,,as stated in conditions,,snippet,research/notes_b/N_data.csv,50 lb Ace $31.99-32.99
+2B-N,2B-N19,plaster of Paris,,,price,2.0-3.8,USD/kg,,as stated in conditions,,snippet,research/notes_b/N_data.csv,25 lb HD $22.98-27.58; Walmart $32.82-43.32
+2B-N,2B-N19,Epsom salt,,,price,2.5-3.1,USD/kg,,as stated in conditions,,snippet,research/notes_b/N_data.csv,25 lb ~$28; 50 lb Walmart $69.99
+2B-P,2B-P10,vermiculite board (Vitcas),,750,thermal conductivity,0.22,W/(m.K),400,as stated in conditions,,vendor,research/notes_b/P_data.csv,datasheet table
+2B-P,2B-P10,vermiculite board (Vitcas),,750,thermal conductivity,0.25,W/(m.K),600,as stated in conditions,,vendor,research/notes_b/P_data.csv,datasheet table
+2B-P,2B-P10,vermiculite board (Vitcas),,750,thermal conductivity,0.29,W/(m.K),800,as stated in conditions,,vendor,research/notes_b/P_data.csv,datasheet table
+2B-P,2B-P10,vermiculite board (Vitcas),,750,thermal conductivity,0.30,W/(m.K),1000,as stated in conditions,,vendor,research/notes_b/P_data.csv,datasheet table
+2B-P,2B-P11,vermiculite board (Dinboard DC600),,650,thermal conductivity,0.296,W/(m.K),800,as stated in conditions,,snippet,research/notes_b/P_data.csv,density given as 600-700
+2B-P,2B-P11,vermiculite board (Pumica K),,750,thermal conductivity,0.29,W/(m.K),800,as stated in conditions,,snippet,research/notes_b/P_data.csv,
+2B-P,2B-P06,montmorillonite film,,2400,cross-plane thermal conductivity,0.26,W/(m.K),25,as stated in conditions,,measured,research/notes_b/P_data.csv,vacuum-filtered 101 um film laser flash
+2B-P,2B-P06,montmorillonite film,,2400,in-plane thermal conductivity,2.2,W/(m.K),25,as stated in conditions,,measured,research/notes_b/P_data.csv,same film; text says ~2.5
+2B-P,2B-P07,vermiculite-ceramic composite,,,k across press direction (in lamella plane),0.81,W/(m.K),,as stated in conditions,,snippet,research/notes_b/P_data.csv,35% vermiculite 30% SiO2 10% Al2O3 25% cellulose; temp unstated
+2B-P,2B-P07,vermiculite-ceramic composite,,,k parallel to press direction (through lamellae),0.52,W/(m.K),,as stated in conditions,,snippet,research/notes_b/P_data.csv,same
+2B-P,2B-P08,liquid-exfoliated vermiculite,,,thermal conductivity,<0.1,W/(m.K),,as stated in conditions,,snippet,research/notes_b/P_data.csv,direction and density unknown
+2B-P,2B-P16,uncompacted calcined kaolin,,,loose bulk density,160-240,kg/m3,25,as stated in conditions,,patent,research/notes_b/P_data.csv,10-15 lb/ft3 from patent
+2B-P,2B-P16,uncompacted air-floated kaolin,,,loose bulk density,320-480,kg/m3,25,as stated in conditions,,patent,research/notes_b/P_data.csv,20-30 lb/ft3 from patent
+2B-P,2B-P17,kaolin powder (Sigma-Aldrich),,,bulk density,470,kg/m3,25,as stated in conditions,,snippet,research/notes_b/P_data.csv,catalogue
+2B-P,2B-P21,talc BT2213 Fabi,,,price,1.18,USD/lb,,as stated in conditions,,vendor,research/notes_b/P_data.csv,50 lb bag Clay King; $1.32/lb small lots; mesh not stated
+2B-P,2B-P22,Glomax LL calcined kaolin,,,price,2.21,USD/lb,,as stated in conditions,,vendor,research/notes_b/P_data.csv,50 lb tier The Ceramic Shop; $3.94/lb at 1 lb
+2B-P,2B-P24b,Glomax LL calcined kaolin,,,price,1.84,USD/lb,,as stated in conditions,,snippet,research/notes_b/P_data.csv,50 lb Archie Bray
+2B-P,2B-P23,Glomax LL calcined kaolin,,,particle size,99.5% <325 mesh; 14-20% <2 um,,,as stated in conditions,,vendor,research/notes_b/P_data.csv,digitalfire
+2B-P,2B-P24,muscovite mica 325 mesh water ground (Spectrum),,,price,33,USD/kg,,as stated in conditions,,snippet,research/notes_b/P_data.csv,45 kg $1497.44 lab reagent
+2B-P,2B-P18,talc,,,decomposition onset,800,C,800,as stated in conditions,,measured,research/notes_b/P_data.csv,to enstatite + amorphous silica; peak ~895 C
+2B-P,2B-P20,kaolinite,,,dehydroxylation range,550-900,C,,as stated in conditions,,snippet,research/notes_b/P_data.csv,spinel ~980 C
+2B-S,2B-S01,5Mg(OH)2.MgSO4.7H2O whiskers,,,whisker length,10-20,um,35,as stated in conditions,,measured,research/notes_b/S_data.csv,MgSO4 20wt% + NH3 + 0.8wt% sodium citrate; 1 atm; powder not a body
+2B-S,2B-S01,5Mg(OH)2.MgSO4.7H2O whiskers,,,whisker diameter,0.1-0.2,um,35,as stated in conditions,,measured,research/notes_b/S_data.csv,same
+2B-S,2B-S01,5-1-7 whiskers,,,cumulative mass loss to 450 C (water + Mg(OH)2 -> MgO),40.5,%,450,as stated in conditions,,measured,research/notes_b/S_data.csv,TG in N2 10 C/min
+2B-S,2B-S01,5-1-7 whiskers,,,cumulative mass loss at MgSO4 breakdown,54.6,%,981,as stated in conditions,,measured,research/notes_b/S_data.csv,TG in N2; MgSO4 -> MgO + SO2 + O2 peak
+2B-S,2B-S06,MgSO4 anhydrous,,,decomposition onset in N2 (equilibrium about 1080 C),1100,C,1100,as stated in conditions,,snippet,research/notes_b/S_data.csv,TG-DSC in N2 (not air)
+2B-S,2B-S04,Foamed MOS cement with iron tailings,,600-900,dry density range,600-900,kg/m3,20,as stated in conditions,,measured,research/notes_b/S_data.csv,foaming agent; pores 10-200 um
+2B-S,2B-S04,Foamed MOS cement with iron tailings,,600-900,compressive strength,5.27-7.69,MPa,20,as stated in conditions,,measured,research/notes_b/S_data.csv,40% iron tailings
+2B-S,2B-S04,Light-burned MgO,,,active MgO content,66.93,%,,as stated in conditions,,measured,research/notes_b/S_data.csv,MgO 86.41 wt%; hydration method
+2B-S,2B-S07,MOS cement,,,compressive strength peak,133.8,MPa,400,as stated in conditions,,snippet,research/notes_b/S_data.csv,dense mix; sharp drop by 600 C
+2B-S,2B-S12,Hydromagnesite particles,,100-250,bulk density,100-250,kg/m3,,as stated in conditions,,patent,research/notes_b/S_data.csv,patent claim
+2B-S,2B-S12,Hydromagnesite mixed phase,,100-250,thermal conductivity,25-45,mW/(m.K),20,as stated in conditions,,patent,research/notes_b/S_data.csv,patent claim; room temperature
+2B-S,2B-S14,Hydromagnesite,,,decomposition range,220-550,C,,as stated in conditions,,snippet,research/notes_b/S_data.csv,loses H2O and CO2 to MgO
+2B-S,2B-S15,Nesquehonite,,,crystal size,100 x 5 (needles) or <2 (plates),um,,as stated in conditions,,snippet,research/notes_b/S_data.csv,low-temperature precipitation; reagents unconfirmed
+2B-S,2B-S16,Ettringite whiskers,,,size,20-30 x 2-5,um,,as stated in conditions,,patent,research/notes_b/S_data.csv,patent
+2B-S,2B-S17,Satin white,,,crystal size,1.5 x 0.15 (units unclear) or 1-20 plates,um,,as stated in conditions,,snippet,research/notes_b/S_data.csv,patents/papers
+2B-S,2B-S18,Ettringite,,,dehydration onset,40-150,C,,as stated in conditions,,snippet,research/notes_b/S_data.csv,to monosulfate/metaettringite
+2B-S,2B-S20,Gypsum board after 1000 C exposure,,,thermal conductivity,0.27,W/(m.K),20,as stated in conditions,,snippet,research/notes_b/S_data.csv,room temperature measurement of dense board
+2B-S,2B-S20,Anhydrite wallboard,,,linear shrinkage near 1000 C,>10,%,1000,as stated in conditions,,patent,research/notes_b/S_data.csv,patent statement
+2B-S,2B-S21,MAP cement,,,residual strength after 1000 C,4.8-9.2,MPa,1000,as stated in conditions,,snippet,research/notes_b/S_data.csv,porosity 30-43%
+2B-S,2B-S09,Epsom salt 50 lb ag grade,,,price,1.2,USD/kg,,as stated in conditions,,vendor,research/notes_b/S_data.csv,$27.60 per 50 lb bag at farm shop (range $20-70)
+2B-S,2B-S10,MgO supplement powder 1 lb,,,price,33,USD/kg,,as stated in conditions,,vendor,research/notes_b/S_data.csv,$14.99 per 1 lb Target listing
+2B-S,2B-S10,MgO light lab grade 1 kg,,,price,94.7,USD/kg,,as stated in conditions,,vendor,research/notes_b/S_data.csv,Scientific Labs 1 kg
+2B-W,2B-W01,"acid-leached rice husk ash (1N HCl, 1 h)",,,BET,248.21,m2/g,600,as stated in conditions,,measured,research/notes_b/W_data.csv,burn 2 h in air
+2B-W,2B-W01,"acid-leached rice husk ash (1N HCl, 1 h)",,,BET,250.32,m2/g,900,as stated in conditions,,measured,research/notes_b/W_data.csv,burn 2 h in air
+2B-W,2B-W01,"acid-leached rice husk ash (1N HCl, 1 h)",,,BET,200.02,m2/g,1200,as stated in conditions,,measured,research/notes_b/W_data.csv,burn 0.5 h
+2B-W,2B-W01,acid-leached rice husk ash (1N H2SO4 / 1N HNO3),,,BET,232.97 / 241.76,m2/g,600,as stated in conditions,,measured,research/notes_b/W_data.csv,burn 2 h
+2B-W,2B-W01,boiling-water-leached rice husk ash (2.5-10 h),,,BET,120.85-137.96,m2/g,900,as stated in conditions,,measured,research/notes_b/W_data.csv,burn 2 h
+2B-W,2B-W01,unleached rice husk ash,,,BET,74.88,m2/g,600,as stated in conditions,,measured,research/notes_b/W_data.csv,2 h
+2B-W,2B-W01,unleached rice husk ash,,,BET,10.59,m2/g,900,as stated in conditions,,measured,research/notes_b/W_data.csv,"2 h; quartz at 700, cristobalite+tridymite at 900"
+2B-W,2B-W01,unleached rice husk ash,,,K2O,2.53,wt%,600,as stated in conditions,,measured,research/notes_b/W_data.csv,2 h
+2B-W,2B-W01,acid-leached rice husk ash,,,K2O,0.06,wt%,600,as stated in conditions,,measured,research/notes_b/W_data.csv,HCl/H2SO4/HNO3
+2B-W,2B-W01,acid-leached rice husk ash,,,phase,amorphous at 900 C for 6 h; cristobalite/quartz from 1200 C,,900,as stated in conditions,,measured,research/notes_b/W_data.csv,XRD
+2B-W,2B-W01,water-leached rice husk ash,,,phase,amorphous 900 C 6 h; incipient cristobalite at 7 h,,900,as stated in conditions,,measured,research/notes_b/W_data.csv,XRD
+2B-W,2B-W31,rice husk silica (de Souza et al.),,,BET,~500,m2/g,,as stated in conditions,,snippet,research/notes_b/W_data.csv,alkali metals reduce area; cristobalite on long high-T sintering
+2B-W,2B-W02,halloysite nanotubes,,,BET,50.33,m2/g,25,as stated in conditions,,measured,research/notes_b/W_data.csv,untreated
+2B-W,2B-W02,halloysite nanotubes,,,BET,49.42,m2/g,800,as stated in conditions,,measured,research/notes_b/W_data.csv,1 h hold
+2B-W,2B-W02,halloysite nanotubes,,,BET,36.32,m2/g,900,as stated in conditions,,measured,research/notes_b/W_data.csv,1 h hold
+2B-W,2B-W02,halloysite nanotubes,,,BET,30.23,m2/g,1000,as stated in conditions,,measured,research/notes_b/W_data.csv,1 h hold
+2B-W,2B-W03,boehmite/pseudoboehmite,,,phase,"gamma at 550, delta at 800, theta at 1000, alpha at 1200",,800,as stated in conditions,,measured,research/notes_b/W_data.csv,3 h holds
+2B-W,2B-W03,as-dried pseudoboehmite (80 C synthesis),,,BET,332.7,m2/g,80,as stated in conditions,,measured,research/notes_b/W_data.csv,dried not calcined
+2B-W,2B-W03,as-dried boehmite (160 C synthesis),,,BET,187.6,m2/g,160,as stated in conditions,,measured,research/notes_b/W_data.csv,hydrothermal
+2B-W,2B-W04,Zr-doped pseudoboehmite,,,BET,145-225,m2/g,850-950,as stated in conditions,,patent,research/notes_b/W_data.csv,0.5-24 h hold; patent claim
+2B-W,2B-W05,Mg(Al)O from Mg-Al LDH,,,BET,162,m2/g,800,as stated in conditions,,snippet,research/notes_b/W_data.csv,15 h (snippet); attribution to patent unconfirmed
+2B-W,2B-W05,Mg(Al)O from Mg-Al LDH,,,BET,110,m2/g,900,as stated in conditions,,snippet,research/notes_b/W_data.csv,15 h; traces of spinel
+2B-W,2B-W06,Mg-Al hydrotalcite,,,phase,spinel onset ~900 C,,900,as stated in conditions,,snippet,research/notes_b/W_data.csv,review/patent statements
+2B-W,2B-W07,halloysite,,,morphology,tubes and mesoporosity intact below 900 C; distorted at 1000 C,,900,as stated in conditions,,snippet,research/notes_b/W_data.csv,
+2B-W,2B-W08,Kanuma allophane,,,DTA exotherm,920,C,920,as stated in conditions,,snippet,research/notes_b/W_data.csv,crystallisation exotherm; no BET at 800 C found
+2B-W,2B-W09,silica aerogel,,,BET,1000 to 450,m2/g,900,as stated in conditions,,snippet,research/notes_b/W_data.csv,sintering
+2B-W,2B-W10,silica gel,,,BET,about 1/4 of original,,1000,as stated in conditions,,snippet,research/notes_b/W_data.csv,stable to 500 C then falls
+2B-W,2B-W11,clinoptilolite,,,phase,dominant to 800 C; albite+cristobalite above,,800,as stated in conditions,,snippet,research/notes_b/W_data.csv,HT-XRD
+2B-W,2B-W12,MgO/Al2O3/ZrO2 powder beds,,,k,not read,W/mK,100-850,as stated in conditions,,snippet,research/notes_b/W_data.csv,dry air; solid fraction 0.49-0.70; gas conduction dominates
+2B-W,2B-W14,precipitated silica Sipernat 340,,160,tamped density,160,kg/m3,25,as stated in conditions,,vendor,research/notes_b/W_data.csv,ISO 787-11
+2B-W,2B-W14,precipitated silica Sipernat 340,,,BET,175,m2/g,25,as stated in conditions,,vendor,research/notes_b/W_data.csv,d50 20 um
+2B-W,2B-W15,New Zealand halloysite,,,price,4.40,USD/lb (=9.70/kg),,as stated in conditions,,vendor,research/notes_b/W_data.csv,Sheffield Pottery 1 lb; 0.1% on 240 mesh
+2B-W,2B-W16,silicon dioxide powder,,,price,26.97 per 500 g (=53.9/kg); 306.55 per 20 kg (=15.3/kg),USD,,as stated in conditions,,vendor,research/notes_b/W_data.csv,BulkSupplements; type and size not stated
+2B-W,2B-W17,Kanuma,,,price,61,USD per 13 L (=4.7/L),,as stated in conditions,,vendor,research/notes_b/W_data.csv,sold weight 8.0-9.6 lb per bag; grains 3/32 to 3/4 in
+2B-W,2B-W19,rice hulls,,,price,17.99 per 5 lb (=7.9/kg),USD,,as stated in conditions,,vendor,research/notes_b/W_data.csv,Grow Organic
+2B-W,2B-W20,rice hulls,,,price,22.95 per 5 lb (=10.1/kg); 99.99 per 45 lb (=4.9/kg),USD,,as stated in conditions,,snippet,research/notes_b/W_data.csv,Walmart Home Brew Ohio; Nature's Seed
+2B-W,2B-W21,alumina hydrate (gibbsite),,,price,2.74-3.85/lb ; Sheffield 82 per 50 lb (=3.6/kg),USD,,as stated in conditions,,snippet,research/notes_b/W_data.csv,pottery suppliers
+2B-W,2B-W22,sodium silicate solution,,,price,32,USD per gallon,,as stated in conditions,,snippet,research/notes_b/W_data.csv,SiO2 content not found
+2B-W,2B-W23,aluminium sulfate,,,price,78.86 per 50 lb (=3.5/kg),USD,,as stated in conditions,,snippet,research/notes_b/W_data.csv,garden listing
+2B-W,2B-W24,silica gel cat litter,,,price,2.0-2.9/lb (=4.5-6.3/kg),USD,,as stated in conditions,,snippet,research/notes_b/W_data.csv,8 lb bags
+2B-W,2B-W25,activated alumina 1/8 in beads,,,price,53 per 6 lb (=19.5/kg),USD,,as stated in conditions,,snippet,research/notes_b/W_data.csv,
+2B-W,2B-W26,akadama,,,price,43.99-56.50 per 14 L (=3.1-4.0/L),USD,,as stated in conditions,,snippet,research/notes_b/W_data.csv,
+2B-W,2B-W27,alum sludge,,,phase,poorly crystalline eta-alumina at 825 C; alpha at 1100 C,,825,as stated in conditions,,snippet,research/notes_b/W_data.csv,cement study
+2B-X,2B-X01,gibbsite plates (I-gibbsite) calcined,,,BET surface area,24.9,m2/g,25,as stated in conditions,,measured,research/notes_b/X_data.csv,pristine plates 0.2-0.6 um x 32 nm
+2B-X,2B-X01,gibbsite -> chi-alumina,,,BET surface area,347,m2/g,300,as stated in conditions,,measured,research/notes_b/X_data.csv,3 h hold
+2B-X,2B-X01,gibbsite -> chi/kappa alumina,,,BET surface area,25.4,m2/g,1000,as stated in conditions,,measured,research/notes_b/X_data.csv,3 h hold; kappa+alpha; pseudomorph lost on alpha formation
+2B-X,2B-X01,gibbsite -> alpha-alumina,,,BET surface area,4.0,m2/g,1500,as stated in conditions,,measured,research/notes_b/X_data.csv,3 h
+2B-X,2B-X01,Bayer gibbsite -> chi-alumina,,,BET surface area max,370,m2/g,400,as stated in conditions,,measured,research/notes_b/X_data.csv,abstract says 400 C; text says 650 C (inconsistent)
+2B-X,2B-X01,gibbsite calcined,,,pore volume,unknown,cm3/g,,as stated in conditions,,estimate,research/notes_b/X_data.csv,not reported by X01
+2B-X,2B-X01,gibbsite -> chi/kappa,,,pseudomorph hexagonal plate shape kept,yes,,300-900,as stated in conditions,,measured,research/notes_b/X_data.csv,outlines intact to 900 C; broken at 1000 C by alpha
+2B-X,2B-X05,alumina hydrate (pottery),,,price,3.07,USD/kg*0.4536 = 6.77 USD/kg ; listed 3.07 USD/lb,,as stated in conditions,,vendor,research/notes_b/X_data.csv,55 lb bag; Clay King; mesh not stated
+2B-X,2B-X06,alumina hydrate (pottery),,,price,2.92,USD/lb,,as stated in conditions,,vendor,research/notes_b/X_data.csv,55 lb tier Marjon
+2B-X,2B-X13,activated alumina beads 1/8in,,,price,4.40-5.80,USD/lb,,as stated in conditions,,vendor,research/notes_b/X_data.csv,25 lb bag/pail
+2B-X,2B-X14,activated alumina beads,,750-770,BET,320-360,m2/g,,as stated in conditions,,vendor,research/notes_b/X_data.csv,fresh bead; pore volume 0.50 cc/g
+2B-X,2B-X14,activated alumina beads,,,thermal conductivity hot,unknown,W/mK,,as stated in conditions,,estimate,research/notes_b/X_data.csv,none found
+2B-X,2B-X07,light basic magnesium carbonate USP extra light,,100,bulk density,100 typical (150 max),kg/m3,,as stated in conditions,,vendor,research/notes_b/X_data.csv,325 mesh 45 um as sold
+2B-X,2B-X07,light basic magnesium carbonate USP extra light,,,price,20.00,USD per 1 lb,,as stated in conditions,,vendor,research/notes_b/X_data.csv,only pack size; COA only for 44 lb+
+2B-X,2B-X08,light magnesium carbonate,,,bulk density,96-160,kg/m3,,as stated in conditions,,vendor,research/notes_b/X_data.csv,6-10 lb/ft3
+2B-X,2B-X19,loose gym chalk 3 lb,,,price,22.99,USD per 3 lb,,as stated in conditions,,snippet,research/notes_b/X_data.csv,Cannon Sports Walmart
+2B-X,2B-X09,light MgO USP,,,loose density,190-300,kg/m3,,as stated in conditions,,vendor,research/notes_b/X_data.csv,12-19 lb/ft3; 99% -325 mesh
+2B-X,2B-X10,light active MgO,,,BET as sold,70-120,m2/g,,as stated in conditions,,vendor,research/notes_b/X_data.csv,fresh
+2B-X,2B-X20,MgO from basic MgCO3,,,BET at 800-1000 C holds,unknown,m2/g,,as stated in conditions,,estimate,research/notes_b/X_data.csv,only qualitative decrease found
+2B-X,2B-X10,MgO light,,,rehydration,takes up H2O and CO2 from air more than heavy MgO,,25,as stated in conditions,,snippet,research/notes_b/X_data.csv,qualitative
+2B-X,2B-X11,85% magnesia block,,224,density max,224,kg/m3,,as stated in conditions,,snippet,research/notes_b/X_data.csv,14.0 lb/ft3 ASTM C319-55
+2B-X,2B-X11,85% magnesia block,,,service limit,~315,C,315,as stated in conditions,,snippet,research/notes_b/X_data.csv,about 600 F per ASTM C319-55
+2B-X,2B-X12,85% magnesia block,,,composition,85-95% MgCO3 + 10-15% asbestos,,,as stated in conditions,,snippet,research/notes_b/X_data.csv,
+2B-X,2B-X21,silica gel,,,BET vs T 600-1000 C,unknown,m2/g,,as stated in conditions,,estimate,research/notes_b/X_data.csv,no table found
+2B-X,2B-X15,precipitated silica Tixosil 38A,,,price,134.67,USD per 12.5 kg,,as stated in conditions,,vendor,research/notes_b/X_data.csv,16 um; out of stock; ~10.8 USD/kg
+2B-X,2B-X16,silica gel cat litter,,,price,16-17,USD per 8 lb,,as stated in conditions,,snippet,research/notes_b/X_data.csv,Chewy
+2B-X,2B-X04,rice hulls parboiled,,,price,32.50,USD per 50 lb (7 cu ft),,as stated in conditions,,vendor,research/notes_b/X_data.csv,Seven Springs Farm feed/garden store
+2B-X,2B-X17,raw rice husk,,,bulk density,59-114,kg/m3,,as stated in conditions,,snippet,research/notes_b/X_data.csv,various
+2B-X,2B-X03,rice husk ash from fluidized bed,,,BET,11.35,m2/g,,as stated in conditions,,measured,research/notes_b/X_data.csv,untreated
+2B-X,2B-X03,rice husk ash 700 C 1-3 h,,,BET,2.7-2.8,m2/g,700,as stated in conditions,,measured,research/notes_b/X_data.csv,air
+2B-X,2B-X03,rice husk ash 800 C 1-3 h,,,BET,1.46-1.70,m2/g,800,as stated in conditions,,measured,research/notes_b/X_data.csv,cristobalite main peak
+2B-X,2B-X03,rice husk ash HCl-washed 800 C 1 h,,,BET,2.97,m2/g,800,as stated in conditions,,measured,research/notes_b/X_data.csv,1 M HCl
+2B-X,2B-X03,rice husk ash NaOH-extracted silica,,,BET,290,m2/g,,as stated in conditions,,measured,research/notes_b/X_data.csv,amorphous; sodium route not a hot-stable powder
+2B-X,2B-X02,rice husk ash highly crystalline (fired >=1300 C),,250,bulk density,200-300,kg/m3,,as stated in conditions,,patent,research/notes_b/X_data.csv,grain 0.2-2 mm
+2B-X,2B-X02,rice husk ash highly crystalline,,250,thermal conductivity,0.39-0.40,W/mK,1000,as stated in conditions,,patent,research/notes_b/X_data.csv,mean 1000 C grains >=70% cristobalite etc
+2B-X,2B-X02,rice husk ash highly crystalline,,250,thermal conductivity,0.12-0.13,W/mK,100,as stated in conditions,,patent,research/notes_b/X_data.csv,
+2B-X,2B-X17,sintered RHA body,,350,thermal conductivity,0.44,W/mK,1000,as stated in conditions,,snippet,research/notes_b/X_data.csv,consolidated body sintered 1000 C
+2B-X,2B-X18,rice husk,,,water-leached ash amorphous hold,900 C 7 h amorphous (BET not captured),,900,as stated in conditions,,snippet,research/notes_b/X_data.csv,boiling-water pretreatment

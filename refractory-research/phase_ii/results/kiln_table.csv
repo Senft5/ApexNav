@@ -1,0 +1,10 @@
+iteration,candidate,name,kiln_W_low,kiln_W,kiln_W_high,fill_usd,complexity,build_class,violations,forecast_W,outcome
+IT0078,KILN-001-a6a798,"Owner's kiln: loose perlite 55 mm wall, perlite floor 60 mm, blanket lid 50 mm",669,740,811,8.3,6.5,intrinsic_material,,640,partly
+IT0079,KILN-002-d496b9,"Owner's kiln: plain loose diatomite 55 mm wall and 60 mm floor, blanket lid 50 mm",407,491,573,9.9,6.5,intrinsic_material,,520,confirmed
+IT0080,KILN-003-e0c692,"Owner's kiln: diatomite + 30 % zircon wall and floor, blanket lid 50 mm",370,444,518,20.8,6.5,intrinsic_material,,455,confirmed
+IT0081,KILN-004-6c170a,"Owner's kiln: plain diatomite wall and floor, blanket lid doubled to 100 mm",357,435,513,14.5,6.5,intrinsic_material,,455,confirmed
+IT0082,KILN-005-277497,Owner's kiln: perlite 55 mm + stone-wool batt 50 mm wrapped outside the can,587,650,712,13.7,6.5,intrinsic_material,wall layer 1 hot side 493 C > limit 400 C,400,refuted
+IT0083,KILN-006-30a48d,"Owner's kiln, evacuated: diatomite at 10 hPa in a sealed welded annulus; lid and floor as K2",265,316,366,9.9,69.4,continuous_equipment,,420,partly
+IT0107,KILN-007-44df7b,"Owner's kiln: aligned vermiculite sheets wrapped round the pot (55 mm), laid flat in floor (60 mm) and lid (50 mm)",259,342,455,26.3,33.2,passive_architecture,,313,partly
+IT0108,KILN-008-991625,"Owner's kiln: 20 mm aligned vermiculite sheet on the pot + 35 mm diatomite, diatomite floor, blanket lid",354,433,522,14.0,33.2,passive_architecture,,419,confirmed
+IT0109,KILN-009-d5d08c,"Owner's kiln: perlite 55 mm + batt wrap outside the can, lid and floor not widened (corrected K5)",512,566,621,11.9,6.5,intrinsic_material,wall layer 1 hot side 493 C > limit 400 C,566,confirmed

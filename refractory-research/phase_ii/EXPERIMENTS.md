@@ -62,6 +62,32 @@ as water at 500-600 °C).
 - Vacuum: a sealed jacket test is an engineering project (hot seals, pressure relief) and is not proposed for home
   construction. An argon purge is not worth it: it costs far more per hour than the heat saved.
 
+## 7. Aligned vermiculite sheet against poured vermiculite (Phase II-B; decides the leading new candidate)
+
+Why: the lamellar model gives 0.074 [0.055-0.103] W/(m.K) at 816 C for flakes laid flat across the heat flow and
+0.162 for the same flakes poured at random (PHASE_II_B.md). Nothing like the aligned case has been measured.
+
+What to make: chop horticultural exfoliated vermiculite in water (a kitchen blender, short pulses), pour the slurry
+onto a cloth stretched over a frame so the flakes settle flat, let it drain and dry, and peel off the sheet. Weigh
+and measure it: the model's cases are 280 kg/m3 (unpressed) and 420 kg/m3 (lightly pressed). Wear a dust mask when
+handling dry vermiculite and buy a grade sold as asbestos-free.
+
+What to measure: (a) density; (b) under a magnifier or cheap USB microscope, whether the flakes lie flat; (c) the
+hold-power comparison of test 1 with the gap filled once with poured vermiculite and once with sheets wrapped round
+the pot (lamellae facing the heat). Prediction: the wrapped fill needs roughly half the wall heat of the poured one.
+If it needs about the same, the alignment idea is dead and should be recorded as refuted.
+
+## 8. Does a lean sulfoaluminate-cement paste set, and what is left after firing? (Phase II-B)
+
+Why: the needle model gives 0.087-0.099 for such a body with zircon, but it assumes the paste sets without bleeding
+at three parts water to one of cement, that the needles are about 0.25 um wide, and that the body does not shrink
+much. First ask the owner whether the exclusion of calcium aluminate cement also covers this related cement.
+
+What to measure on a fist-sized sample, no opacifier needed: does it set or bleed; density after drying; density,
+linear shrinkage and whether it crumbles after a slow first firing to 650 C in a ventilated place; whether a fired
+piece cracks after a week in a damp room. A fired density above about 600 kg/m3 or a shrinkage above about 10 %
+closes this route.
+
 ## Closed by evidence after the audit
 | First-draft test | Why it is closed |
 |---|---|

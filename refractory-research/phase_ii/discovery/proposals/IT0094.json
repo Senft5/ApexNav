@@ -1,0 +1,101 @@
+{
+ "candidate": {
+  "name": "Aligned vermiculite mat: flakes chopped wet, settled flat on a filter, dried, lightly pressed; lamellae across the heat flow, 420 kg/m3",
+  "lineage": "LAM",
+  "category": "architecture",
+  "form": "wet-laid mat or tile",
+  "processing": [
+   "chop exfoliated vermiculite in water",
+   "pour onto cloth filter so flakes settle flat",
+   "drain",
+   "dry",
+   "press lightly",
+   "stand tiles with faces to the heat"
+  ],
+  "unknowns": [
+   "lamella packet thickness and gap after pressing (assumed 0.5 um / 2.8 um)",
+   "achieved alignment (5/12/25 degrees assumed)",
+   "no measured through-plane value exists for any binder-free aligned vermiculite (branch P)",
+   "handling strength without binder"
+  ],
+  "parents": [
+   "LAM-003-d699c2"
+  ],
+  "arch": {
+   "type": "lamellar",
+   "sheet": {
+    "t_um": 0.5,
+    "through": "mica_through",
+    "inplane": "exfoliated_inplane",
+    "absorb": [
+     0.3,
+     0.2,
+     0.1
+    ]
+   },
+   "gap_um": 2.8,
+   "path": {
+    "L_um": [
+     1000,
+     500,
+     250
+    ],
+    "contact_nm": null
+   },
+   "misalign_deg": [
+    5,
+    12,
+    25
+   ],
+   "t_limit_C": 1050,
+   "t_limit_basis": "precursors.csv VM",
+   "ingredients": [
+    {
+     "name": "exfoliated vermiculite",
+     "kg_per_kg_body": 1.0,
+     "usd_kg": [
+      1.8,
+      2.6,
+      3.5
+     ],
+     "basis": "precursors.csv VM"
+    }
+   ],
+   "evidence": {
+    "structure": "assumed: lamella thickness, gap and alignment",
+    "stability": "sourced: vendor boards to 1000-1100 C",
+    "price": "sourced: precursors.csv"
+   }
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [
+    "blender",
+    "sieve or cloth filter",
+    "flat mould"
+   ],
+   "steps": 6,
+   "active_hours": 3,
+   "elapsed_hours": 48,
+   "skill": 1,
+   "hazard": 1,
+   "min_purchase_usd": 45,
+   "process_kWh_per_L": 0.2,
+   "install": 2,
+   "maintenance": 0,
+   "durability": null
+  }
+ },
+ "operator": "change_architecture",
+ "hypothesis": "If the lamellae lie across the heat flow, each one is a radiation shield and the gas sits in gaps of a few um: about 0.075 at 816 C without any opacifier (evaluator output seen in a model test). The whole claim rests on alignment within about 12 degrees and sub-micron lamellae; commercial pressed boards (0.29 at 800 C, 750 kg/m3) show what poor alignment plus binder gives.",
+ "forecast": {
+  "k816_mid": 0.074,
+  "k816_low": 0.055,
+  "k816_high": 0.103,
+  "cost_per_L": 1.1,
+  "expected_failure_mode": "misalignment; thick lamella packets; no measurement",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

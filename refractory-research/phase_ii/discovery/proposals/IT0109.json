@@ -1,0 +1,75 @@
+{
+ "candidate": {
+  "name": "Owner's kiln: perlite 55 mm + batt wrap outside the can, lid and floor not widened (corrected K5)",
+  "lineage": "KILN",
+  "category": "kiln",
+  "form": "cylindrical kiln",
+  "processing": [
+   "pour",
+   "wrap batt"
+  ],
+  "unknowns": [
+   "batt k above 260 C extrapolated"
+  ],
+  "parents": [
+   "KILN-005-277497"
+  ],
+  "kiln": {
+   "r_chamber_mm": 130,
+   "height_mm": 280,
+   "t_hot_C": 816,
+   "power_W": 1300,
+   "end_r_mm": 157.5,
+   "wall": [
+    {
+     "name": "perlite",
+     "thickness_mm": 55,
+     "component": "PERLITE_LOOSE_128"
+    },
+    {
+     "name": "batt",
+     "thickness_mm": 50,
+     "component": "ROCKWOOL_BATT_40"
+    }
+   ],
+   "lid": [
+    {
+     "name": "blanket lid",
+     "thickness_mm": 50,
+     "component": "RCF_BLANKET_128"
+    }
+   ],
+   "floor": [
+    {
+     "name": "perlite",
+     "thickness_mm": 60,
+     "component": "PERLITE_LOOSE_128"
+    }
+   ]
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [],
+   "steps": 2,
+   "active_hours": 0.5,
+   "elapsed_hours": 0.5,
+   "skill": 0,
+   "hazard": 1,
+   "min_purchase_usd": 40,
+   "process_kWh_per_L": 0.0,
+   "install": 0,
+   "maintenance": 0,
+   "durability": 2
+  }
+ },
+ "operator": "change_architecture",
+ "hypothesis": "With the end-area artefact removed the wrap saves about 170 W on the wall, but the batt's hot face is still near 490 C.",
+ "forecast": {
+  "Q_W": 566,
+  "usd_total": 12,
+  "expected_failure_mode": "batt limit; galvanised can",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

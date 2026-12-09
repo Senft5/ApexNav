@@ -1,0 +1,99 @@
+{
+ "candidate": {
+  "name": "Pressed talc platelet stack, 400 kg/m3 (10 um plates lying flat)",
+  "lineage": "LAM",
+  "category": "architecture",
+  "form": "dry-pressed tile",
+  "processing": [
+   "sieve talc into mould",
+   "vibrate",
+   "press lightly"
+  ],
+  "unknowns": [
+   "talc loose density and whether it stays at 400 kg/m3",
+   "contact radius between plates"
+  ],
+  "parents": [
+   "LAM-004-c35392"
+  ],
+  "arch": {
+   "type": "lamellar",
+   "sheet": {
+    "t_um": 0.5,
+    "through": "mica_through",
+    "inplane": "mica_inplane",
+    "absorb": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "gap_um": 3.0,
+   "path": {
+    "L_um": [
+     8,
+     5,
+     3
+    ],
+    "contact_nm": [
+     10,
+     30,
+     100
+    ]
+   },
+   "misalign_deg": [
+    8,
+    15,
+    30
+   ],
+   "t_limit_C": 800,
+   "t_limit_basis": "P18 P19: talc dehydroxylates 800-900 C to enstatite + silica",
+   "ingredients": [
+    {
+     "name": "talc",
+     "kg_per_kg_body": 1.0,
+     "usd_kg": [
+      2.0,
+      2.6,
+      3.5
+     ],
+     "basis": "P21 Clay King 50 lb"
+    }
+   ],
+   "evidence": {
+    "structure": "assumed",
+    "stability": "sourced: P18 P19 snippets",
+    "price": "sourced: P21 opened"
+   }
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [
+    "mould",
+    "press or clamp"
+   ],
+   "steps": 4,
+   "active_hours": 1.5,
+   "elapsed_hours": 2,
+   "skill": 1,
+   "hazard": 1,
+   "min_purchase_usd": 60,
+   "process_kWh_per_L": 0.0,
+   "install": 2,
+   "maintenance": 0,
+   "durability": null
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "Small plates hand heat to each other every few um and thin clear plates are weak shields: about 0.11, and talc changes phase just below the service temperature.",
+ "forecast": {
+  "k816_mid": 0.108,
+  "k816_low": 0.08,
+  "k816_high": 0.2,
+  "cost_per_L": 1.0,
+  "expected_failure_mode": "service limit 800 C; plate-to-plate contacts",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

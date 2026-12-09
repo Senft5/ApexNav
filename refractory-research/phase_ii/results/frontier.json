@@ -90,8 +90,8 @@
      "n_flags": 4
     }
    ],
-   "n_evaluated": 40,
-   "n_acceptable": 17
+   "n_evaluated": 46,
+   "n_acceptable": 21
   },
   "whole_wall": {
    "front": [
@@ -176,6 +176,26 @@
    ],
    "n_evaluated": 3,
    "n_acceptable": 2
+  },
+  "architecture": {
+   "front": [
+    {
+     "id": "FELT-001-f368c9",
+     "name": "Ceramic-fibre blanket compressed from 128 to 256 kg/m3",
+     "x": 1.869,
+     "y": 0.1875,
+     "k816_mid": 0.15,
+     "acceptable": true,
+     "n_flags": 0
+    }
+   ],
+   "n_evaluated": 22,
+   "n_acceptable": 1
+  },
+  "kiln": {
+   "front": [],
+   "n_evaluated": 0,
+   "n_acceptable": 0
   }
  },
  "threshold_table": [

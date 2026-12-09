@@ -1,0 +1,39 @@
+{
+ "candidate": {
+  "name": "Calcined alumina hydrate + 30 % zircon at its poured density 1160 kg/m3 (corrected X3)",
+  "lineage": "XERO",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "calcine 600 C",
+   "blend",
+   "pour"
+  ],
+  "unknowns": [
+   "pottery-grade hydrate is coarse"
+  ],
+  "parents": [
+   "XERO-003-5710a5"
+  ],
+  "material": {
+   "solids": {
+    "ATH": 0.7,
+    "ZR": 0.3
+   },
+   "bulk_density": 1160,
+   "bond": "loose"
+  }
+ },
+ "operator": "change_density",
+ "hypothesis": "Heavy coarse grains: about 0.19 at about $7/L.",
+ "forecast": {
+  "k816_mid": 0.19,
+  "k816_low": 0.14,
+  "k816_high": 0.25,
+  "cost_per_L": 7.0,
+  "expected_failure_mode": "coarse heavy grains",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

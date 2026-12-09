@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.101 [0.075-0.138] against 0.100 with needles twice as thick.",
+ "lessons": [
+  {
+   "text": "A lean paste of retail rapid-setting sulfoaluminate cement (water ratio 3) is the only needle-body route found whose setting is not in doubt. Modelled as an ettringite body fired at 650 C it gives 0.087 [0.065-0.127] at $1.69/L with 30 % zircon and 0.099 [0.074-0.138] at $0.92/L with 15 %: a rigid cast-in-place body with the conductivity of loose diatomite + zircon and half that of insulating firebrick. It does not reach 0.08. Open: bleeding at that water ratio, needle width, firing shrinkage, re-hydration when wetted, the retail price (one conflicting listing), and whether the owner's cement exclusion covers this relative.",
+   "scope": "NEEDLE",
+   "confidence": "low",
+   "supersedes": []
+  }
+ ],
+ "next": "measure: cast a lean paste, fire, weigh and measure shrinkage"
+}

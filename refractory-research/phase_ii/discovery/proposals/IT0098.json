@@ -1,0 +1,112 @@
+{
+ "candidate": {
+  "name": "Ettringite needle felt cast from hydrated lime + aluminium sulfate, 30 % zircon, fired 650 C",
+  "lineage": "NEEDLE",
+  "category": "architecture",
+  "form": "cast-in-place monolith",
+  "processing": [
+   "slake lime",
+   "add alum solution with zircon",
+   "cast",
+   "set",
+   "dry",
+   "fire 650 C"
+  ],
+  "unknowns": [
+   "satin white is known only as a paste, not a set body (S16 S17)",
+   "needle width 0.15 um assumed",
+   "fired phases include free lime: slakes in humid air",
+   "ettringite is expansive on setting"
+  ],
+  "parents": [],
+  "arch": {
+   "type": "needle_network",
+   "green": {
+    "d_nm": 150,
+    "phi": 0.1,
+    "solid": "ettringite"
+   },
+   "fired": {
+    "solid": "fired_ettringite",
+    "mass_yield": 0.54,
+    "lateral_keep": 0.9
+   },
+   "shrink_linear": [
+    0.02,
+    0.06,
+    0.15
+   ],
+   "junction": "bonded",
+   "opacifier": {
+    "ZR": 0.3
+   },
+   "t_limit_C": 900,
+   "t_limit_basis": "assumed: anhydrite + lime phases",
+   "ingredients": [
+    {
+     "name": "aluminium sulfate",
+     "kg_per_kg_body": 0.55,
+     "usd_kg": [
+      3.5,
+      4.3,
+      5.1
+     ],
+     "basis": "N notes retail"
+    },
+    {
+     "name": "hydrated lime",
+     "kg_per_kg_body": 0.37,
+     "usd_kg": [
+      0.7,
+      1.4,
+      1.6
+     ],
+     "basis": "N notes"
+    },
+    {
+     "name": "zircon flour",
+     "kg_per_kg_body": 0.3,
+     "usd_kg": [
+      7.0,
+      9.0,
+      12.0
+     ],
+     "basis": "precursors.csv ZR"
+    }
+   ],
+   "evidence": {
+    "structure": "assumed: a set low-density body has not been reported",
+    "stability": "assumed",
+    "price": "sourced: N notes"
+   }
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [
+    "mould"
+   ],
+   "steps": 7,
+   "active_hours": 3,
+   "elapsed_hours": 96,
+   "skill": 2,
+   "hazard": 1,
+   "min_purchase_usd": 60,
+   "process_kWh_per_L": 0.4,
+   "install": 1,
+   "maintenance": 0,
+   "durability": null
+  }
+ },
+ "operator": "restart_family",
+ "hypothesis": "A cemented 150 nm needle felt has 1.7 um pores: about 0.116 with opacifier (evaluator output seen in a model test). Not at target, and three premises are unsupported.",
+ "forecast": {
+  "k816_mid": 0.116,
+  "k816_low": 0.087,
+  "k816_high": 0.172,
+  "cost_per_L": 1.5,
+  "expected_failure_mode": "no evidence it sets; free lime",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

@@ -4,6 +4,7 @@
 - Not touched: `/core`, `/web`, `ApexKit/`, the iOS shell, the backend, schemas, CSP hashes.
 - Still open: the study stops where physical measurements are needed (see `refractory-research/PLANS.md`); nothing in it has been made or tested.
 - Phase II (same day, same branch): `refractory-research/phase_ii/` adds a second, self-contained stage of the study under its own protocol (`PHASE_II_AUTONOMOUS_DISCOVERY.md`): literature notes, a conductivity model validated by material family, a hash-chained propose-evaluate-reflect ledger (`discovery/`), a search-policy benchmark, an independent audit and the report set (`REPORT.md`, `EXECUTIVE_SUMMARY.md`). Its own check is `cd refractory-research && python3 -m pytest phase_ii/tests -q` (16 pass). Phase I files were not changed. The audit overturned the first draft's cheap leads; the revised conclusion is that the target was not met and that plain natural diatomaceous earth is the cheap improvement on perlite.
+- Phase II-B (2026-12-09, same branch): the owner reopened the study. `refractory-research/phase_ii/PHASE_II_B.md` records new architecture and cylindrical-kiln models, 39 more ledger iterations and nine more literature notes. Still nothing made or tested; the target is still not met; two unmeasured candidates are flagged for a bench test.
 - Next task: none for the app. The study's next step is a physical measurement (`refractory-research/phase_ii/EXPERIMENTS.md`); nothing in it has been made or tested.
 
 # CALL SHEET

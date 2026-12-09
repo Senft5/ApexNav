@@ -1,0 +1,6 @@
+policy,runs,budget,median_best,min_best,max_best,median_best_at_8,median_hypervolume,median_feasible,runs_reaching_0p105,median_evals_to_0p105
+random,20,24,0.1709,0.1153,0.3,0.3,0.0312,1.0,0,
+evolution,20,24,0.3,0.1346,0.3,0.3,0.0,0.0,0,
+bayes,20,24,0.1884,0.1219,0.3,0.3,0.0437,4.5,0,
+llm_blind,2,24,0.3,0.3,0.3,0.3,0.0,0.0,0,
+llm_loop,2,24,0.2068,0.1136,0.3,0.2068,0.0155,0.5,0,

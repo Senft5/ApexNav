@@ -29,7 +29,7 @@ from pathlib import Path
 from phase_ii.models import material, system, structure, gases, components, architectures, kiln
 
 HERE = Path(__file__).resolve().parent
-MODEL_VERSION = "p2-model-2.0"
+MODEL_VERSION = "p2-model-2.1"
 T816 = 816.0 + 273.15
 EVAL_T_C = (400.0, 600.0, 816.0, 1000.0)
 LINEAGES = ("REF", "FS", "CLAY", "CSH", "OXD", "RAD", "DE", "LAM", "SYS", "NONAIR", "BENCH",

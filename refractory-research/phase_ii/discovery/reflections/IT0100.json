@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.078 [0.056-0.140] against 0.080.",
+ "lessons": [
+  {
+   "text": "Needle networks grown in place: a felt reaches 0.08 only with needles below about 100 nm of a poorly conducting solid (0.078 at 60 nm, 12 vol%, 30 % zircon). Ettringite at 150 nm gives 0.103 at $0.92/L if it sets as a low-density body (never reported: it is known only as a paste, and its fired product contains free lime); oxysulfate whiskers 0.125 with magnesia that cannot be bought at a hobby price; lean plaster 0.130 and it shrinks above 600 C.",
+   "scope": "NEEDLE",
+   "confidence": "low",
+   "supersedes": []
+  }
+ ],
+ "next": "none without a finer needle"
+}

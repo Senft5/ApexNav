@@ -271,3 +271,31 @@ def test_kiln_cylinder_reduces_to_flat_wall_when_thin():
     qp, temps, radii = kiln.radial(layer, 5.0, 816 + 273.15, "mid", emissivity=0.9)   # 5 m radius: nearly flat
     flat = system.solve(layer, "mid")["q_W_m2"]
     assert abs(qp / (2 * 3.14159265 * 5.005) / flat - 1) < 0.02
+
+
+def test_lamellar_orientation_and_board_anchor():
+    """Phase II-B lamellar model: random flakes near an opened vermiculite-board data sheet at 800 C (P10: 0.29 at
+    750 kg/m3); the same lamellae laid across the heat flow conduct far less; small separate plates are throttled."""
+    from phase_ii.models import architectures as A
+    ing = [dict(name="v", kg_per_kg_body=1.0, usd_kg=(1, 2, 3), basis="test")]
+    sh = dict(t_um=0.5, through="mica_through", inplane="exfoliated_inplane", absorb=(0.3, 0.2, 0.1))
+    base = dict(type="lamellar", sheet=sh, path=dict(L_um=(1000, 500, 250), contact_nm=None), t_limit_C=1000, t_limit_basis="t", ingredients=ing)
+    board = A.k_at(dict(base, gap_um=1.2, orientation="random"), 800 + 273.15)
+    assert 700 < board["rho"] < 900 and abs(board["total"] - 0.29) / 0.29 < 0.20
+    loose = A.k_at(dict(base, gap_um=7.0, orientation="random", bed=dict(void_frac=0.4, void_um=600)), 298.15)
+    assert 0.055 < loose["total"] < 0.080                      # loose vermiculite at 25 C: 0.063-0.07 (vendor)
+    al = A.k_at(dict(base, gap_um=2.8, misalign_deg=(5, 12, 25)), 1089.15)
+    rnd = A.k_at(dict(base, gap_um=2.8, orientation="random"), 1089.15)
+    assert al["total"] < 0.5 * rnd["total"] and al["conduction"] > 0.045   # never below the confined-gas series limit
+    lo, mid, hi, _ = A.k_scenarios(dict(base, gap_um=2.8, misalign_deg=(5, 12, 25)), 1089.15)
+    assert lo < mid < hi and hi > 0.08                         # the conservative case does not meet the target
+
+
+def test_kiln_end_radius_option():
+    from phase_ii.models import kiln
+    wall = [dict(name="p", thickness_mm=55, component="PERLITE_LOOSE_128")]
+    k = dict(r_chamber_mm=130, height_mm=280, wall=wall, lid=[dict(name="l", thickness_mm=50, component="RCF_BLANKET_128")],
+             floor=[dict(name="f", thickness_mm=60, component="PERLITE_LOOSE_128")], t_hot_C=816, power_W=1300)
+    a, b = kiln.evaluate(k), kiln.evaluate(dict(k, end_r_mm=130))
+    assert b["Q_lid"] < a["Q_lid"] and abs(b["Q_wall"] - a["Q_wall"]) < 1e-6
+    assert 600 < a["Q_mid"] < 900 and a["holds_on_power"] is True

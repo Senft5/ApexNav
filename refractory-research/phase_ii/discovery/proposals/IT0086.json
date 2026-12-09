@@ -1,0 +1,75 @@
+{
+ "candidate": {
+  "name": "What-if: perfectly opaque 1 um fibre felt, 100 kg/m3 (bound on any carbon-felt analogue in air)",
+  "lineage": "FELT",
+  "category": "architecture",
+  "form": "hypothetical felt",
+  "processing": [
+   "not a recipe: a bound"
+  ],
+  "unknowns": [
+   "no cheap oxide fibre is opaque at 1 um; no source"
+  ],
+  "parents": [
+   "FELT-002-bc6883"
+  ],
+  "arch": {
+   "type": "fibre_felt",
+   "fibre": {
+    "d_um": 1.0,
+    "solid": "aluminosilicate",
+    "shot_frac": 0.0,
+    "opaque": true
+   },
+   "bulk_density": 100,
+   "orientation": "planar",
+   "t_limit_C": 1000,
+   "t_limit_basis": "assumed",
+   "ingredients": [
+    {
+     "name": "hypothetical opaque fibre",
+     "kg_per_kg_body": 1.0,
+     "usd_kg": [
+      20.0,
+      40.0,
+      80.0
+     ],
+     "basis": "assumed"
+    }
+   ],
+   "evidence": {
+    "structure": "assumed",
+    "stability": "assumed",
+    "price": "assumed"
+   }
+  },
+  "build": {
+   "build_class": "specialized_manufacturing",
+   "equipment": [
+    "fibre spinning"
+   ],
+   "steps": 5,
+   "active_hours": 5,
+   "elapsed_hours": 24,
+   "skill": 3,
+   "hazard": 2,
+   "min_purchase_usd": 500,
+   "process_kWh_per_L": 1.0,
+   "install": 1,
+   "maintenance": 0,
+   "durability": null
+  }
+ },
+ "operator": "change_particle_geometry",
+ "hypothesis": "Even an ideal absorber as fine as 1 um leaves pores of about 25 um, so air conducts in full: about 0.09. Carbon felt is good in vacuum or inert gas because it kills radiation, not gas conduction.",
+ "forecast": {
+  "k816_mid": 0.09,
+  "k816_low": 0.075,
+  "k816_high": 0.115,
+  "cost_per_L": 4.0,
+  "expected_failure_mode": "pores of tens of um between fibres",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

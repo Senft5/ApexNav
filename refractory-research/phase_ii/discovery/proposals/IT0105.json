@@ -1,0 +1,40 @@
+{
+ "candidate": {
+  "name": "Milled home-burnt rice-husk ash (untreated, 10 m2/g) + 30 % zircon, 300 kg/m3",
+  "lineage": "BIO",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "burn hulls",
+   "decarbonise 600 C",
+   "mill",
+   "blend",
+   "pour"
+  ],
+  "unknowns": [
+   "ash crystallises to cristobalite with its own potash (X03)",
+   "smoke; labour not costed"
+  ],
+  "parents": [],
+  "material": {
+   "solids": {
+    "RHA": 0.7,
+    "ZR": 0.3
+   },
+   "bulk_density": 300,
+   "bond": "loose"
+  }
+ },
+ "operator": "restart_family",
+ "hypothesis": "Untreated ash is a low-surface diatomite-like powder: about 0.11, at about $2.5/L because the hulls are 82 % fuel.",
+ "forecast": {
+  "k816_mid": 0.11,
+  "k816_low": 0.085,
+  "k816_high": 0.14,
+  "cost_per_L": 2.5,
+  "expected_failure_mode": "cost and labour; crystalline silica",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

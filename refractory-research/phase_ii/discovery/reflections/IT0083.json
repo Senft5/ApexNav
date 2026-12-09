@@ -1,0 +1,13 @@
+{
+ "outcome": "partly",
+ "cause": "316 W against 420: evacuating diatomite to 10 hPa cuts the wall from 299 to 124 W, more than I forecast, but lid and floor are untouched, so the kiln saves 36 %, not the 65 % the material numbers suggest. Complexity score 69 against 6.5.",
+ "lessons": [
+  {
+   "text": "Whole-system vacuum: evacuating the wall fill of the owner's kiln to 10 hPa saves 175 W of 491 W (36 %), because lid and floor stay at atmospheric pressure; it needs a welded sealed shell hot on one face, a pump and re-pumping (complexity 69 against 6.5 for pouring diatomite). Compare evacuated systems at kiln level with their equipment, never by the powder's conductivity alone.",
+   "scope": "VAC",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "look for a passive wall that matches 316 W"
+}

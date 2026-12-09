@@ -97,6 +97,11 @@ Candidates FS-010 (20 % fumed silica), FS-011 (30 %).
 rests on one measured curve for DE and a vendor table for perlite; the kiln hold-power comparison
 (EXPERIMENTS.md, test 1) would confirm or refute it directly.
 
+## Phase II-B candidates (conditional: unmeasured, not leads yet)
+
+Aligned vermiculite sheet and fired ettringite or sulfoaluminate-cement needle bodies: see `PHASE_II_B.md` section 1
+and `EXPERIMENTS.md` tests 7 and 8. They become leads only if those tests support them.
+
 ## Withdrawn after the audit
 | Withdrawn lead | First-draft claim | Why it is withdrawn |
 |---|---|---|

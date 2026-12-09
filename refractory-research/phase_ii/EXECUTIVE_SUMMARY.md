@@ -1,5 +1,11 @@
 # Phase II executive summary
 
+> **Update, 2026-12-09 (Phase II-B).** The owner reopened the search. Different architectures were modelled (felts,
+> foams, laminates, needle networks, oriented platelets, the kiln as a cylinder) and 39 more iterations run. The target
+> is still not met by anything supported by evidence. Two new candidates reach it on the central estimate only and
+> are unmeasured: an aligned vermiculite sheet (0.074 [0.055-0.103] W/(m.K), $1.10/L) and a fired ettringite needle
+> body (0.073 [0.055-0.107], $1.84/L). See `PHASE_II_B.md`. The search is not declared complete.
+
 **Nothing in this project was made or measured. Every conductivity below that is not attributed to a source is a
 model result.** Conductivity k is in W/(m·K) at an 816 °C mean temperature in air, written central
 [optimistic - conservative]. The target was 0.08 at a stretch cost of $0.25 per litre.
@@ -64,7 +70,7 @@ before evaluation, hash-chained records, explicit "not evaluable" results, versi
 (17 superseded). It caught four faults in its own evaluator and one wrong belief of the investigator. It did not
 catch the three wrong premises above; an independent reviewer did.
 
-## Why the work stops here
+## Where the work stood at the end of Phase II
 Not for lack of resources. Further modelling would refine numbers that rest on unmeasured inputs. The cheapest
 decisive measurement is the power the kiln needs to hold temperature with perlite and then with plain DE
 (EXPERIMENTS.md, test 1).

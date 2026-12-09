@@ -1,0 +1,74 @@
+{
+ "candidate": {
+  "name": "Ceramic-fibre blanket compressed from 128 to 256 kg/m3",
+  "lineage": "FELT",
+  "category": "architecture",
+  "form": "compressed blanket",
+  "processing": [
+   "stack two layers",
+   "clamp to half thickness"
+  ],
+  "unknowns": [
+   "patent data show 190-210 kg/m3 mats no better than 0.133 at 800 C"
+  ],
+  "parents": [
+   "REF-002-86e3bf"
+  ],
+  "arch": {
+   "type": "fibre_felt",
+   "fibre": {
+    "d_um": 3.0,
+    "solid": "aluminosilicate",
+    "shot_frac": 0.4,
+    "opaque": false
+   },
+   "bulk_density": 256,
+   "orientation": "planar",
+   "t_limit_C": 1260,
+   "t_limit_basis": "vendor grade",
+   "ingredients": [
+    {
+     "name": "blanket",
+     "kg_per_kg_body": 1.0,
+     "usd_kg": [
+      5.0,
+      7.3,
+      12.0
+     ],
+     "basis": "K13 K14 retail"
+    }
+   ],
+   "evidence": {
+    "structure": "sourced: K02 vendor tables for 128 kg/m3 blanket",
+    "stability": "sourced: vendor 1260 C grade",
+    "price": "sourced: K13 K14 retail rolls"
+   }
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [],
+   "steps": 2,
+   "active_hours": 0.5,
+   "elapsed_hours": 0.5,
+   "skill": 0,
+   "hazard": 1,
+   "min_purchase_usd": 115,
+   "process_kWh_per_L": 0.0,
+   "install": 1,
+   "maintenance": 0,
+   "durability": 3
+  }
+ },
+ "operator": "change_density",
+ "hypothesis": "Doubling density halves radiation (0.12 to 0.06) and adds a little fibre conduction: about 0.14 at 816 C, still twice the target, at twice the cost per litre.",
+ "forecast": {
+  "k816_mid": 0.14,
+  "k816_low": 0.105,
+  "k816_high": 0.175,
+  "cost_per_L": 1.9,
+  "expected_failure_mode": "gas conduction of open felt is untouched",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

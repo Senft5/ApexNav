@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "0.092 [0.074-0.111] against 0.090 even granting the high surface area.",
+ "lessons": [
+  {
+   "text": "Nano-pores inside grains do not help unless the voids between the grains are sub-micron too. Light magnesia from gym chalk 0.092 at $5.9/L; precipitated silica 0.080 at about $2/L but limited to 800 C; rice-husk ash 0.108 (0.092 if acid leaching keeps its surface area, on which two opened sources disagree 80-fold: W01 250 m2/g, X03 3 m2/g) at $2.5/L before labour. All are dominated by diatomite + zircon on cost or by the fumed-silica tile on conductivity.",
+   "scope": "XERO",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "none"
+}

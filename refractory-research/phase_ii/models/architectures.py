@@ -46,6 +46,8 @@ SOLIDS = {
     "fired_clay":         dict(k300=1.2,  k_exp=0.10,  rho=2600, E=60e9),   # microporous brick wall; set on grade-23 firebrick
     "hydroxyapatite":     dict(k300=1.3,  k_exp=0.20,  rho=3150, E=100e9),
     "mica_through":       dict(k300=0.50, k_exp=0.0,   rho=2800, E=60e9),   # across the cleavage plane
+    "mica_inplane":       dict(k300=3.5,  k_exp=0.50,  rho=2800, E=170e9),  # along the cleavage plane (flat crystal)
+    "exfoliated_inplane": dict(k300=2.0,  k_exp=0.50,  rho=2500, E=60e9),   # wrinkled exfoliated lamella; set on loose vermiculite at 25 C
     "soda_silicate":      dict(k300=1.0,  k_exp=-0.30, rho=2450, E=60e9),
     "stainless":          dict(k300=15.0, k_exp=-0.35, rho=7900, E=190e9),
     "carbon_fibre":       dict(k300=8.0,  k_exp=0.0,   rho=1800, E=30e9),   # isotropic pitch/rayon felt fibre, across axis mix
@@ -247,6 +249,83 @@ def laminate(a, T, s):
 
 
 # ------------------------------------------------------------------------------------------------------------------
+# lamellar bodies: stacks of thin plates with gaps, anisotropic, with an orientation distribution
+# ------------------------------------------------------------------------------------------------------------------
+def lamellar(a, T, s):
+    """Anisotropic stack of thin plates (exfoliated flakes, mica or clay platelets) separated by gas gaps.
+
+    a: dict(type='lamellar',
+            sheet=dict(t_um, through='mica_through', inplane='mica_inplane', n=1.6, absorb=(lo, mid, hi)),
+            gap_um,                                  # mean gap between plates inside a grain
+            path=dict(L_um=(lo, mid, hi), contact_nm=(lo, mid, hi) | None),
+                # solid route from plate to plate: distance L along a plate between its support above and its
+                # support below; contact_nm = radius of a touching contact (None = plates joined, as in a fold)
+            misalign_deg=(lo, mid, hi) | orientation='random',
+            bed=dict(void_frac, void_um))            # optional voids between grains
+
+    Through the stack: plate and gap in series (gas with Knudsen confinement in the gap), plus the solid route
+    plate -> contact -> plate (spreading in a thin plate in series with a constriction), plus radiation crossing N
+    partly reflecting, partly absorbing plates per metre.  Along the stack: solid fraction x in-plane conductivity
+    plus gas.  A plate tilted by theta carries k_perp cos^2 + k_par sin^2 (upper, Voigt, estimate over the
+    orientation distribution).  ASSUMED: contact radius, thin-film reflectance law, slot radiation along the plates.
+    """
+    i = IDX[s]
+    pick = lambda v: v[i] if isinstance(v, (tuple, list)) else v
+    sh = a["sheet"]
+    th, ip = _solid(sh.get("through", "mica_through")), _solid(sh.get("inplane", "mica_inplane"))
+    t = sh["t_um"] * 1e-6
+    g = a["gap_um"] * 1e-6 * PORE_MULT[i]
+    p = t + g
+    f = t / p
+    k_th, k_in = k_solid(th, T), k_solid(ip, T)
+    kg = _gas(a, T, g)
+    # solid route through contacts or folds
+    path = a.get("path", {})
+    L = pick(path.get("L_um", (200.0, 100.0, 50.0))) * 1e-6
+    rc = path.get("contact_nm", (10.0, 30.0, 100.0))
+    if rc is None:
+        G = k_in * t                                   # joined plates: conductance per unit depth k t / L, area L
+        k_bridge = G * p / L ** 2
+    else:
+        rc = pick(rc) * 1e-9
+        G = 1.0 / (math.log(max(L / rc, 2.0)) / (2.0 * math.pi * k_in * t) + 1.0 / (2.0 * k_th * rc))
+        k_bridge = G * p / L ** 2
+    k_perp = p / (t / k_th + g / kg) + k_bridge
+    # radiation across the plates: each plate a partial shield
+    n = sh.get("n", 1.6)
+    r1 = ((n - 1.0) / (n + 1.0)) ** 2
+    x = 4.0 * n * t / (lam_rosseland_um(T) * 1e-6)
+    R = 2.0 * r1 / (1.0 + r1) * x ** 2 / (1.0 + x ** 2) * OPAC_EFF[i]
+    A = pick(sh.get("absorb", (0.0, 0.0, 0.0)))
+    res = (R + 0.5 * A) / max(1.0 - R - 0.5 * A, 1e-3)
+    k_rad_perp = 4.0 * SIGMA * T ** 3 * p / max(res, 1e-4)
+    # along the plates
+    wall = max(A + R, 0.05)
+    k_rad_par = 4.0 * SIGMA * T ** 3 * g * (2.0 - wall) / wall
+    # along the plates: continuous lamellae conduct over their whole length; separate platelets must hand the heat
+    # from plate to plate through the gas over the overlap (shear lag), which throttles the in-plane route
+    lag = 1.0 if path.get("contact_nm", 0) is None else 1.0 / (1.0 + k_in * t * g / (kg * L ** 2))
+    k_par = f * k_in * lag + (1.0 - f) * kg
+    if a.get("orientation") == "random":
+        s2 = 2.0 / 3.0
+    else:
+        s2 = math.sin(math.radians(pick(a.get("misalign_deg", (5.0, 12.0, 25.0))))) ** 2
+    cond = k_perp * (1.0 - s2) + k_par * s2
+    rad = k_rad_perp * (1.0 - s2) + min(k_rad_par, 4.0 * SIGMA * T ** 3 * L) * s2
+    rho = f * th["rho"]
+    contact = k_bridge * (1.0 - s2) + f * k_in * lag * s2
+    bed = a.get("bed")
+    if bed:
+        ev, dv = bed["void_frac"], bed["void_um"] * 1e-6 * PORE_MULT[i]
+        k_void = _gas(a, T, dv) + 4.0 * SIGMA * T ** 3 * dv
+        tot = (cond + rad) ** (1.0 - ev) * k_void ** ev      # geometric mean of grains and voids (ASSUMED)
+        scale = tot / (cond + rad)
+        cond, rad, contact, rho = cond * scale, rad * scale, contact * scale, rho * (1.0 - ev)
+    return dict(total=cond + rad, conduction=cond, rad=rad, contact=contact, rho=rho, D_nm=g * 1e9, phi_true=f,
+                e=float("nan"), k_perp=k_perp + k_rad_perp, k_par=k_par + k_rad_par, sin2=s2)
+
+
+# ------------------------------------------------------------------------------------------------------------------
 # cellular foam
 # ------------------------------------------------------------------------------------------------------------------
 def foam(a, T, s):
@@ -272,7 +351,7 @@ def foam(a, T, s):
                 e=beta / rho, strength_kPa=crush_strength_kPa(rel))
 
 
-TYPES = {"needle_network": needle_network, "fibre_felt": fibre_felt, "laminate": laminate, "foam": foam}
+TYPES = {"needle_network": needle_network, "fibre_felt": fibre_felt, "laminate": laminate, "lamellar": lamellar, "foam": foam}
 
 
 def k_at(a, T, scenario="mid"):

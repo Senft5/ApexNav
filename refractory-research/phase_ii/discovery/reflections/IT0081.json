@@ -1,0 +1,13 @@
+{
+ "outcome": "confirmed",
+ "cause": "435 W against 455: doubling the blanket lid saves 56 W for about $4.",
+ "lessons": [
+  {
+   "text": "In the owner's kiln (260 mm bore, 55 mm wall) the lid and floor carry 30-45 % of the loss. From plain diatomite (491 W), doubling the 50 mm blanket lid saves 56 W for about $4; opacifying the whole fill with 30 % zircon saves 47 W for about $11. Order of spending: diatomite fill, thicker lid, opacifier last. All versions hold 816 C on 1300 W with margin (worst case perlite 811 W).",
+   "scope": "KILN",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "combine with a better wall material"
+}

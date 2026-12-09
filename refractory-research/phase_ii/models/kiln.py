@@ -52,6 +52,14 @@ def radial(layers, r_in_m, T_hot, scenario, emissivity=0.8):
     return qp, profile(qp), radii
 
 
+def _end_area(k, r1, r_out):
+    """Area through which lid and floor lose heat: mean of chamber and outer radius, or the radius given as
+    end_r_mm (use it when an outer wrap does not cover the lid and floor)."""
+    if k.get("end_r_mm"):
+        return math.pi * (k["end_r_mm"] / 1000.0) ** 2
+    return math.pi * ((r1 + r_out) / 2) ** 2
+
+
 def evaluate(k):
     """k: dict(r_chamber_mm, height_mm, wall=[layers], lid=[layers], floor=[layers], t_hot_C=816, power_W)."""
     T_hot = k.get("t_hot_C", 816.0) + 273.15
@@ -60,7 +68,7 @@ def evaluate(k):
     out, viol = {}, []
     for s in ("low", "mid", "high"):
         qp, temps, radii = radial(k["wall"], r1, T_hot, s)
-        a_end = math.pi * ((r1 + radii[-1]) / 2) ** 2
+        a_end = _end_area(k, r1, radii[-1])
         ends = {}
         for name in ("lid", "floor"):
             ls = [p1wall.Layer(x.get("name", name), x["thickness_mm"] / 1000.0, system._layer_k(x, s)) for x in k[name]]
@@ -81,7 +89,7 @@ def evaluate(k):
         r2 = radii[-1] + layer["thickness_mm"] / 1000.0
         usd += math.pi * (r2 ** 2 - radii[-1] ** 2) * H * 1000.0 * system.layer_cost_per_L(layer)
         radii.append(r2)
-    a_end = math.pi * ((r1 + radii[-1]) / 2) ** 2
+    a_end = _end_area(k, r1, radii[-1])
     for name in ("lid", "floor"):
         usd += sum(a_end * x["thickness_mm"] * system.layer_cost_per_L(x) for x in k[name])
     m = out["mid"]

@@ -1,0 +1,93 @@
+{
+ "candidate": {
+  "name": "Aligned vermiculite mat, pessimistic structure: 2 um lamella packets, 11 um gaps, 420 kg/m3",
+  "lineage": "LAM",
+  "category": "architecture",
+  "form": "wet-laid mat or tile",
+  "processing": [
+   "as L3"
+  ],
+  "unknowns": [
+   "as L3"
+  ],
+  "parents": [
+   "LAM-004-c35392"
+  ],
+  "arch": {
+   "type": "lamellar",
+   "sheet": {
+    "t_um": 2.0,
+    "through": "mica_through",
+    "inplane": "exfoliated_inplane",
+    "absorb": [
+     0.3,
+     0.2,
+     0.1
+    ]
+   },
+   "gap_um": 11.0,
+   "path": {
+    "L_um": [
+     1000,
+     500,
+     250
+    ],
+    "contact_nm": null
+   },
+   "misalign_deg": [
+    10,
+    20,
+    35
+   ],
+   "t_limit_C": 1050,
+   "t_limit_basis": "precursors.csv VM",
+   "ingredients": [
+    {
+     "name": "exfoliated vermiculite",
+     "kg_per_kg_body": 1.0,
+     "usd_kg": [
+      1.8,
+      2.6,
+      3.5
+     ],
+     "basis": "precursors.csv VM"
+    }
+   ],
+   "evidence": {
+    "structure": "assumed: pessimistic lamella dimensions",
+    "stability": "sourced: vendor boards",
+    "price": "sourced: precursors.csv"
+   }
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [
+    "blender",
+    "sieve or cloth filter",
+    "flat mould"
+   ],
+   "steps": 6,
+   "active_hours": 3,
+   "elapsed_hours": 48,
+   "skill": 1,
+   "hazard": 1,
+   "min_purchase_usd": 45,
+   "process_kWh_per_L": 0.2,
+   "install": 2,
+   "maintenance": 0,
+   "durability": null
+  }
+ },
+ "operator": "change_particle_geometry",
+ "hypothesis": "With packets four times thicker the gaps stop confining the gas and 20 degrees of tilt lets the in-plane path in: about 0.12. Still better than random fill, no longer near the target.",
+ "forecast": {
+  "k816_mid": 0.12,
+  "k816_low": 0.09,
+  "k816_high": 0.17,
+  "cost_per_L": 1.1,
+  "expected_failure_mode": "gap too wide for Knudsen effect",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

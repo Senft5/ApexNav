@@ -1,0 +1,93 @@
+{
+ "candidate": {
+  "name": "Aligned vermiculite mat left lighter: 280 kg/m3, 4.5 um gaps",
+  "lineage": "LAM",
+  "category": "architecture",
+  "form": "wet-laid mat",
+  "processing": [
+   "as L3, no pressing"
+  ],
+  "unknowns": [
+   "as L3"
+  ],
+  "parents": [
+   "LAM-004-c35392"
+  ],
+  "arch": {
+   "type": "lamellar",
+   "sheet": {
+    "t_um": 0.5,
+    "through": "mica_through",
+    "inplane": "exfoliated_inplane",
+    "absorb": [
+     0.3,
+     0.2,
+     0.1
+    ]
+   },
+   "gap_um": 4.5,
+   "path": {
+    "L_um": [
+     1000,
+     500,
+     250
+    ],
+    "contact_nm": null
+   },
+   "misalign_deg": [
+    5,
+    12,
+    25
+   ],
+   "t_limit_C": 1050,
+   "t_limit_basis": "precursors.csv VM",
+   "ingredients": [
+    {
+     "name": "exfoliated vermiculite",
+     "kg_per_kg_body": 1.0,
+     "usd_kg": [
+      1.8,
+      2.6,
+      3.5
+     ],
+     "basis": "precursors.csv VM"
+    }
+   ],
+   "evidence": {
+    "structure": "assumed: lamella thickness, gap and alignment",
+    "stability": "sourced: vendor boards to 1000-1100 C",
+    "price": "sourced: precursors.csv"
+   }
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [
+    "blender",
+    "sieve or cloth filter",
+    "flat mould"
+   ],
+   "steps": 6,
+   "active_hours": 3,
+   "elapsed_hours": 48,
+   "skill": 1,
+   "hazard": 1,
+   "min_purchase_usd": 45,
+   "process_kWh_per_L": 0.2,
+   "install": 2,
+   "maintenance": 0,
+   "durability": null
+  }
+ },
+ "operator": "change_density",
+ "hypothesis": "Wider gaps confine the gas less but there is less solid for the tilted path: about 0.078 at two-thirds of the cost (evaluator output for this case seen in a model test).",
+ "forecast": {
+  "k816_mid": 0.078,
+  "k816_low": 0.058,
+  "k816_high": 0.112,
+  "cost_per_L": 0.73,
+  "expected_failure_mode": "as L3",
+  "confidence": "low"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

@@ -1,0 +1,84 @@
+{
+ "candidate": {
+  "name": "Stainless foil stack in air, 1 mm gaps (radiation shields)",
+  "lineage": "LAM",
+  "category": "architecture",
+  "form": "foil stack",
+  "processing": [
+   "cut foil",
+   "stack on ceramic spacers"
+  ],
+  "unknowns": [
+   "oxidised emissivity",
+   "convection in vertical gaps"
+  ],
+  "parents": [],
+  "arch": {
+   "type": "laminate",
+   "sheet": {
+    "t_um": 50,
+    "solid": "stainless",
+    "emissivity": [
+     0.5,
+     0.65,
+     0.9
+    ]
+   },
+   "gap_um": 1000,
+   "contact": {
+    "area_frac": [
+     0.001,
+     0.003,
+     0.01
+    ]
+   },
+   "t_limit_C": 850,
+   "t_limit_basis": "assumed: 304 scaling limit",
+   "ingredients": [
+    {
+     "name": "304 foil 50 um",
+     "kg_per_kg_body": 1.0,
+     "usd_kg": [
+      15.0,
+      25.0,
+      40.0
+     ],
+     "basis": "assumed"
+    }
+   ],
+   "evidence": {
+    "structure": "sourced: M12 M13 emissivity snippets",
+    "stability": "assumed",
+    "price": "assumed"
+   }
+  },
+  "build": {
+   "build_class": "passive_architecture",
+   "equipment": [
+    "tin snips"
+   ],
+   "steps": 5,
+   "active_hours": 6,
+   "elapsed_hours": 6,
+   "skill": 2,
+   "hazard": 1,
+   "min_purchase_usd": 150,
+   "process_kWh_per_L": 0.0,
+   "install": 2,
+   "maintenance": 1,
+   "durability": 2
+  }
+ },
+ "operator": "restart_family",
+ "hypothesis": "Shields cannot touch gas conduction and oxidised steel is a poor mirror: about 0.22 (evaluator output seen in a model test).",
+ "forecast": {
+  "k816_mid": 0.216,
+  "k816_low": 0.16,
+  "k816_high": 0.28,
+  "cost_per_L": 9.0,
+  "expected_failure_mode": "gas conduction in wide gaps; oxidised emissivity",
+  "confidence": "high"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

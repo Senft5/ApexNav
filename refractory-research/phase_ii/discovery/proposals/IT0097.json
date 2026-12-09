@@ -1,0 +1,39 @@
+{
+ "candidate": {
+  "name": "Loose kaolin + 30 % zircon at its poured density (card-house platelet powder)",
+  "lineage": "LAM",
+  "category": "dry_body",
+  "form": "dry powder fill",
+  "processing": [
+   "dry blend",
+   "pour and tap"
+  ],
+  "unknowns": [
+   "no measured k of loose kaolin powder exists (branch P)",
+   "kaolin loose density 320-480 kg/m3 (P16)"
+  ],
+  "parents": [
+   "DE-008-3579d6"
+  ],
+  "material": {
+   "solids": {
+    "KA": 0.7,
+    "ZR": 0.3
+   },
+   "bulk_density": 520,
+   "bond": "loose"
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "Kaolin's sub-micron pores trim gas conduction but its density adds contacts: about 0.087, a little better than DE + zircon and twice the price per litre.",
+ "forecast": {
+  "k816_mid": 0.087,
+  "k816_low": 0.068,
+  "k816_high": 0.109,
+  "cost_per_L": 1.9,
+  "expected_failure_mode": "density; cost of zircon",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

@@ -12,6 +12,10 @@ This report was revised after an independent audit (`INDEPENDENT_AUDIT.md`). The
 the first draft; section 9a gives the response to each finding, and the numbers below are the post-audit ones
 (evaluator `p2-model-1.6`).
 
+> **Phase II-B (2026-12-09).** The owner reopened the search after this report. New architecture models, 39 further
+> iterations and the kiln as a cylinder are recorded in `PHASE_II_B.md`; this report is kept as the Phase II record.
+> Its statement that laminates, foams and cylinders were not modelled (sections 7 and 11) no longer holds.
+
 ## 1. Result in brief
 
 1. **No material was found that is both very cheap and under 0.08 in air, and no new cheap superinsulation was

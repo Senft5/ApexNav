@@ -1,0 +1,100 @@
+{
+ "candidate": {
+  "name": "Lean plaster of Paris body (water ratio 3), 1.5 um gypsum needles, 30 % zircon, fired 650 C",
+  "lineage": "NEEDLE",
+  "category": "architecture",
+  "form": "cast monolith",
+  "processing": [
+   "mix plaster lean with zircon",
+   "cast",
+   "dry",
+   "fire 650 C"
+  ],
+  "unknowns": [
+   "anhydrite shrinks over 10 % linear near 1000 C (S20)",
+   "bleeding at this water ratio"
+  ],
+  "parents": [
+   "NEEDLE-001-136a53"
+  ],
+  "arch": {
+   "type": "needle_network",
+   "green": {
+    "d_nm": 1500,
+    "phi": 0.13,
+    "solid": "gypsum"
+   },
+   "fired": {
+    "solid": "anhydrite",
+    "mass_yield": 0.79,
+    "lateral_keep": 0.95
+   },
+   "shrink_linear": [
+    0.03,
+    0.08,
+    0.15
+   ],
+   "junction": "cemented",
+   "opacifier": {
+    "ZR": 0.3
+   },
+   "t_limit_C": 750,
+   "t_limit_basis": "precursors.csv GY; S20: anhydrite sinters above 600 C",
+   "ingredients": [
+    {
+     "name": "plaster of Paris",
+     "kg_per_kg_body": 0.86,
+     "usd_kg": [
+      0.5,
+      0.8,
+      1.2
+     ],
+     "basis": "precursors.csv GY"
+    },
+    {
+     "name": "zircon flour",
+     "kg_per_kg_body": 0.3,
+     "usd_kg": [
+      7.0,
+      9.0,
+      12.0
+     ],
+     "basis": "precursors.csv ZR"
+    }
+   ],
+   "evidence": {
+    "structure": "assumed: needle width",
+    "stability": "sourced: S20 snippet",
+    "price": "sourced: precursors.csv"
+   }
+  },
+  "build": {
+   "build_class": "intrinsic_material",
+   "equipment": [
+    "mould"
+   ],
+   "steps": 7,
+   "active_hours": 3,
+   "elapsed_hours": 96,
+   "skill": 2,
+   "hazard": 1,
+   "min_purchase_usd": 60,
+   "process_kWh_per_L": 0.4,
+   "install": 1,
+   "maintenance": 0,
+   "durability": null
+  }
+ },
+ "operator": "substitute_precursor",
+ "hypothesis": "Ordinary plaster needles are ten times too coarse: pores about 10 um, cemented junctions: about 0.17, and it shrinks in service.",
+ "forecast": {
+  "k816_mid": 0.17,
+  "k816_low": 0.13,
+  "k816_high": 0.24,
+  "cost_per_L": 1.2,
+  "expected_failure_mode": "coarse needles; anhydrite shrinkage",
+  "confidence": "medium"
+ },
+ "policy": "PI: LLM with history and reflection (Phase II-B)",
+ "retrieved_lessons": []
+}

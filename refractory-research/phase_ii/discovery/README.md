@@ -124,3 +124,10 @@ What can and cannot be concluded:
 - No experiment feeds back into the loop. The fidelity ladder stops at model checks.
 - Architecture models exist only for isotropic bodies and layered walls; laminates and macro-cellular foams return
   `not_evaluable`.
+
+## Phase II-B
+
+The engine also scores architecture candidates (`arch`) and whole cylindrical kilns (`kiln`); see the last section
+of `SCHEMAS.md`. `session.py` has helpers `acand`, `kcand`, `build` and `fck`. `tools/export_results.py` also writes
+`results/pareto_complexity.csv` (conductivity, cost and complexity, with a supported and a conditional frontier) and
+`results/kiln_table.csv`. The working record is `../PHASE_II_B.md`.

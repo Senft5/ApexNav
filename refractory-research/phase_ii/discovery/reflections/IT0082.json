@@ -1,0 +1,13 @@
+{
+ "outcome": "refuted",
+ "cause": "650 W against 400 forecast. Two causes: the batt's hot face sits at 493 C (above its 400 C limit and its tested range, where the extrapolated conductivity is high), and the evaluator widened the lid and floor with the wrap (an artefact: end area followed the outer radius). The limit violation is real.",
+ "lessons": [
+  {
+   "text": "Wrapping insulation outside the steel can lifts the can to about 490 C: above the 400 C limit of binder-bonded batts and far above what a galvanised can should see. Insulation belongs between pot and can, not outside the can. (The kiln evaluator now takes end_r_mm so an outer wrap does not widen the lid and floor.)",
+   "scope": "KILN",
+   "confidence": "medium",
+   "supersedes": []
+  }
+ ],
+ "next": "re-run with fixed end radius"
+}
